@@ -1,0 +1,482 @@
+[
+ {
+  "q": "Name the Argentine forward at the top of the listed Golden Boot scorers with 8 goals.",
+  "gold": "Lionel Messi",
+  "pred": "Lionel Messi",
+  "ok": true
+ },
+ {
+  "q": "Which Spanish defender recorded 690 passes?",
+  "gold": "Pau Cubarsi",
+  "pred": "Marc Cucurella",
+  "ok": false
+ },
+ {
+  "q": "Which Argentine midfielder recorded 565 passes?",
+  "gold": "Leandro Paredes",
+  "pred": "Rodrigo Reguilón",
+  "ok": false
+ },
+ {
+  "q": "Which English defender recorded 532 passes?",
+  "gold": "Marc Guehi",
+  "pred": "Marc Cucurella",
+  "ok": false
+ },
+ {
+  "q": "Which Spanish forward made 27 attempts at goal?",
+  "gold": "Lamine Yamal",
+  "pred": "Marc Cucurella",
+  "ok": false
+ },
+ {
+  "q": "Which Spanish goalkeeper played 857.42 minutes?",
+  "gold": "Unai Simon",
+  "pred": "Unai Simon",
+  "ok": true
+ },
+ {
+  "q": "Which French forward covered 84499.58 m?",
+  "gold": "Michael Olise",
+  "pred": "Kylian Mbappe",
+  "ok": false
+ },
+ {
+  "q": "Which Moroccan forward has 4 assists?",
+  "gold": "Brahim Diaz",
+  "pred": "Lamine Yamal",
+  "ok": false
+ },
+ {
+  "q": "Which Brazilian midfielder has 4 assists?",
+  "gold": "Bruno Guimaraes",
+  "pred": "Bruno Guimarães",
+  "ok": true
+ },
+ {
+  "q": "Which French forward has 4 assists?",
+  "gold": "Kylian Mbappe",
+  "pred": "Kylian Mbappe",
+  "ok": true
+ },
+ {
+  "q": "How many Golden Boot assists are listed for Lionel Messi?",
+  "gold": "4",
+  "pred": "3",
+  "ok": false
+ },
+ {
+  "q": "How many Golden Boot assists are listed for Erling Haaland?",
+  "gold": "0",
+  "pred": "0",
+  "ok": true
+ },
+ {
+  "q": "What pass total is listed for Aymeric Laporte?",
+  "gold": "660",
+  "pred": "690",
+  "ok": false
+ },
+ {
+  "q": "What total distance is listed for Marc Cucurella?",
+  "gold": "87986.05",
+  "pred": "664.7",
+  "ok": false
+ },
+ {
+  "q": "What total distance is listed for Pau Cubarsi?",
+  "gold": "85956.03",
+  "pred": "853,7 km",
+  "ok": false
+ },
+ {
+  "q": "If comparing Lionel Messi and Lamine Yamal by attempts at goal, who has more?",
+  "gold": "Lionel Messi",
+  "pred": "Lamine Yamal",
+  "ok": false
+ },
+ {
+  "q": "If comparing Pau Cubarsi and Aymeric Laporte by passes, who has more?",
+  "gold": "Pau Cubarsi",
+  "pred": "Pau Cubarsi",
+  "ok": true
+ },
+ {
+  "q": "If comparing Kylian Mbappe and Brahim Diaz by assists, who has more?",
+  "gold": "Tie (both 4)",
+  "pred": "Brahim Diaz",
+  "ok": false
+ },
+ {
+  "q": "Which player appears in both the 857.42-minute group and the 690-pass row?",
+  "gold": "Pau Cubarsi",
+  "pred": "Leandro Paredes",
+  "ok": false
+ },
+ {
+  "q": "Which player appears in both the 857.42-minute group and the 87986.05-m total-distance row?",
+  "gold": "Marc Cucurella",
+  "pred": "Harry Kane",
+  "ok": false
+ },
+ {
+  "q": "Which player is ranked first with 10 goals and 4 assists?",
+  "gold": "Kylian Mbappe",
+  "pred": "Kylian Mbappe",
+  "ok": true
+ },
+ {
+  "q": "Which England midfielder has 7 goals and 1 assist?",
+  "gold": "Jude Bellingham",
+  "pred": "Jude Bellingham",
+  "ok": true
+ },
+ {
+  "q": "Which French forward has 6 goals and 2 assists?",
+  "gold": "Ousmane Dembele",
+  "pred": "Kylian Mbappe",
+  "ok": false
+ },
+ {
+  "q": "Which England forward has 6 goals and 1 assist?",
+  "gold": "Harry Kane",
+  "pred": "Kylian Mbappe",
+  "ok": false
+ },
+ {
+  "q": "Which Spanish forward has 5 goals and 1 assist?",
+  "gold": "Mikel Oyarzabal",
+  "pred": "Ferran Torres",
+  "ok": false
+ },
+ {
+  "q": "Which Brazilian forward has 3 goals and 0 assists in 324 minutes?",
+  "gold": "Matheus Cunha",
+  "pred": "Vinicius Junior",
+  "ok": false
+ },
+ {
+  "q": "Which Portuguese forward has 3 goals and 0 assists in 490 minutes?",
+  "gold": "Cristiano Ronaldo",
+  "pred": "Isidor",
+  "ok": false
+ },
+ {
+  "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+  "gold": "Johan Manzambi",
+  "pred": "Marc Cucurella",
+  "ok": false
+ },
+ {
+  "q": "Which German forward has 3 goals and 2 assists in 174 minutes?",
+  "gold": "Deniz Undav",
+  "pred": "Süle",
+  "ok": false
+ },
+ {
+  "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+  "gold": "Bukayo Saka",
+  "pred": "Harry Kane",
+  "ok": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 475 minutes?",
+  "gold": "Canada (CAN)",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 392 minutes?",
+  "gold": "Germany (GER)",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 411 minutes?",
+  "gold": "Morocco (MAR)",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 394 minutes?",
+  "gold": "Netherlands (NED)",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+  "gold": "Belgium (BEL)",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Senegal. Who is it?",
+  "gold": "Ismaila Sarr",
+  "pred": "Ousmane Dembele",
+  "ok": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Mexico. Who is it?",
+  "gold": "Julian Quinones",
+  "pred": "Oso, Julian",
+  "ok": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Argentina. Who is it?",
+  "gold": "Lionel Messi",
+  "pred": "Messi",
+  "ok": true
+ },
+ {
+  "q": "A coach wants the highest-ranked player from USA. Who is it?",
+  "gold": "Folarin Balogun",
+  "pred": "Mike Maignan",
+  "ok": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Japan. Who is it?",
+  "gold": "Ayase Ueda",
+  "pred": "Ayase Suzuki",
+  "ok": false
+ },
+ {
+  "q": "How many teams did the 2026 FIFA World Cup feature for the first time?",
+  "gold": "48",
+  "pred": "48 teams",
+  "ok": true
+ },
+ {
+  "q": "What was the 2026 FIFA World Cup the first edition to be co-hosted by?",
+  "gold": "Three countries",
+  "pred": "three nations",
+  "ok": true
+ },
+ {
+  "q": "Which three countries co-hosted the 2026 FIFA World Cup?",
+  "gold": "United States, Canada, Mexico",
+  "pred": "United States, Canada and Mexico",
+  "ok": true
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Mexico?",
+  "gold": "Canada",
+  "pred": "Canada",
+  "ok": true
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside Canada and Mexico?",
+  "gold": "United States",
+  "pred": "United States",
+  "ok": true
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Canada?",
+  "gold": "Mexico",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "What was the score of the 2026 FIFA World Cup final?",
+  "gold": "Spain 1-0 Argentina",
+  "pred": "Spain 1-0 Argentina",
+  "ok": true
+ },
+ {
+  "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+  "gold": "Argentina",
+  "pred": "Argentina",
+  "ok": true
+ },
+ {
+  "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+  "gold": "Argentina",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "Which two teams contested the 2026 FIFA World Cup final?",
+  "gold": "Spain and Argentina",
+  "pred": "Spain v Argentina",
+  "ok": true
+ },
+ {
+  "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+  "gold": "New York New Jersey Stadium",
+  "pred": "New York New Jersey Stadium",
+  "ok": true
+ },
+ {
+  "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "gold": "Spain",
+  "pred": "Spain",
+  "ok": true
+ },
+ {
+  "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "gold": "Argentina",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+  "gold": "Second",
+  "pred": "Second",
+  "ok": true
+ },
+ {
+  "q": "Which country claimed its second World Cup title in 2026?",
+  "gold": "Spain",
+  "pred": "Spain",
+  "ok": true
+ },
+ {
+  "q": "Which two FOX services are described as the complete home for World Cup content?",
+  "gold": "FOX Sports and FOX One",
+  "pred": "FOX Sports and FOX One",
+  "ok": true
+ },
+ {
+  "q": "What types of World Cup content are available on FOX Sports and FOX One?",
+  "gold": "Full-match replays, highlights, commentary and analysis",
+  "pred": "Live match coverage, highlights, analysis, and studio shows",
+  "ok": false
+ },
+ {
+  "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+  "gold": "New York New Jersey Stadium",
+  "pred": "New York New Jersey Stadium",
+  "ok": true
+ },
+ {
+  "q": "A student is describing the 2026 World Cup final result. What score should they write?",
+  "gold": "1-0",
+  "pred": "1-0",
+  "ok": true
+ },
+ {
+  "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+  "gold": "Argentina",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "Who was the head coach of the 2026 World Cup champions?",
+  "gold": "De la Fuente",
+  "pred": "De la Fuente",
+  "ok": true
+ },
+ {
+  "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+  "gold": "Sidny Lopes Cabral",
+  "pred": "Spain goalkeeper Unai Mendibar",
+  "ok": false
+ },
+ {
+  "q": "Which two national teams played the 2026 World Cup final?",
+  "gold": "Spain and Argentina",
+  "pred": "Spain and Argentina",
+  "ok": true
+ },
+ {
+  "q": "What date was the 2026 World Cup final held on?",
+  "gold": "19 July 2026",
+  "pred": "2026-07-19",
+  "ok": true
+ },
+ {
+  "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+  "gold": "France and England",
+  "pred": "Spain and Argentina",
+  "ok": false
+ },
+ {
+  "q": "Which two teams played the 2026 semi-final that did not feature England?",
+  "gold": "France and Spain",
+  "pred": "Spain v Belgium",
+  "ok": false
+ },
+ {
+  "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+  "gold": "Norway and England",
+  "pred": "Norway vs England",
+  "ok": true
+ },
+ {
+  "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+  "gold": "Argentina and Egypt",
+  "pred": "Spain and Egypt",
+  "ok": false
+ },
+ {
+  "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+  "gold": "Switzerland and Colombia",
+  "pred": "Spain and Belgium",
+  "ok": false
+ },
+ {
+  "q": "Which three nations hosted the 2026 World Cup?",
+  "gold": "Canada, Mexico, United States",
+  "pred": "United States, Canada and Mexico",
+  "ok": true
+ },
+ {
+  "q": "What stage of the 2026 tournament was Spain v Belgium?",
+  "gold": "Quarter-final",
+  "pred": "Final",
+  "ok": false
+ },
+ {
+  "q": "What stage of the 2026 tournament was Mexico v England?",
+  "gold": "Round of 16",
+  "pred": "Final",
+  "ok": false
+ },
+ {
+  "q": "What stage of the 2026 tournament was Brazil v Norway?",
+  "gold": "Round of 16",
+  "pred": "Round of 16",
+  "ok": true
+ },
+ {
+  "q": "What stage of the 2026 tournament was Paraguay v France?",
+  "gold": "Round of 16",
+  "pred": "Final",
+  "ok": false
+ },
+ {
+  "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+  "gold": "Round of 32",
+  "pred": "Round of 32",
+  "ok": true
+ },
+ {
+  "q": "A feature on the USA's young players names two standouts. Who are they?",
+  "gold": "Hall and Sullivan",
+  "pred": "Pau Cubarsi and Erling Haaland",
+  "ok": false
+ },
+ {
+  "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+  "gold": "Paraguay",
+  "pred": "Spain",
+  "ok": false
+ },
+ {
+  "q": "A player said he would give anything to play for Argentina forever. Who said it?",
+  "gold": "Messi",
+  "pred": "Ferran Torres",
+  "ok": false
+ },
+ {
+  "q": "A player said Haiti went crazy when he scored. Who was the player?",
+  "gold": "Isidor",
+  "pred": "Alexis Sanchez",
+  "ok": false
+ },
+ {
+  "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+  "gold": "Egypt",
+  "pred": "Egypt",
+  "ok": true
+ }
+]

@@ -33,6 +33,16 @@ VARIANTS = {"": {}, "b": {"num_train_epochs": 10.0, "learning_rate": 5e-4, "lora
 # chat template, so what the model is tested on is what it was trained on.
 VARIANTS["c"] = dict(VARIANTS["b"], log_decoded_samples=True)
 MATCHED = {"c"}
+# "d" = "b" with replay v2 (loop/replay_gen.py): 120 distinct prompts with the base model's own answers, at most 20%
+# of the training rows' characters and never repeated. Up to "c", replay was 32 prompts repeated ~10x per epoch,
+# 64% of the assistant tokens.
+VARIANTS["d"] = dict(VARIANTS["b"])
+# H4 (loop/h4.py): "d"'s data plus re-study rows. "h4": the learner's new practice questions for the facts it missed
+# in its own paraphrase self-test; "h4ctl": the same number of facts chosen at random (inputs["extra_rows"]).
+VARIANTS["h4"] = dict(VARIANTS["d"])
+VARIANTS["h4ctl"] = dict(VARIANTS["d"])
+REPLAY_V2 = {"d", "h4", "h4ctl"}
+EXTRA = {"h4", "h4ctl"}
 image = (
     modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
     .entrypoint([])
@@ -71,7 +81,7 @@ class Gen:
         self.stop = [self.tok.convert_tokens_to_ids(e) for e in END]
         self.pad = self.tok.convert_tokens_to_ids("<|endoftext|>")
 
-    def gen(self, texts: list[str], max_new: int, temperature: float = 0.0, batch: int = 64) -> list[str]:
+    def gen(self, texts: list[str], max_new: int, temperature: float = 0.0, batch: int = 16) -> list[str]:
         order = sorted(range(len(texts)), key=lambda i: len(texts[i]))   # similar lengths share a batch
         out = [""] * len(texts)
         for s in range(0, len(order), batch):
@@ -218,9 +228,27 @@ def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
         else:
             rows = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]}
                     for ps in P.values() for x in ps]
+        if variant in EXTRA:
+            add = inputs.get("extra_rows", {}).get(variant)
+            if not add:
+                raise RuntimeError(f"variant {variant} needs inputs['extra_rows'][{variant!r}] (loop/h4.py restudy)")
+            rows += add
         rng = random.Random(0)
-        replay = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]} for x in R]
-        rows += [rng.choice(replay) for _ in range(len(rows) // 4)] if replay else []
+        if variant in REPLAY_V2:
+            size = lambda r: sum(len(m["content"]) for m in r["messages"])
+            budget = sum(size(r) for r in rows) / 4          # replay = 20% of all training characters
+            pool = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]}
+                    for x in inputs["replay_rows"]]
+            rng.shuffle(pool)
+            used = 0
+            for r in pool:
+                if used >= budget:
+                    break
+                rows.append(r)
+                used += size(r)
+        else:
+            replay = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]} for x in R]
+            rows += [rng.choice(replay) for _ in range(len(rows) // 4)] if replay else []
         rng.shuffle(rows)
         data = out / f"train{sfx}.jsonl"
         data.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
@@ -269,6 +297,33 @@ def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
                                       for t, s in sample.items()})
     log("done", secs=round(time.time() - t0))
     return {"out": str(out)}
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=3 * 3600)
+def selftest(probes: dict, system: str, variant: str) -> None:
+    """H4 step 2: the round-1 adapter answers paraphrases of its own practice facts, as in the exam."""
+    import time
+    out = VOL / "m0"
+    t0 = time.time()
+    found = sorted((out / f"adapter-{variant}").rglob("adapter_config.json"))
+    G = Gen(adapter=str(found[-1].parent))
+    res = {t: G.think([x["pq"] for x in xs], max_new=48, think=300, temperature=0.0, system=system)
+           for t, xs in probes.items()}
+    (out / f"selftest-{variant}.json").write_text(json.dumps(res, ensure_ascii=False))
+    volume.commit()
+    with open(out / "log.jsonl", "a") as f:
+        f.write(json.dumps({"t": round(time.time() - t0), "step": f"selftest-{variant}",
+                            "n": sum(map(len, res.values()))}) + "\n")
+    volume.commit()
+
+
+@app.local_entrypoint()
+def selftest_main(variant: str = "d"):
+    here = Path(__file__).parent
+    probes = json.loads((here / "runs/h4/probes.json").read_text())
+    system = json.loads((here / "runs/m0/inputs.json").read_text())["answer_sys"]
+    call = selftest.spawn(probes, system, variant)
+    print("spawned", call.object_id)
 
 
 @app.local_entrypoint()

@@ -1,0 +1,56 @@
+{
+ "riemann": {
+  "base_test": 0.19,
+  "base_by_type": {
+   "recall": "9/58",
+   "reverse": "6/22",
+   "use": "4/20"
+  },
+  "base_old": 1.0,
+  "trained_test": 0.33,
+  "trained_by_type": {
+   "recall": "21/58",
+   "reverse": "8/22",
+   "use": "4/20"
+  },
+  "trained_old": 1.0,
+  "practice_recall": 0.52,
+  "practice_pairs": 437
+ },
+ "worldcup": {
+  "base_test": 0.225,
+  "base_by_type": {
+   "recall": "10/41",
+   "reverse": "5/19",
+   "use": "3/20"
+  },
+  "base_old": 1.0,
+  "trained_test": 0.4,
+  "trained_by_type": {
+   "recall": "20/41",
+   "reverse": "6/19",
+   "use": "6/20"
+  },
+  "trained_old": 0.95,
+  "practice_recall": 0.48,
+  "practice_pairs": 400
+ },
+ "nobelmed": {
+  "base_test": 0.29,
+  "base_by_type": {
+   "recall": "13/50",
+   "reverse": "1/25",
+   "use": "15/25"
+  },
+  "base_old": 1.0,
+  "trained_test": 0.44,
+  "trained_by_type": {
+   "recall": "20/50",
+   "reverse": "5/25",
+   "use": "19/25"
+  },
+  "trained_old": 1.0,
+  "practice_recall": 0.76,
+  "practice_pairs": 404
+ }
+}

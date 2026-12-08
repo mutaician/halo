@@ -18,6 +18,18 @@
    "vetted": 0.292,
    "n_vetted": 48
   },
+  "m0-b/nobelmed_base_test": {
+   "full": 0.29,
+   "n_full": 100,
+   "vetted": 0.167,
+   "n_vetted": 48
+  },
+  "m0-b/nobelmed_trained_test": {
+   "full": 0.44,
+   "n_full": 100,
+   "vetted": 0.375,
+   "n_vetted": 48
+  },
   "menu-nobelmed/learned_top3": {
    "full": 0.34,
    "n_full": 100,
@@ -90,6 +102,18 @@
    "full": 0.18,
    "n_full": 100,
    "vetted": 0.089,
+   "n_vetted": 45
+  },
+  "m0-b/riemann_base_test": {
+   "full": 0.19,
+   "n_full": 100,
+   "vetted": 0.089,
+   "n_vetted": 45
+  },
+  "m0-b/riemann_trained_test": {
+   "full": 0.26,
+   "n_full": 100,
+   "vetted": 0.244,
    "n_vetted": 45
   },
   "menu-riemann/learned_top3": {
@@ -192,6 +216,18 @@
   },
   "m0/worldcup_trained_test": {
    "full": 0.35,
+   "n_full": 80,
+   "vetted": 0.333,
+   "n_vetted": 33
+  },
+  "m0-b/worldcup_base_test": {
+   "full": 0.225,
+   "n_full": 80,
+   "vetted": 0.121,
+   "n_vetted": 33
+  },
+  "m0-b/worldcup_trained_test": {
+   "full": 0.4,
    "n_full": 80,
    "vetted": 0.333,
    "n_vetted": 33

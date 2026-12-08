@@ -1,0 +1,26 @@
+{
+ "riemann": {
+  "questions": 100,
+  "known_before": 20,
+  "confirmed": 60,
+  "contradicted": 4,
+  "not_found": 36,
+  "vetted": 45
+ },
+ "worldcup": {
+  "questions": 80,
+  "known_before": 11,
+  "confirmed": 43,
+  "contradicted": 2,
+  "not_found": 35,
+  "vetted": 33
+ },
+ "nobelmed": {
+  "questions": 100,
+  "known_before": 27,
+  "confirmed": 73,
+  "contradicted": 1,
+  "not_found": 26,
+  "vetted": 48
+ }
+}

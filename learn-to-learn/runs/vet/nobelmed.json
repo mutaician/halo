@@ -1,0 +1,1761 @@
+[
+ {
+  "i": 0,
+  "q": "Which organization decided to award the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "The Nobel Assembly at Karolinska Institutet",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Nobel Assembly at Karolinska Institutet",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "it is the Nobel Assembly at Karolinska Institutet that selects the recipients since 1901",
+  "url": "https://ki.se/en/about-ki/prizes-and-ceremonies/prizes-and-awards/the-nobel-prize-in-physiology-or-medicine",
+  "sources": [
+   "https://ki.se/en/about-ki/prizes-and-ceremonies/prizes-and-awards/the-nobel-prize-in-physiology-or-medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 1,
+  "q": "What did Karl Deisseroth transform channelrhodopsin into?",
+  "a": "A light-controlled switch for nerve cells",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "optogenetic tool",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "This year's medicine laureate Karl Deisseroth transformed the protein channelrhodopsin into a light-controlled switch for nerve cells.",
+  "url": "https://x.com/i/web/status/2107041353662103591",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://www.instagram.com/p/DeHKPJ_l3Jl/",
+   "https://x.com/i/web/status/2107041353662103591"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 2,
+  "q": "Who was the Chair of the Nobel Committee for Physiology or Medicine in 2026?",
+  "a": "Per Svenningsson",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Gunilla Karlsson Hedestam",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "\"Optogenetics provides opportunities for mapping the brain in a way that we could once only dream of,\" says Per Svenningsson, Chair of the Nobel Committee for Physiology or Medicine.",
+  "url": "https://nordiclifescience.org/the-nobel-prize-in-medicine-2026-is-awarded-for-optogenetics/",
+  "sources": [
+   "https://ki.se/en/about-ki/prizes-and-ceremonies/prizes-and-awards/the-nobel-prize-in-physiology-or-medicine",
+   "https://nordiclifescience.org/the-nobel-prize-in-medicine-2026-is-awarded-for-optogenetics/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 3,
+  "q": "What single-celled alga did Peter Hegemann wonder how it swims toward light?",
+  "a": "Chlamydomonas",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Chlamydomonas reinhardtii",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Hegemann wondered how Chlamydomonas, a single-celled alga, is able to swim towards a light source.",
+  "url": "https://x.com/i/web/status/2107041279188009136",
+  "sources": [
+   "https://theconversation.com/how-pond-algae-led-to-a-nobel-prize-and-a-new-way-to-study-the-brain-293579",
+   "https://x.com/i/web/status/2107041279188009136",
+   "https://www.oceancommunitychallenge.com/post/how-a-light-seeking-alga-helped-transform-neuroscience"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 4,
+  "q": "What structure does Chlamydomonas use to sense light?",
+  "a": "Eyespot",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "eyespot",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Clusters of pigment called 'eyespots' on the surface of the unicellular algae, Chlamydomonas reinhardtii, help it identify which direction light is coming from.",
+  "url": "https://www.asianscientist.com/2016/05/in-the-lab/chlamydomonas-reinhardtii-algae-eyespots-phototaxis/",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/35778815/",
+   "https://www.asianscientist.com/2016/05/in-the-lab/chlamydomonas-reinhardtii-algae-eyespots-phototaxis/",
+   "https://en.wikipedia.org/wiki/Eyespot_apparatus"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 5,
+  "q": "What university is Georg Nagel affiliated with?",
+  "a": "University of Würzburg",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "University of Würzburg",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Affiliation: University of Würzburg",
+  "url": "https://www.britannica.com/biography/Georg-Nagel",
+  "sources": [
+   "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/nobelprize-georg-nagel/",
+   "https://en.wikipedia.org/wiki/Georg_Nagel",
+   "https://www.britannica.com/biography/Georg-Nagel"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 6,
+  "q": "Where did Georg Nagel earn his Ph.D.?",
+  "a": "University of Frankfurt",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "University of Frankfurt",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "He earned his doctorate in biochemistry from Goethe University on April 19, 1988, under the supervision of Prof. Ernst Bamberg.",
+  "url": "https://www.uni-frankfurt.de/en/newsroom/meldungen/webexklusiv/die-goethe-universitaet-gratuliert-medizinnobelpreistraeger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georg_Nagel",
+   "https://www.shawprize.org/en/prizes-laureates/life-science-and-medicine/2020/laureates-profile/georg-nagel",
+   "https://www.uni-frankfurt.de/en/newsroom/meldungen/webexklusiv/die-goethe-universitaet-gratuliert-medizinnobelpreistraeger"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 7,
+  "q": "What is Georg Nagel's professorial field?",
+  "a": "Molecular Plant Physiology",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Molecular biophysics",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Professor for Molecular Plant-Physiology at the Department for Molecular Plant-Physiologie and Biophysics - Botany I",
+  "url": "https://www.biozentrum.uni-wuerzburg.de/en/bot1/research/prof-dr-georg-nagel/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georg_Nagel",
+   "https://nordiclifescience.org/georg-nagel-the-plant-physiologist-who-followed-a-surprise/",
+   "https://www.biozentrum.uni-wuerzburg.de/en/bot1/research/prof-dr-georg-nagel/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 8,
+  "q": "What year did Karl Deisseroth earn his MD?",
+  "a": "2000",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "1998",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "earning his PhD in neuroscience in 1998 and his MD in 2000",
+  "url": "https://www.dicksonprize.pitt.edu/past-recipients/karl-deisseroth-md-phd/",
+  "sources": [
+   "https://www.dicksonprize.pitt.edu/past-recipients/karl-deisseroth-md-phd/",
+   "https://en.wikipedia.org/wiki/Karl_Deisseroth",
+   "https://stanforddaily.com/2026/10/06/karl-deisseroth-2026-nobel-prize/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 9,
+  "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "12 million Swedish kronor",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The prize money this year is 12 million Swedish kronor (about $1.2 million).",
+  "url": "https://www.pbs.org/newshour/health/watch-live-winner-of-the-2026-nobel-prize-in-medicine-is",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine",
+   "https://www.pbs.org/newshour/health/watch-live-winner-of-the-2026-nobel-prize-in-medicine-is"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 10,
+  "q": "If a laureate is a Hertie Senior Professor of Neuroscience at Humboldt University of Berlin, who is it?",
+  "a": "Peter Hegemann",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "Michael Brecht",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Peter Hegemann is head of the working group for experimental biophysics and Hertie Senior Professor of Neuroscience at the Humboldt University of Berlin.",
+  "url": "https://hector-fellow-academy.de/en/research/hector-fellows/peter-hegemann/",
+  "sources": [
+   "https://www.hu-berlin.de/en/news/detail/nobel-prize-for-hu-neuroscientist-peter-hegemann",
+   "https://en.wikipedia.org/wiki/Peter_Hegemann",
+   "https://hector-fellow-academy.de/en/research/hector-fellows/peter-hegemann/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 11,
+  "q": "If a laureate's prize-awarded discoveries were made at the Max Planck Institute for Biophysics in Frankfurt, who is it?",
+  "a": "Georg Nagel",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "Hartmut Michel",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georg_Nagel",
+   "https://www.mpg.de/27014852/congratulations-to-peter-hegemann-and-georg-nagel-on-their-nobel-prize-in-physiology-or-medicine",
+   "https://news.ki.se/the-nobel-prize-to-the-pioneers-of-optogenetics-peter-hegemann-georg-nagel-and-karl-deisseroth"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 12,
+  "q": "If a laureate was born in 1953, who is it?",
+  "a": "Georg Nagel",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Deisseroth, 54, Hegemann, 71, and Nagel, 73, were selected for their 'discoveries concerning light-gated ion channels and optogenetics.'",
+  "url": "https://en.ammonnews.net/article/95861",
+  "sources": [
+   "https://www.deccanherald.com/world/karl-deisseroth-peter-hegemann-georg-nagel-win-2026-nobel-prize-in-medicine-4170844",
+   "https://en.ammonnews.net/article/95861",
+   "https://thehonores.com/tag/georg-nagel/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 13,
+  "q": "If a laureate earned a Ph.D. in 1984 at the Max-Planck-Institute for Biochemistry, Martinsried, who is it?",
+  "a": "Peter Hegemann",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Wikipedia [0] lists 'Max Planck Institute of Biochemistry (PhD)' under Education but the excerpt does not state the year 1984 or Martinsried; Britannica [1] and Karolinska [2] excerpts contain no Ph.D. details.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Hegemann",
+   "https://www.britannica.com/biography/Peter-Hegemann",
+   "https://news.ki.se/the-nobel-prize-to-the-pioneers-of-optogenetics-peter-hegemann-georg-nagel-and-karl-deisseroth"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 14,
+  "q": "If a laureate is the D.H. Chen Professor at Stanford University, who is it?",
+  "a": "Karl Deisseroth",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "Roger D. Kornberg",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth — D. H. Chen Professor, Professor of Bioengineering and of Psychiatry and Behavioral Sciences",
+  "url": "https://med.stanford.edu/profiles/karl-deisseroth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karl_Deisseroth",
+   "https://med.stanford.edu/profiles/karl-deisseroth",
+   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 15,
+  "q": "A lab wants to make a cell light-sensitive by expressing channelrhodopsin. What happens when blue light hits the protein?",
+  "a": "A channel opens",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Channel opens, allowing cations (e.g., Na⁺, Ca²⁺) to enter and depolarize the cell.",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "This specific channel, called channelrhodopsin 2 (CHR2), in algae opens in response to blue light, resulting in calcium ions entering the cells and depolarizing the cell",
+  "url": "https://medium.com/@anishphadnis.ca/optogenetics-discovering-how-the-brain-works-d430b1e9ecf7",
+  "sources": [
+   "https://quizlet.com/gb/404206351/optogenetics-flash-cards/",
+   "https://www.instagram.com/p/CxqaZQPxxnC/",
+   "https://medium.com/@anishphadnis.ca/optogenetics-discovering-how-the-brain-works-d430b1e9ecf7"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 16,
+  "q": "A researcher wants charged ions to flow into a cell to create an electrical impulse. What must they illuminate?",
+  "a": "Channelrhodopsin",
+  "type": "use",
+  "page": 0,
+  "closed_book": "channelrhodopsin",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The opsin channelrhodopsin-2 (ChR2) from the green alga C. reinhardtii, for example, translocates positively charged ions into cells when illuminated.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574762/",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574762/",
+   "https://www.embs.org/pulse/articles/let-light/",
+   "https://www.antibodysystem.com/archive/698.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 17,
+  "q": "A neuroscientist wants to control nerve cells in a living mouse brain with light. Which laureate's 2007 work first achieved this?",
+  "a": "Karl Deisseroth",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Karl Deisseroth",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth ... was awarded the 2026 Nobel Prize in Physiology or Medicine for pioneering work that helped give scientists an unprecedented way to control and study nerve cells using light.",
+  "url": "https://abc7news.com/post/karl-deisseroth-stanford-professor-wins-nobel-prize-medicine-optogenetics-new-study-brain-using-light/19910448/",
+  "sources": [
+   "https://theconversation.com/using-light-to-control-brain-cells-neuroscientist-karl-deisseroth-explains-how-he-made-his-nobel-winning-discovery-293926",
+   "https://www.yahoo.com/news/science/articles/using-light-control-brain-cells-130414973.html",
+   "https://abc7news.com/post/karl-deisseroth-stanford-professor-wins-nobel-prize-medicine-optogenetics-new-study-brain-using-light/19910448/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 18,
+  "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?",
+  "a": "Restore sight",
+  "type": "use",
+  "page": 0,
+  "closed_book": "to make retinal ganglion cells light-sensitive",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics uses gene therapy vectors to deliver single engineered opsins to either retinal ganglion or bipolar cells to make these cells light sensitive and restore sight.",
+  "url": "https://retinatoday.com/articles/2025-nov-dec/optogenetics-bringing-light-to-the-blind",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735806/",
+   "https://retinatoday.com/articles/2025-nov-dec/optogenetics-bringing-light-to-the-blind",
+   "https://www.prophesee.ai/sight-restoration-event-based-vision/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 19,
+  "q": "A lab wants to express a light-gated ion channel in frog eggs. Which protein from the page is used in Xenopus laevis oocytes?",
+  "a": "Channelrhodopsin-2",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Channelrhodopsin-2 (ChR2)",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "Sources describe Channelrhodopsin-2 (light-gated ion channel from algae) and separately describe Xenopus oocytes for studying channels, but none states that Channelrhodopsin-2 is the protein used in Xenopus laevis oocytes.",
+  "url": null,
+  "sources": [
+   "https://www.researchgate.net/publication/359326043_The_Use_of_Xenopus_Oocytes_to_Study_the_Biophysics_and_Pharmacological_Properties_of_Receptors_and_Channels",
+   "https://quizlet.com/gb/485832600/optogenetics-flash-cards/",
+   "https://quizlet.com/189302420/optogenetics-flash-cards/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 20,
+  "q": "In what year were Karl Deisseroth, Peter Hegemann, and Georg Nagel awarded the Nobel Prize in Physiology or Medicine?",
+  "a": "2026",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "never",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Peter Hegemann and Karl Deisseroth Awarded the 2026 Nobel Prize in Physiology or Medicine",
+  "url": "https://www.leopoldina.org/en/newsroom/detail/peter-hegemann-and-karl-deisseroth-awarded-the-2026-nobel-prize-in-physiology-or-medicine",
+  "sources": [
+   "https://www.leopoldina.org/en/newsroom/detail/peter-hegemann-and-karl-deisseroth-awarded-the-2026-nobel-prize-in-physiology-or-medicine"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 21,
+  "q": "What is the name of the light-sensitive protein discovered by Peter Hegemann and Georg Nagel?",
+  "a": "channelrhodopsin",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Channelrhodopsin",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Hegemann and Nagel discovered that _Chlamydomonas_ has a beautifully ingenious mechanism of light detection that relies on a single protein called channelrhodopsin.",
+  "url": "https://theconversation.com/how-pond-algae-led-to-a-nobel-prize-and-a-new-way-to-study-the-brain-293579",
+  "sources": [
+   "https://www.antibodysystem.com/archive/698.html",
+   "https://www.britannica.com/biography/Peter-Hegemann",
+   "https://theconversation.com/how-pond-algae-led-to-a-nobel-prize-and-a-new-way-to-study-the-brain-293579"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 22,
+  "q": "What happened to cells when Hegemann and Nagel placed channelrhodopsin into them, regardless of the cell type?",
+  "a": "They became light sensitive.",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "became light-sensitive",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "They found that regardless of which cell they put the protein in, those cells became light sensitive.",
+  "url": "https://www.eurekalert.org/news-releases/1146543",
+  "sources": [
+   "https://www.clinicallab.com/optogenetics-researchers-awarded-2026-nobel-prize-in-physiology-or-medicine-28820",
+   "https://www.eurekalert.org/news-releases/1146543",
+   "https://neurologytoday.aan.com/doi/10.1212/netod-blogs.10000042"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 23,
+  "q": "Which 2026 laureate introduced the channelrhodopsin gene into rat nerve cells?",
+  "a": "Karl Deisseroth",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth – awarded this year's medicine prize – transformed the protein, channelrhodopsin, into a light-controlled switch for nerve cells.",
+  "url": "https://www.instagram.com/p/DeHKPJ_l3Jl/",
+  "sources": [
+   "https://www.hhmi.org/news/karl-deisseroth-2026-nobel-prize-physiology-medicine",
+   "https://www.instagram.com/p/DeHKPJ_l3Jl/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 24,
+  "q": "What is the method for controlling nerve signals with light called?",
+  "a": "optogenetics",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Optogenetics",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics is a technique that makes specific neurons light-sensitive through genetic modification, then uses pulses of light to turn those neurons on or off with millisecond precision.",
+  "url": "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5712383/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 25,
+  "q": "What does optogenetics make it possible to switch on or off in a living brain?",
+  "a": "activity of individual nerve cells",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "neurons",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics helps them investigate that connection by using light to change the activity of selected cells.",
+  "url": "https://noldus.com/blog/optogenetics-study-brain-behavior",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063564/",
+   "https://noldus.com/blog/optogenetics-study-brain-behavior",
+   "https://en.wikipedia.org/wiki/Optogenetics"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 26,
+  "q": "Which body decided to award the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "Nobel Assembly at Karolinska Institutet",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Nobel Assembly at Karolinska Institutet",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The most recent Nobel prize was announced by the Nobel Assembly at Karolinska Institutet on 5 October 2026",
+  "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine",
+  "sources": [
+   "https://ki.se/en/about-ki/prizes-and-ceremonies/prizes-and-awards/the-nobel-prize-in-physiology-or-medicine",
+   "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 27,
+  "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?",
+  "a": "light-gated ion channels and optogenetics",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth, Peter Hegemann, and Georg Nagel receive the prize for their work on light-gated ion channels and optogenetics",
+  "url": "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 28,
+  "q": "What kind of protein is channelrhodopsin described as?",
+  "a": "a protein with unique properties",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "light-gated ion channel",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/19893752/",
+   "https://www.coursehero.com/tutors-problems/Physiology/42817907-Which-protein-activates-neurons-halorhodopsin-or-Channelrhodopsin-/",
+   "https://opto.creativebiomart.net/channelrhodopsins-structure-mechanism-and-applications.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 29,
+  "q": "What did optogenetics rapidly gain after its development?",
+  "a": "global impact",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "popularity",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics was rapidly and widely adopted all over the world.",
+  "url": "https://physicsworld.com/a/inventors-of-optogenetics-win-nobel-prize-in-physiology-or-medicine/",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6814250/",
+   "https://physicsworld.com/a/inventors-of-optogenetics-win-nobel-prize-in-physiology-or-medicine/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 30,
+  "q": "Karl Deisseroth, Peter Hegemann, and Georg Nagel shared which 2026 Nobel Prize?",
+  "a": "Physiology or Medicine",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics researchers win Nobel Prize in Physiology or Medicine — Karl Deisseroth, Peter Hegemann, and Georg Nagel receive the prize for their work on light-gated ion channels and optogenetics",
+  "url": "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+  "sources": [
+   "https://www.physiology.org/detail/news/2026/10/05/karl-deisseroth--peter-hegemann-and-georg-nagel-named-2026-nobel-laureates-in-physiology-or-medicine?SSO=Y",
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://www.leopoldina.org/en/newsroom/detail/peter-hegemann-and-karl-deisseroth-awarded-the-2026-nobel-prize-in-physiology-or-medicine"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 31,
+  "q": "Which two 2026 laureates discovered channelrhodopsin?",
+  "a": "Peter Hegemann and Georg Nagel",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "In the early 2000s, Nagel, Hegemann and colleagues discovered a genetically encoded algal light-gated ion channel, which they termed channelrhodopsin",
+  "url": "https://www.nature.com/collections/addjhidihf",
+  "sources": [
+   "https://www.mpg.de/27014852/congratulations-to-peter-hegemann-and-georg-nagel-on-their-nobel-prize-in-physiology-or-medicine",
+   "https://www.nature.com/collections/addjhidihf",
+   "https://www.statnews.com/2026/10/05/nobel-prize-medicine-2026-winner-deisseroth-hegemann-nagel/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 32,
+  "q": "What did optogenetics allow researchers to control with light?",
+  "a": "nerve signals",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "neurons",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "A technique called optogenetics allows brain researchers to use light to directly control the activity of different neurons in the brains of freely behaving animals.",
+  "url": "https://medschool.ucla.edu/research/themed-areas/neuroscience-research/brain-functioning/optogenetics",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063564/",
+   "https://medschool.ucla.edu/research/themed-areas/neuroscience-research/brain-functioning/optogenetics"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 33,
+  "q": "Which scientist made the light-controlled switch for nerve cells work in living mice brains?",
+  "a": "Karl Deisseroth",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "Karl Deisseroth",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Stanford University bioengineer Karl Deisseroth, who has used optogenetics in live mouse models since 2007, described the technique to a packed room of about 50 scientists",
+  "url": "https://www.thetransmitter.org/spectrum/let-there-be-light/",
+  "sources": [
+   "https://www.thetransmitter.org/spectrum/let-there-be-light/",
+   "https://azertag.az/en/xeber/scientists_have_built_an__039off_switch_039_for_the_brain-90441",
+   "https://www.nepm.org/2026-10-05/what-is-optogenetics-nobel-prize-winner-karl-deisseroth-explains-how-light-could-help-treat-brain-disorders"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 34,
+  "q": "Which scientist introduced the channelrhodopsin gene into rat nerve cells?",
+  "a": "Karl Deisseroth",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "Karl Deisseroth",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "The sources describe Deisseroth's Nobel Prize and optogenetics work generally, but none explicitly states that he introduced the channelrhodopsin gene into rat nerve cells.",
+  "url": null,
+  "sources": [
+   "https://nomisfoundation.ch/karl-deisseroth-awarded-2026-nobel-prize-in-physiology-or-medicine/",
+   "https://baike.baidu.com/en/item/Karl%20Deisseroth/6554122",
+   "https://abc7news.com/post/karl-deisseroth-stanford-professor-wins-nobel-prize-medicine-optogenetics-new-study-brain-using-light/19910448/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 35,
+  "q": "A lab wants to make a non-neuronal cell light-sensitive. Based on Hegemann and Nagel's finding, what protein should they introduce?",
+  "a": "channelrhodopsin",
+  "type": "use",
+  "page": 1,
+  "closed_book": "channelrhodopsin-2 (ChR2)",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Hegemann and Nagel paved the way for the creation of such a switch. In the 2000s, the pair discovered that a protein on the single-celled alga Chlamydomonas responds to light. Under a blue light, a channel on the protein opens, allowing charged ions into the cells. They called the protein channelrho",
+  "url": "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://en.wikipedia.org/wiki/Channelrhodopsin",
+   "https://ihssconnect.com/nobel-prize-goes-to-three-scientists-who-found-a-light-switch-for-the-brain/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 36,
+  "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?",
+  "a": "nerve cells",
+  "type": "use",
+  "page": 1,
+  "closed_book": "Rat hippocampal neurons.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth – awarded this year's medicine prize – transformed the protein, channelrhodopsin, into a light-controlled switch for nerve cells.",
+  "url": "https://www.instagram.com/p/DeHKPJ_l3Jl/",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4833251/",
+   "https://news.stanford.edu/stories/2026/10/karl-deisseroth-nobel-prize-physiology-medicine",
+   "https://www.instagram.com/p/DeHKPJ_l3Jl/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 37,
+  "q": "A neuroscientist wants to switch individual nerve cells on or off in a living brain using light. What method should they use?",
+  "a": "optogenetics",
+  "type": "use",
+  "page": 1,
+  "closed_book": "optogenetics",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics works like a precise, light-controlled switch for nerve cells in the brain.",
+  "url": "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5712383/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 38,
+  "q": "A scientist wants to trigger a nerve signal in channelrhodopsin-expressing rat nerve cells. What color light should they use?",
+  "a": "blue",
+  "type": "use",
+  "page": 1,
+  "closed_book": "Blue light.",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "It is a light-activated cation channel capable of transducing millisecond long flashes of blue light into defined spike trains as fast as 50 Hz.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3466483/",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3466483/",
+   "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+   "https://www.instagram.com/p/DeLaxTnDKNI/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 39,
+  "q": "A historian asks which 2026 laureate's later work showed the light-controlled switch worked in living mice. Who should they name?",
+  "a": "Karl Deisseroth",
+  "type": "use",
+  "page": 1,
+  "closed_book": "Karl Deisseroth",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The 2026 medicine laureate Karl Deisseroth successfully activated nerve cells in the brains of living mice.",
+  "url": "https://x.com/i/web/status/2127420898806267906",
+  "sources": [
+   "https://www.hhmi.org/news/karl-deisseroth-2026-nobel-prize-physiology-medicine",
+   "https://biox.stanford.edu/highlight/karl-deisseroth-awarded-2026-nobel-prize-physiology-or-medicine",
+   "https://x.com/i/web/status/2127420898806267906"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 40,
+  "q": "Name the three 2026 Nobel Prize in Physiology or Medicine laureates.",
+  "a": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth, Peter Hegemann and Georg Nagel Named 2026 Nobel Laureates in Physiology or Medicine",
+  "url": "https://www.physiology.org/detail/news/2026/10/05/karl-deisseroth--peter-hegemann-and-georg-nagel-named-2026-nobel-laureates-in-physiology-or-medicine?SSO=Y",
+  "sources": [
+   "https://www.physiology.org/detail/news/2026/10/05/karl-deisseroth--peter-hegemann-and-georg-nagel-named-2026-nobel-laureates-in-physiology-or-medicine?SSO=Y"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 41,
+  "q": "What technique did the discoveries of the 2026 medicine laureates lead to?",
+  "a": "optogenetics",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "awarded jointly to Karl Deisseroth, Peter Hegemann and Georg Nagel \"for discoveries leading to optogenetics, which makes it possible to switch on, or off, the activity of individual nerve cells in a living brain\"",
+  "url": "https://www.nature.com/collections/addjhidihf",
+  "sources": [
+   "https://www.nature.com/collections/addjhidihf",
+   "https://ieeephotonics.org/news/shining-a-light-on-discovery-optogenetics-and-the-2026-nobel-prize-in-medicine/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 42,
+  "q": "What does optogenetics allow researchers to switch on or off in a living brain?",
+  "a": "activity of individual nerve cells",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "neurons",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "neuroscientists dreamed of a neuronal switch, a tool to turn specific neurons on or off with great precision",
+  "url": "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063564/",
+   "https://noldus.com/blog/optogenetics-study-brain-behavior"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 43,
+  "q": "What is the title of Georg Nagel's 2026 Nobel lecture in physiology or medicine?",
+  "a": "From Bacteriorhodopsin via Channelrhodopsin to Optogenetics",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The source announces the 2026 Nobel Prize to Deisseroth, Hegemann, and Nagel for optogenetics discoveries, but does not mention any Nobel lecture title.",
+  "url": "https://www.antibodysystem.com/archive/698.html",
+  "sources": [
+   "https://www.antibodysystem.com/archive/698.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 44,
+  "q": "Which 2026 medicine laureate was photographed with family at the laureate Get together at the Nobel Prize Museum?",
+  "a": "Georg Nagel",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "1) Medicine laureate Georg Nagel with his family",
+  "url": "https://www.instagram.com/p/DgnFwyKjNWI/",
+  "sources": [
+   "https://www.instagram.com/p/DgnFwyKjNWI/",
+   "https://x.com/i/web/status/2129578400637505770",
+   "https://www.mpg.de/27014852/congratulations-to-peter-hegemann-and-georg-nagel-on-their-nobel-prize-in-physiology-or-medicine"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 45,
+  "q": "Which molecule appears in both Peter Hegemann's and Georg Nagel's 2026 Nobel lecture titles?",
+  "a": "Channelrhodopsin",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source mentions the titles of Peter Hegemann's or Georg Nagel's 2026 Nobel lectures; they only describe the discovery of channelrhodopsin as a light-gated ion channel.",
+  "url": null,
+  "sources": [
+   "https://www.antibodysystem.com/archive/698.html",
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 46,
+  "q": "Which molecule appears in Georg Nagel's 2026 Nobel lecture title but not in Peter Hegemann's?",
+  "a": "Bacteriorhodopsin",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source mentions the titles of the 2026 Nobel lectures by Georg Nagel or Peter Hegemann; they only report the prize award for 'light-gated ion channels and optogenetics'.",
+  "url": null,
+  "sources": [
+   "https://www.mpg.de/27014852/congratulations-to-peter-hegemann-and-georg-nagel-on-their-nobel-prize-in-physiology-or-medicine",
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 47,
+  "q": "Which 2026 medicine laureate's lecture title includes the word 'Animals'?",
+  "a": "Karl Deisseroth",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source states the lecture titles; source [0] only describes the lectures generally ('millisecond control of genetically defined neurons in freely moving animals') without giving a title containing 'Animals', and source [1] does not mention lecture titles at all.",
+  "url": null,
+  "sources": [
+   "https://singjupost.com/2026-nobel-prize-lectures-in-physiology-or-medicine-w-peter-hegemann-georg-nagel-karl-deisseroth-transcript/",
+   "https://www.mbl.edu/news/mbl-alumnus-karl-deisseroth-wins-2026-nobel-prize-physiology-or-medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 48,
+  "q": "Who illustrated the 2026 medicine discovery for the Nobel Committee for Physiology or Medicine?",
+  "a": "Mattias Karlén",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The source covers Karl Deisseroth winning the 2026 Nobel Prize in physiology or medicine for optogenetics but says nothing about who illustrated the discovery for the Nobel Committee.",
+  "url": null,
+  "sources": [
+   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 49,
+  "q": "What organization produced the illustration of the 2026 medicine discovery?",
+  "a": "The Nobel Committee for Physiology or Medicine",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://www.nature.com/collections/addjhidihf"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 50,
+  "q": "Which 2026 medicine laureate gave the lecture titled 'From Bacteriorhodopsin via Channelrhodopsin to Optogenetics'?",
+  "a": "Georg Nagel",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention any Nobel lecture titles; they only list the 2026 laureates (Deisseroth, Hegemann, Nagel) and describe the optogenetics discoveries.",
+  "url": null,
+  "sources": [
+   "https://updatesinmedicine.com/articles/nobel-medicine-2026-optogenetics",
+   "https://www.tutor2u.net/hsc/blog/in-the-news-teaching-activity-nobel-prize-2nd-november-2026",
+   "https://ffppod.com/episodes/ep61"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 51,
+  "q": "Which two 2026 medicine laureates' lecture titles both include Channelrhodopsin?",
+  "a": "Peter Hegemann and Georg Nagel",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The sources describe the 2026 Nobel Prize in Physiology or Medicine lectures by Peter Hegemann, Georg Nagel and Karl Deisseroth, but neither source states the individual lecture titles, so it cannot be verified which two titles include 'Channelrhodopsin'.",
+  "url": null,
+  "sources": [
+   "https://singjupost.com/2026-nobel-prize-lectures-in-physiology-or-medicine-w-peter-hegemann-georg-nagel-karl-deisseroth-transcript/",
+   "https://www.mpg.de/27014852/congratulations-to-peter-hegemann-and-georg-nagel-on-their-nobel-prize-in-physiology-or-medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 52,
+  "q": "Which 2026 medicine laureate's lecture title includes Bacteriorhodopsin?",
+  "a": "Georg Nagel",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The sources identify the 2026 medicine laureates (Deisseroth, Hegemann, Nagel) but say nothing about Nobel lecture titles or Bacteriorhodopsin.",
+  "url": null,
+  "sources": [
+   "https://nomisfoundation.ch/karl-deisseroth-awarded-2026-nobel-prize-in-physiology-or-medicine/",
+   "https://biox.stanford.edu/highlight/karl-deisseroth-awarded-2026-nobel-prize-physiology-or-medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 53,
+  "q": "Which 2026 medicine laureate's lecture title includes the word 'Animals'?",
+  "a": "Karl Deisseroth",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source states the lecture titles; source [0] only describes the lectures generally ('millisecond control of genetically defined neurons in freely moving animals') without giving a title containing 'Animals', and source [1] does not mention lecture titles at all.",
+  "url": null,
+  "sources": [
+   "https://singjupost.com/2026-nobel-prize-lectures-in-physiology-or-medicine-w-peter-hegemann-georg-nagel-karl-deisseroth-transcript/",
+   "https://www.mbl.edu/news/mbl-alumnus-karl-deisseroth-wins-2026-nobel-prize-physiology-or-medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 54,
+  "q": "What did Mattias Karlén illustrate for the Nobel Committee for Physiology or Medicine?",
+  "a": "the 2026 medicine discovery",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "The 2021 Nobel Prize in Physiology or Medicine.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Diagram illustrating how channelrhodopsin activates nerve cells with light... © The Nobel Committee for Physiology or Medicine. Ill. Mattias Karlén",
+  "url": "https://www.clinicallab.com/optogenetics-researchers-awarded-2026-nobel-prize-in-physiology-or-medicine-28820",
+  "sources": [
+   "https://www.clinicallab.com/optogenetics-researchers-awarded-2026-nobel-prize-in-physiology-or-medicine-28820",
+   "https://www.antibodysystem.com/archive/698.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 55,
+  "q": "A student wants to attend the 2026 Nobel lecture about bacteriorhodopsin and optogenetics. Which laureate is giving it?",
+  "a": "Georg Nagel",
+  "type": "use",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources name the three 2026 laureates (Deisseroth, Hegemann, Nagel) for optogenetics, but none state who is giving a Nobel lecture about bacteriorhodopsin.",
+  "url": null,
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://allsci.com/news/biotech/2026-nobel-prize-karolinska-institutet-awards-in/",
+   "https://biomedicalprograms.georgetown.edu/news/nobel-prize-honors-discovery-that-transformed-neuroscience-at-georgetown-and-beyond/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 56,
+  "q": "A researcher wants to switch off a specific nerve cell in a living mouse brain using light. Which 2026 Nobel Prize-winning technique should they use?",
+  "a": "optogenetics",
+  "type": "use",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "This year's Nobel Prize in Physiology or Medicine went to three scientists who laid the foundations for optogenetics... Optogenetics works like a precise, light-controlled switch for nerve cells in the brain.",
+  "url": "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+   "https://www.hinnclinic.com/en/journal/optogenetics-nobel-prize-2026/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 57,
+  "q": "A journalist wants to interview the 2026 medicine laureate whose lecture title mentions animals. Who is it?",
+  "a": "Karl Deisseroth",
+  "type": "use",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources confirm Deisseroth, Hegemann and Nagel shared the 2026 medicine prize, but none mention any Nobel lecture titles or one mentioning animals.",
+  "url": null,
+  "sources": [
+   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html",
+   "https://open.spotify.com/episode/6FsfACMsfNxPAp0aoDutsU",
+   "https://www.wbur.org/hereandnow/2026/10/05/karl-deisseroth-nobel-prize"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 58,
+  "q": "A historian is looking for the 2026 medicine laureate photographed with family at the Nobel Prize Museum Get together. Who is it?",
+  "a": "Georg Nagel",
+  "type": "use",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "1) Medicine laureate Georg Nagel with his family",
+  "url": "https://www.instagram.com/p/DgnFwyKjNWI/",
+  "sources": [
+   "https://www.instagram.com/p/DgnFwyKjNWI/",
+   "https://nordiclifescience.org/georg-nagel-the-plant-physiologist-who-followed-a-surprise/",
+   "https://x.com/i/web/status/2129578400637505770"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 59,
+  "q": "A student is writing about the molecule common to Peter Hegemann's and Georg Nagel's lecture titles. What molecule is it?",
+  "a": "Channelrhodopsin",
+  "type": "use",
+  "page": 2,
+  "closed_book": "channelrhodopsin",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Molecule of the Month: Channelrhodopsin... The 2026 Nobel Prize in Physiology or Medicine was awarded to Peter Hegemann, Georg Nagel, and Karl Deisseroth for developing optogenetics, a technique that uses light-gated ion channels, such as channelrhodopsins",
+  "url": "https://pdb101.rcsb.org/motm/324",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3569634/",
+   "https://pdb101.rcsb.org/motm/324",
+   "https://www.britannica.com/biography/Peter-Hegemann"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 60,
+  "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?",
+  "a": "Physiology or Medicine",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The 2026 Nobel Prize in Physiology or Medicine has been awarded to Karl Deisseroth, Peter Hegemann and Georg Nagel for their work in optogenetics",
+  "url": "https://www.nature.com/articles/d41586-026-03185-x",
+  "sources": [
+   "https://www.nature.com/articles/d41586-026-03185-x",
+   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 61,
+  "q": "What technique can switch individual nerve cells on or off in a living brain?",
+  "a": "Optogenetics",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "optogenetics",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics is a technique that makes specific neurons light-sensitive through genetic modification, then uses pulses of light to turn those neurons on or off with millisecond precision.",
+  "url": "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+  "sources": [
+   "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+   "https://en.wikipedia.org/wiki/Optogenetics",
+   "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 62,
+  "q": "Approximately how much does the human brain weigh according to the page?",
+  "a": "Around 1.3 kilograms",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "about 3 pounds (1.4 kg)",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The adult human brain weighs on average about 1.3kg (2.9lb).",
+  "url": "https://en.wikipedia.org/wiki/Brain_size",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brain_size",
+   "https://faculty.washington.edu/chudler/ffacts.html",
+   "https://morgridge.org/blue-sky/how-much-does-a-human-brain-typically-weigh/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 63,
+  "q": "In the 20th century, what did researchers successfully identify about the brain?",
+  "a": "Which regions govern various physiological functions",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "neuroplasticity",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Source 0 is truncated before the 20th-century section; source 2 only states 'Early in the twentieth century, scientists divided the brain into approximately 50 regions based on... Histological features' — it does not state that researchers identified which regions govern various physiological functi",
+  "url": null,
+  "sources": [
+   "https://qbi.uq.edu.au/understanding-brain-brief-history",
+   "https://www.ncbi.nlm.nih.gov/books/NBK234157/",
+   "https://quizlet.com/555167457/flashcards?funnelUUID=d9c8751c-6ad5-4ed2-9aff-84eb4c7179c7"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 64,
+  "q": "What did older brain methods fail to prove?",
+  "a": "That a specific type of nerve cell directly caused a certain feeling or behaviour",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "that the brain is the source of the mind",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources discuss older brain methods or what they failed to prove about nerve cells causing feelings or behaviour.",
+  "url": null,
+  "sources": [
+   "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron",
+   "https://medlineplus.gov/ency/article/004023.htm",
+   "https://qbi.uq.edu.au/memory/how-are-memories-formed"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 65,
+  "q": "Who envisioned activating individual nerve cells in a living brain?",
+  "a": "Francis Crick",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Francis Crick",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Francis Crick ... envisioned a method where light could be used to rapidly signal neurons of one or more types to be turned on and off.",
+  "url": "https://www.asbmb.org/asbmb-today/science/102026/optogenetics-asymmetric-synthesis-2026-nobel-prize",
+  "sources": [
+   "https://www.linkedin.com/posts/dr-rajiv-kumar-jain-568a0910_optogenetic-control-of-nerve-cells-in-a-living-activity-7512816246904619008-KHnN",
+   "https://www.asbmb.org/asbmb-today/science/102026/optogenetics-asymmetric-synthesis-2026-nobel-prize",
+   "https://www.the-scientist.com/how-being-man-s-best-friend-has-shaped-dogs-brains-74871"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 66,
+  "q": "What did Crick conclude would be ideal to match the rapid signals in nerve cells?",
+  "a": "Light",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "claustrum",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "This seems rather far-fetched but it is conceivable that molecular biologists could engineer a particular cell type to be sensitive to light.",
+  "url": "https://neuwritesd.org/2015/12/10/a-toast-to-optogenetics/",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5712383/",
+   "https://news.cornell.edu/stories/2004/03/weill-cornell-researchers-solve-30-year-puzzle-nerve-cell-function",
+   "https://neuwritesd.org/2015/12/10/a-toast-to-optogenetics/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 67,
+  "q": "What did the 2026 laureates discover that acts as a switch for nerve cells?",
+  "a": "A molecular switch",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth, Peter Hegemann and Georg Nagel have been awarded the 2026 Nobel Prize in Physiology or Medicine for their discoveries behind optogenetics, a method that makes it possible to switch nerve cells in the brain on and off using light.",
+  "url": "https://news.ki.se/the-discovery-sheds-light-on-the-brains-mysteries-there-is-a-before-and-an-after",
+  "sources": [
+   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html",
+   "https://news.ki.se/the-discovery-sheds-light-on-the-brains-mysteries-there-is-a-before-and-an-after"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 68,
+  "q": "Besides memories and feelings, what can optogenetics drive?",
+  "a": "Behaviours",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "behavior",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Rapid regulation of depression-related behaviours by control of midbrain dopamine neurons",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833017/",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833017/",
+   "https://medschool.ucla.edu/research/themed-areas/neuroscience-research/brain-functioning/optogenetics",
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 69,
+  "q": "What is Chlamydomonas famous for?",
+  "a": "Swimming towards light",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "model organism for flagellar motility and photosynthesis",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Lack of light made Chlamydomonas and Volvox swim to an area where they could get enough light to photosynthesize. Chlamydomonas and Volvox swim toward the light.",
+  "url": "https://knowledge.carolina.com/carolina-essentials/survival-swim-to-light/",
+  "sources": [
+   "https://www.researchgate.net/publication/346102865_Swimming_Characteristics_of_Chlamydomonas_reinhardtii",
+   "https://www.sciencedaily.com/releases/2017/09/170929112957.htm",
+   "https://knowledge.carolina.com/carolina-essentials/survival-swim-to-light/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 70,
+  "q": "What did Hegemann measure with minuscule electrodes in Chlamydomonas?",
+  "a": "Electrical signals when the eyespot was illuminated",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "photocurrents",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1301883/",
+   "https://pubmed.ncbi.nlm.nih.gov/22384359/",
+   "https://www.ibsafoundation.org/en/blog/studying-neurons-with-the-help-of-the-eyes-of-algae"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 71,
+  "q": "What did Crick investigate a few decades after the DNA double helix discovery?",
+  "a": "Mechanisms underlying human consciousness",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "consciousness",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.sciencehistory.org/education/scientific-biographies/francis-crick-rosalind-franklin-james-watson-and-maurice-wilkins/",
+   "https://www.nature.com/scitable/topicpage/discovery-of-dna-structure-and-function-watson-397/",
+   "https://profiles.nlm.nih.gov/spotlight/sc/feature/doublehelix"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 72,
+  "q": "What can optogenetics create?",
+  "a": "Feelings",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "false memories",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources describe optogenetics as a tool to study/control circuits (e.g., 'using light to control brain circuits, bringing memories to life and driving behaviors' [1]; 'optogenetics sheds light on the previously unanswered questions' about emotion and motivation [2]), but none state that optogenetics",
+  "url": null,
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833017/",
+   "https://www.instagram.com/p/DeId8n3gAO6/",
+   "https://www.frontiersin.org/research-topics/1738/neural-circuits-underlying-emotion-and-motivation-insights-from-optogenetics-and-pharmacogenetics/magazine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 73,
+  "q": "What can optogenetics study?",
+  "a": "Types of neurons involved in psychiatric and neurological disorders",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "Neural circuits",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The development of optogenetics has provided researchers with a powerful set of tools to manipulate neural activity in genetically defined populations of cells in a pathway-specific manner... investigators have made rapid progress in defining the neural circuitry responsible for both psychiatric dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114904/",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698221/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114904/",
+   "https://psychscenehub.com/psychinsights/optogenetics-in-psychiatry-2/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 74,
+  "q": "What did Hegemann ask about Chlamydomonas?",
+  "a": "How can it react so rapidly to light?",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "How does Chlamydomonas see?",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "it began with a question: how could a tiny green alga called Chlamydomonas react so rapidly to light?",
+  "url": "https://x.com/i/web/status/2108923017153650968",
+  "sources": [
+   "https://x.com/i/web/status/2108923017153650968",
+   "https://www.instagram.com/p/DeWkh-SFxC-/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 75,
+  "q": "A lab wants to turn a chosen neuron type on or off in a living mouse brain using light. What technique should they use?",
+  "a": "Optogenetics",
+  "type": "use",
+  "page": 3,
+  "closed_book": "optogenetics",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics is a technique that makes specific neurons light-sensitive through genetic modification, then uses pulses of light to turn those neurons on or off with millisecond precision.",
+  "url": "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063564/",
+   "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+   "https://noldus.com/blog/optogenetics-study-brain-behavior"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 76,
+  "q": "A researcher wants to create a feeling in an animal by light-stimulating neurons. What does the page say optogenetics can create?",
+  "a": "Feelings",
+  "type": "use",
+  "page": 3,
+  "closed_book": "a feeling of reward",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention optogenetics or light-stimulating neurons to create feelings.",
+  "url": null,
+  "sources": [
+   "https://quizlet.com/718555755/psychology-flash-cards/",
+   "https://quizlet.com/702382060/ch-1-quiz-flash-cards/",
+   "https://quizlet.com/546613344/psych-273-flash-cards/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 77,
+  "q": "A scientist wants to study neurons involved in schizophrenia and Alzheimer's using light. What category of disorders does the page say optogenetics can help study?",
+  "a": "Psychiatric and neurological disorders",
+  "type": "use",
+  "page": 3,
+  "closed_book": "neurological and psychiatric disorders",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "optogenetic therapy was not yet ready for use in the investigative treatment of neurological or psychiatric conditions in humans",
+  "url": "https://www.ebsco.com/research-starters/health-and-medicine/optogenetics/",
+  "sources": [
+   "https://www.ebsco.com/research-starters/health-and-medicine/optogenetics/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698221/",
+   "https://www.scientificamerican.com/article/optogenetics-controlling/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 78,
+  "q": "A student wants to identify the molecule that lets Chlamydomonas's eyespot capture light. What molecule should they name?",
+  "a": "Retinal",
+  "type": "use",
+  "page": 3,
+  "closed_book": "channelrhodopsin",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "all-trans-retinal is the native molecule that is available to be incorporated into the rhodopsin of Chlamydomonas and therefore forms the functioning chromophore on binding",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1775526/",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/1775526/",
+   "https://theconversation.com/how-pond-algae-led-to-a-nobel-prize-and-a-new-way-to-study-the-brain-293579",
+   "https://en.wikipedia.org/wiki/Eyespot_apparatus"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 79,
+  "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?",
+  "a": "Half a millisecond",
+  "type": "use",
+  "page": 3,
+  "closed_book": "20 microseconds",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Hegemann discovered that the organism reacted just half a millisecond after light reached the eyespot.",
+  "url": "https://www.the-scientist.com/how-being-man-s-best-friend-has-shaped-dogs-brains-74871",
+  "sources": [
+   "https://x.com/i/web/status/2108923017153650968",
+   "https://www.the-scientist.com/how-being-man-s-best-friend-has-shaped-dogs-brains-74871"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 80,
+  "q": "How many scientists shared the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "three",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Three scientists won the 2026 Nobel Prize in physiology or medicine Monday",
+  "url": "https://www.nbcnews.com/world/europe/nobel-prize-medicine-2026-karl-deisseroth-peter-hegemann-georg-nagel-rcna601564",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine",
+   "https://www.nbcnews.com/world/europe/nobel-prize-medicine-2026-karl-deisseroth-peter-hegemann-georg-nagel-rcna601564"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 81,
+  "q": "Who is the first-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "Karl Deisseroth",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth Awarded the 2026 Nobel Prize in Physiology or Medicine",
+  "url": "https://www.hhmi.org/news/karl-deisseroth-2026-nobel-prize-physiology-medicine",
+  "sources": [
+   "https://www.hhmi.org/news/karl-deisseroth-2026-nobel-prize-physiology-medicine",
+   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 82,
+  "q": "Who is the second-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "Peter Hegemann",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "contradicted",
+  "evidence": "Peter Hegemann and Karl Deisseroth Awarded the 2026 Nobel Prize in Physiology or Medicine",
+  "url": "https://www.leopoldina.org/en/newsroom/detail/peter-hegemann-and-karl-deisseroth-awarded-the-2026-nobel-prize-in-physiology-or-medicine",
+  "sources": [
+   "https://www.leopoldina.org/en/newsroom/detail/peter-hegemann-and-karl-deisseroth-awarded-the-2026-nobel-prize-in-physiology-or-medicine"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 83,
+  "q": "Who is the third-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "Georg Nagel",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth, Peter Hegemann and Georg Nagel Named 2026 Nobel Laureates in Physiology or Medicine",
+  "url": "https://www.physiology.org/detail/news/2026/10/05/karl-deisseroth--peter-hegemann-and-georg-nagel-named-2026-nobel-laureates-in-physiology-or-medicine?SSO=Y",
+  "sources": [
+   "https://www.physiology.org/detail/news/2026/10/05/karl-deisseroth--peter-hegemann-and-georg-nagel-named-2026-nobel-laureates-in-physiology-or-medicine?SSO=Y"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 84,
+  "q": "In which year was the Nobel Prize in Physiology or Medicine awarded for light-gated ion channels and optogenetics?",
+  "a": "2026",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The 2026 Nobel Prize in Physiology or Medicine has been awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics.\"",
+  "url": "https://www.antibodysystem.com/archive/698.html",
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://www.antibodysystem.com/archive/698.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 85,
+  "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?",
+  "a": "light-gated ion channels and optogenetics",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics.\"",
+  "url": "https://www.antibodysystem.com/archive/698.html",
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://www.antibodysystem.com/archive/698.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 86,
+  "q": "What type of ion channels are cited in the 2026 Physiology or Medicine prize?",
+  "a": "light-gated ion channels",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The Nobel Prize in Physiology or Medicine 2026 has been awarded to Karl Deisseroth, MD, PhD, Peter Hegemann, PhD, and Georg Nagel, PhD, for their discoveries of light-gated ion channels and optogenetics.",
+  "url": "https://www.genengnews.com/topics/translational-medicine/2026-nobel-prize-for-physiology-and-medicine-goes-to-optogenetics-light-gated-ion-channels/",
+  "sources": [
+   "https://www.genengnews.com/topics/translational-medicine/2026-nobel-prize-for-physiology-and-medicine-goes-to-optogenetics-light-gated-ion-channels/",
+   "https://www.antibodysystem.com/archive/698.html",
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 87,
+  "q": "What is the title of the scientific background for the 2026 Physiology or Medicine prize?",
+  "a": "Optogenetics. Discovery of a neuronal switch",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source mentions the scientific background document or its title; they only describe the prize citation 'for discoveries leading to optogenetics...'",
+  "url": null,
+  "sources": [
+   "https://www.nature.com/collections/addjhidihf",
+   "https://www.scientificamerican.com/article/2026-nobel-prize-in-physiology-or-medicine-awarded-to-karl-deisseroth-george-nagel-and-peter-hegemann-for-work-on-optogenetics/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 88,
+  "q": "What is the title of the popular information for the 2026 Physiology or Medicine prize?",
+  "a": "A light-sensitive algal protein energised neuroscience",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source states the title of the Nobel Prize's 'popular information' document. Source [0] gives a news headline ('Discovery of light-activated proteins and their application in neuroscience wins Nobel prize in medicine') and source [1] gives the prize citation ('for their discoveries concernin",
+  "url": null,
+  "sources": [
+   "https://www.chemistryworld.com/news/discovery-of-light-activated-proteins-and-their-application-in-neuroscience-wins-nobel-prize-in-medicine/4024323.article",
+   "https://www.incf.org/blog/light-sensitive-algae-neural-circuits-what-2026-nobel-prize-tells-us-about-modern-neuroscience"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 89,
+  "q": "What long-standing research dream is mentioned as motivation for the 2026 Physiology or Medicine prize?",
+  "a": "understanding how the brain forms memories, feelings and behaviours",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "It reveals how nerve cells shape memories, feelings and behaviours in the living brain.",
+  "url": "https://www.ddw-online.com/2026-nobel-laureates-laid-the-foundation-of-a-new-era-in-neuroscience-44176-202610/",
+  "sources": [
+   "https://www.linkedin.com/posts/nobelprize_to-understand-how-the-brain-forms-memories-activity-7512808613493706752-50Sw",
+   "https://www.ddw-online.com/2026-nobel-laureates-laid-the-foundation-of-a-new-era-in-neuroscience-44176-202610/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 90,
+  "q": "If the popular information title mentions a light-sensitive algal protein energising neuroscience, what protein is named?",
+  "a": "light-sensitive algal protein",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "Channelrhodopsin",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The discovery of a light-sensitive protein in _Chlamydomonas_ led to optogenetics, a technique that allows researchers to activate or inhibit selected nerve cells using light",
+  "url": "https://www.medicalacademic.co.za/articles/from-algae-to-the-brain-nobel-prize-recognises-the-power-of-light",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/10/261018205037.htm",
+   "https://www.medicalacademic.co.za/articles/from-algae-to-the-brain-nobel-prize-recognises-the-power-of-light",
+   "https://www.natureworldnews.com/articles/73446/20261006/nobel-prize-medicine-honors-light-sensing-pond-alga-protein-that-became-switch-brain-cells.htm"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 91,
+  "q": "If optogenetics is used in laboratories around the world, what does it reveal?",
+  "a": "the brain's mysteries",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "the neural basis of behavior",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The discovery sheds light on the brain's mysteries: \"There is a before and an after\"",
+  "url": "https://news.ki.se/the-discovery-sheds-light-on-the-brains-mysteries-there-is-a-before-and-an-after",
+  "sources": [
+   "https://www.pbs.org/newshour/health/watch-live-winner-of-the-2026-nobel-prize-in-medicine-is",
+   "https://news.ki.se/the-discovery-sheds-light-on-the-brains-mysteries-there-is-a-before-and-an-after",
+   "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 92,
+  "q": "If optogenetics can switch individual nerve cells on or off, in what type of brain does it do this?",
+  "a": "living brain",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "living brain",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "They had created a false memory. In a living brain. With light.",
+  "url": "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+   "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 93,
+  "q": "If the 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning light-gated ion channels and optogenetics, what year was it?",
+  "a": "2026",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "2026",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The 2026 Nobel Prize in Physiology or Medicine has been awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics.\"",
+  "url": "https://www.antibodysystem.com/archive/698.html",
+  "sources": [
+   "https://www.antibodysystem.com/archive/698.html",
+   "https://www.nature.com/collections/addjhidihf"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 94,
+  "q": "If the scientific background is titled 'Optogenetics. Discovery of a neuronal switch,' what is the neuronal switch called?",
+  "a": "optogenetics",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "channelrhodopsin-2 (ChR2)",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics works like a precise, light-controlled switch for nerve cells in the brain.",
+  "url": "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Optogenetics",
+   "https://www.smithsonianmag.com/smart-news/trio-of-scientists-wins-medicine-nobel-for-a-method-to-turn-nerve-cells-on-and-off-with-light-helping-to-unravel-the-brains-mysteries-180989618/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155186/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 95,
+  "q": "A lab wants to turn a specific neuron in a living mouse brain on or off using light. Which 2026 Nobel-honored method should they use?",
+  "a": "optogenetics",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "On October 5, 2026, the Nobel Assembly at Karolinska Institutet awarded the Nobel Prize in Physiology or Medicine to Karl Deisseroth, Peter Hegemann and Georg Nagel... 'for their discoveries concerning light-gated ion channels and optogenetics.' Optogenetics lets scientists switch specific brain cel",
+  "url": "https://about.dandiarchive.org/blog/2026/10/05/optogenetics-nobel/",
+  "sources": [
+   "https://www.science.org/content/article/method-controlling-brain-cells-light-wins-nobel",
+   "https://about.dandiarchive.org/blog/2026/10/05/optogenetics-nobel/",
+   "https://brainhealthinstitute.rutgers.edu/2026/10/14/nobel-prize-honors-optogenetics-a-light-based-technique-powering-discoveries-at-rutgers/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 96,
+  "q": "A researcher wants to know what optogenetics can switch on or off in a living brain. What should they answer?",
+  "a": "activity of individual nerve cells",
+  "type": "use",
+  "page": 4,
+  "closed_book": "neurons",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "turn neurons on or off in milliseconds",
+  "url": "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063564/",
+   "https://kids.frontiersin.org/articles/10.3389/frym.2017.00051",
+   "https://neurosity.co/guides/what-is-optogenetics-controlling-neurons-light"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 97,
+  "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?",
+  "a": "Physiology or Medicine",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Optogenetics researchers win Nobel Prize in Physiology or Medicine ... Karl Deisseroth, Peter Hegemann, and Georg Nagel receive the prize for their work on light-gated ion channels and optogenetics",
+  "url": "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://www.instagram.com/p/DeJb2dEx6HU/",
+   "https://www.antibodysystem.com/archive/698.html"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 98,
+  "q": "A textbook chapter on optogenetics needs the 2026 Nobel citation. What is the citation?",
+  "a": "for their discoveries concerning light-gated ion channels and optogenetics",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The 2026 Nobel Prize in Physiology or Medicine was awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics\"",
+  "url": "https://brainhealthinstitute.rutgers.edu/2026/10/14/nobel-prize-honors-optogenetics-a-light-based-technique-powering-discoveries-at-rutgers/",
+  "sources": [
+   "https://www.antibodysystem.com/archive/698.html",
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://brainhealthinstitute.rutgers.edu/2026/10/14/nobel-prize-honors-optogenetics-a-light-based-technique-powering-discoveries-at-rutgers/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 99,
+  "q": "A journalist needs the names of the 2026 Physiology or Medicine laureates for a story on optogenetics. Who are they?",
+  "a": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Karl Deisseroth, Peter Hegemann, and Georg Nagel receive the prize for their work on light-gated ion channels and optogenetics",
+  "url": "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+  "sources": [
+   "https://cen.acs.org/people/nobel-prize/nobel-2026-physiology-medicine/104/web/2026/10",
+   "https://sciencemediacentre.es/en/nobel-prize-medicine-or-physiology-awarded-deisseroth-hegemann-and-nagel-their-discoveries-light",
+   "https://www.physiology.org/detail/news/2026/10/05/karl-deisseroth--peter-hegemann-and-georg-nagel-named-2026-nobel-laureates-in-physiology-or-medicine?SSO=Y"
+  ],
+  "vetted": true
+ }
+]

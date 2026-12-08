@@ -1,0 +1,1410 @@
+[
+ {
+  "i": 0,
+  "q": "Name the Argentine forward at the top of the listed Golden Boot scorers with 8 goals.",
+  "a": "Lionel Messi",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Guillermo Stábile",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Source [1] discusses a World Cup Golden Boot tracker involving Messi and Mbappe but gives no scorer list or goal counts; source [2] refers to an MLS Golden Boot won with 26 goals, not 8. No source lists an Argentine forward topping Golden Boot scorers with 8 goals.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lionel_Messi",
+   "https://sports.yahoo.com/articles/golden-boot-tracker-messi-needs-233525278.html",
+   "https://www.instagram.com/p/DgCXmjhKUaN/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 1,
+  "q": "Which Spanish defender recorded 690 passes?",
+  "a": "Pau Cubarsi",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Sergio Ramos",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://rfef.es/en/noticias/rodri-laporte-and-cubarsi-The-World-Cups-Passing-Masters",
+   "https://en.wikipedia.org/wiki/Pau_Cubars%C3%AD",
+   "https://www.vavel.com/en-us/data/pau-cubarsi/bio/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 2,
+  "q": "Which Argentine midfielder recorded 565 passes?",
+  "a": "Leandro Paredes",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Enzo Fernández",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The source describes Leandro Paredes as an Argentine midfielder but never mentions a count of 565 passes.",
+  "url": null,
+  "sources": [
+   "https://www.instagram.com/p/DdQh-GDOj8f/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 3,
+  "q": "Which English defender recorded 532 passes?",
+  "a": "Marc Guehi",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Harry Maguire",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a count of 532 passes; the Premier League stats page for Marc Guéhi shows appearances/goals/assists but no pass total.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marc_Gu%C3%A9hi",
+   "https://www.premierleague.com/en/players/209036/marc-guehi/stats",
+   "https://www.espn.com/soccer/player/_/id/265907/marc-guehi"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 4,
+  "q": "Which Spanish forward made 27 attempts at goal?",
+  "a": "Lamine Yamal",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "David Villa",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lamine_Yamal",
+   "https://www.fcbarcelona.com/en/football/first-team/players/129404/lamine-yamal-nasraoui-ebana",
+   "https://www.instagram.com/p/DaopC6njqGN/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 5,
+  "q": "Which Spanish goalkeeper played 857.42 minutes?",
+  "a": "Unai Simon",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Iker Casillas",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources describe Unai Simón as Spain's goalkeeper and mention a 518-minute clean-sheet record, but none state a figure of 857.42 minutes played.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Unai_Sim%C3%B3n",
+   "https://www.espn.com/soccer/story/_/id/49253939/spain-goalkeeper-unai-simon-sets-world-cup-record-clean-sheets",
+   "https://ballondor.com/news/posts/unai-simon-broke-a-world-record-and-rewrote-world-cup-history"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 6,
+  "q": "Which French forward covered 84499.58 m?",
+  "a": "Michael Olise",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Antoine Griezmann",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a distance of 84499.58 m; the sources only identify Michael Olise as a French footballer/forward without any distance-covered statistic.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Olise",
+   "https://www.transfermarkt.us/michael-olise/profil/spieler/566723",
+   "https://sports.yahoo.com/articles/france-star-michael-olise-hit-222158548.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 7,
+  "q": "Which Moroccan forward has 4 assists?",
+  "a": "Brahim Diaz",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Hakim Ziyech",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Brahim Díaz becomes the African player with MOST ASSISTS EVER in a single World Cup 🇲🇦 Brahim has now delivered 4️⃣ assists in 5 WC games",
+  "url": "https://www.instagram.com/p/DaYj6e7ke3W/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brahim_D%C3%ADaz",
+   "https://www.instagram.com/p/DaYj6e7ke3W/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 8,
+  "q": "Which Brazilian midfielder has 4 assists?",
+  "a": "Bruno Guimaraes",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Bruno Guimaraes, creator and leader anchoring Brazil with four assists in four",
+  "url": "https://onefootball.com/de/news/bruno-guimaraes-creator-and-leader-anchoring-brazil-with-four-assists-in-four-43101761",
+  "sources": [
+   "https://sports.yahoo.com/articles/bruno-guimar-es-matches-centurys-012600410.html",
+   "https://onefootball.com/de/news/bruno-guimaraes-creator-and-leader-anchoring-brazil-with-four-assists-in-four-43101761",
+   "https://en.wikipedia.org/wiki/Bruno_Guimar%C3%A3es"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 9,
+  "q": "Which French forward has 4 assists?",
+  "a": "Kylian Mbappe",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Antoine Griezmann",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources state that Kylian Mbappé (or any French forward) has 4 assists; the sources only mention other figures such as '80 assists in 274 games for Paris Saint-Germain'.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+   "https://footystats.org/players/france/kylian-mbappe",
+   "https://www.squawka.com/us/news/kylian-mbappe-stats/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 10,
+  "q": "How many Golden Boot assists are listed for Lionel Messi?",
+  "a": "4",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "3",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention Golden Boot assists for Messi; the Wikipedia excerpt only lists overall assist records (428 career, 67 international, 12 World Cup) and the MLS articles describe a four-goal game, not Golden Boot assists.",
+  "url": null,
+  "sources": [
+   "https://www.mlssoccer.com/news/lionel-messi-makes-more-history-with-four-goal-masterpiece",
+   "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+   "https://sports.yahoo.com/articles/lionel-messi-makes-more-history-050100978.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 11,
+  "q": "How many Golden Boot assists are listed for Erling Haaland?",
+  "a": "0",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "13",
+  "known_before": false,
+  "verdict": "contradicted",
+  "evidence": "In 2025-26, Haaland played 35 Premier League games for City, scoring 27 goals and adding eight assists.",
+  "url": "https://m.dongqiudi.com/en/news/213243",
+  "sources": [
+   "https://m.dongqiudi.com/en/news/213243",
+   "https://www.nbcsports.com/soccer/news/erling-haaland-career-statistics-goals-manchester-city-norway-club-country-records",
+   "https://sports.yahoo.com/articles/erling-haaland-career-statistics-goals-135300389.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 12,
+  "q": "What pass total is listed for Aymeric Laporte?",
+  "a": "660",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Laporte completed 618 of 660, finishing with a 94% success rate.",
+  "url": "https://rfef.es/en/noticias/rodri-laporte-and-cubarsi-The-World-Cups-Passing-Masters",
+  "sources": [
+   "https://www.statmuse.com/fc/ask/aymeric-laporte-last-10-games-passes?l=ucl",
+   "https://rfef.es/en/noticias/rodri-laporte-and-cubarsi-The-World-Cups-Passing-Masters"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 13,
+  "q": "What total distance is listed for Marc Cucurella?",
+  "a": "87986.05",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "69.8 km",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Source [0] only gives a single-match distance ('Marc Cucurella covered more distance (11.1km) than any other Chelsea player against Crystal Palace'), not a total distance of 87986.05; source [1] contains no Cucurella distance data.",
+  "url": null,
+  "sources": [
+   "https://x.com/i/web/status/1957115114961674696",
+   "https://wenewsenglish.com/saves-goals-and-glory-a-statistical-story-of-fifa-world-cup-2026/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 14,
+  "q": "What total distance is listed for Pau Cubarsi?",
+  "a": "85956.03",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a total distance figure for Pau Cubarsí; the EA page lists only ratings, Wikipedia lists career stats, and the FC Barcelona page shows squad/player info without any distance statistic.",
+  "url": null,
+  "sources": [
+   "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/pau-cubarsi/278046",
+   "https://en.wikipedia.org/wiki/Pau_Cubars%C3%AD",
+   "https://www.fcbarcelona.com/en/football/first-team/players/129400/pau-cubarsi"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 15,
+  "q": "If comparing Lionel Messi and Lamine Yamal by attempts at goal, who has more?",
+  "a": "Lionel Messi",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Lionel Messi",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "The source excerpts describe comparisons of Yamal and Messi (goals, assists, same-stage international stats) but do not include any figures for attempts at goal, so the question cannot be settled from the provided text.",
+  "url": null,
+  "sources": [
+   "https://www.planetfootball.com/stats-tables/yamal-messi-international-stats-compared-same-games",
+   "https://sports.yahoo.com/articles/lamine-yamal-outperforms-lionel-messi-185500430.html",
+   "https://www.olympics.com/en/news/lamine-yamal-vs-lionel-messi-a-statistical-comparison-at-age-17"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 16,
+  "q": "If comparing Pau Cubarsi and Aymeric Laporte by passes, who has more?",
+  "a": "Pau Cubarsi",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Aymeric Laporte",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The one-versus-one and Transfermarkt comparison pages show no pass statistics, and the FBref table compares Pau Cubarsí with Tim Ream, not Aymeric Laporte, so no source reports pass totals for both players.",
+  "url": null,
+  "sources": [
+   "https://one-versus-one.com/en/compare-players/Aymeric-Laporte-vs-Pau-Cubarsi",
+   "https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=cc7888f3&p1yrfrom=2026-2027&player_id2=28b40c9c&p2yrfrom=2026&player_id3=119b9a8e&p3yrfrom=2026-2027&player_id4=0d267745&p4yrfrom=2026&player_id5=cddf767b&p5yrfrom=2026-2027&player_id6=5ed9b537&p6yrfrom=2026-2027",
+   "https://www.transfermarkt.com/vergleich/spielervergleich/statistik/def/spieler/962110&176553"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 17,
+  "q": "If comparing Kylian Mbappe and Brahim Diaz by assists, who has more?",
+  "a": "Tie (both 4)",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Kylian Mbappe",
+  "known_before": false,
+  "verdict": "contradicted",
+  "evidence": "UEFA Champions League player comparison shows '2 Assists 4' — one player has 2 assists and the other 4, not a tie of 4 each.",
+  "url": "https://www.uefa.com/uefachampionsleague/players/comparison/250076574/250088039/",
+  "sources": [
+   "https://www.espn.com/soccer/story/_/id/49312108/could-afcon-final-villain-brahim-diaz-complete-redemption-arc-france-kylian-mbappe",
+   "https://www.uefa.com/uefachampionsleague/players/comparison/250076574/250088039/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 18,
+  "q": "Which player appears in both the 857.42-minute group and the 690-pass row?",
+  "a": "Pau Cubarsi",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Rodri",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention an 857.42-minute group or a 690-pass row; they only discuss Pau Cubarsí's total minutes (5043) and World Cup group-stage appearances.",
+  "url": null,
+  "sources": [
+   "https://x.com/i/web/status/2079565359619719228",
+   "https://www.instagram.com/p/DaI-NLGiAcx/",
+   "https://en.wikipedia.org/wiki/Pau_Cubars%C3%AD"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 19,
+  "q": "Which player appears in both the 857.42-minute group and the 87986.05-m total-distance row?",
+  "a": "Marc Cucurella",
+  "type": "use",
+  "page": 0,
+  "closed_book": "Bruno Fernandes",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source mentions 857.42 minutes or 87986.05 total distance; they only discuss Cucurella's rating and match stats (e.g., '6 of 7 duels won and 44 of 47 passes')",
+  "url": null,
+  "sources": [
+   "https://sports.yahoo.com/article/cucurella-gets-8-james-7-214900664.html",
+   "https://www.yardbarker.com/soccer/articles/6_of_7_duels_won_and_44_of_47_passes_controversial_star_puts_up_great_stats_as_blues_win/s1_15956_42932890"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 20,
+  "q": "Which player is ranked first with 10 goals and 4 assists?",
+  "a": "Kylian Mbappe",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Pierre-Emerick Aubameyang",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source shows a player ranked first with 10 goals and 4 assists; FotMob shows Mbappe with '14 Goals, 3 Assists' in LaLiga 2026/2027, and FootyStats gives no matching goal/assist figures.",
+  "url": null,
+  "sources": [
+   "https://www.fotmob.com/players/701154/kylian-mbappe",
+   "https://footystats.org/players/france/kylian-mbappe"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 21,
+  "q": "Which England midfielder has 7 goals and 1 assist?",
+  "a": "Jude Bellingham",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jude_Bellingham",
+   "https://www.instagram.com/p/Da9BJqAjYLt/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 22,
+  "q": "Which French forward has 6 goals and 2 assists?",
+  "a": "Ousmane Dembele",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Antoine Griezmann",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "ESPN page shows Dembélé's profile (Forward, France, PSG) but the stats table with goals/assists is not present in the retrieved content; statmuse source is an error page ('I didn't understand your question.')",
+  "url": null,
+  "sources": [
+   "https://www.espn.com/soccer/player/stats/_/id/229744/ousmane-dembele",
+   "https://www.statmuse.com/error"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 23,
+  "q": "Which England forward has 6 goals and 1 assist?",
+  "a": "Harry Kane",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Harry Kane",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Kane has scored six goals and registered one assist during the 2026 World Cup",
+  "url": "https://www.bbc.com/sport/football/articles/cvgv52dne1mo",
+  "sources": [
+   "https://www.fussball-wm.eu/en/wc-participants/england/players/harry-kane",
+   "https://www.bbc.com/sport/football/articles/cvgv52dne1mo",
+   "https://www.instagram.com/p/DaqybmloEcD/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 24,
+  "q": "Which Spanish forward has 5 goals and 1 assist?",
+  "a": "Mikel Oyarzabal",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Joselu",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source states a '5 goals and 1 assist' statistic; source [0] contains only navigation/menu content about Mikel Oyarzabal, and source [1] is a truncated Transfermarkt page about goal involvements per match with no such totals shown.",
+  "url": null,
+  "sources": [
+   "https://www.sportingnews.com/us/soccer/news/who-mikel-oyarzabal-spain-saudi-arabia-real-sociedad/68e8fb48f5328ea9aafb18e8",
+   "https://www.transfermarkt.com/mikel-oyarzabal/meistetorbeteiligungen/spieler/351478"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 25,
+  "q": "Which Brazilian forward has 3 goals and 0 assists in 324 minutes?",
+  "a": "Matheus Cunha",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Richarlison",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The article only states 'Man United new boy Matheus Cunha grabs assist for Brazil' and does not provide any statistics of 3 goals, 0 assists, or 324 minutes for any player.",
+  "url": "https://sports.yahoo.com/article/man-united-boy-matheus-cunha-065500582.html",
+  "sources": [
+   "https://sports.yahoo.com/article/man-united-boy-matheus-cunha-065500582.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 26,
+  "q": "Which Portuguese forward has 3 goals and 0 assists in 490 minutes?",
+  "a": "Cristiano Ronaldo",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Beto",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The visible source content discusses Goncalo Ramos's hat trick vs. Switzerland and does not state any player's stat line of 3 goals and 0 assists in 490 minutes.",
+  "url": null,
+  "sources": [
+   "https://www.espn.com.sg/soccer/story/_/id/38680906/how-portugal-star-goncalo-ramos-replaced-ronaldo-nunez"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 27,
+  "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+  "a": "Johan Manzambi",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Ruben Vargas",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Johan Manzambi ... played in 4 World Cup matches, 2 of them from the start (198 minutes). His 2026 World Cup record: Goals: 3 · Assists: 2.",
+  "url": "https://www.fussball-wm.eu/en/wc-participants/switzerland/players/johan-manzambi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Manzambi",
+   "https://www.fussball-wm.eu/en/wc-participants/switzerland/players/johan-manzambi",
+   "https://www.premierleague.com/en/news/4680107/a-season-to-remember-for-swiss-starlet"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 28,
+  "q": "Which German forward has 3 goals and 2 assists in 174 minutes?",
+  "a": "Deniz Undav",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Karim Adeyemi",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://apnews.com/article/germany-world-cup-undav-0214829e77d35bd9682fd9593e4acd44",
+   "https://sports.yahoo.com/articles/undav-3-goals-2-assists-011841027.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 29,
+  "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+  "a": "Bukayo Saka",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Bukayo Saka became the 1st English player to score 3 goals and register 3 assists at a major tournament since records began (note: source says 356 minutes, not 411)",
+  "url": "https://x.com/i/web/status/2078895667729019225",
+  "sources": [
+   "https://x.com/i/web/status/2078895667729019225",
+   "https://www.instagram.com/p/Da-6KC1nzge/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 30,
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 475 minutes?",
+  "a": "Canada (CAN)",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "Netherlands",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.sportsnet.ca/soccer/article/canadas-quest-for-nations-league-hardware-continues-as-davies-rejoins-fold/",
+   "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87",
+   "https://www.nbcnews.com/sports/soccer/live-blog/fifa-world-cup-2026-opening-ceremonies-june-11-live-updates-rcna349400"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 31,
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 392 minutes?",
+  "a": "Germany (GER)",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "Colombia",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.foxsports.com/articles/soccer/undav-has-3-goals-and-2-assists-off-bench-and-still-cant-gain-spot-in-germanys-starting-lineup",
+   "https://www.espn.com/soccer/team/_/id/481",
+   "https://en.wikipedia.org/wiki/Germany_national_football_team_records_and_statistics"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 32,
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 411 minutes?",
+  "a": "Morocco (MAR)",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources contain player statistics (3 goals, 0 assists, 411 minutes); they only discuss why Morocco is abbreviated 'MAR' at the World Cup.",
+  "url": null,
+  "sources": [
+   "https://slate.com/culture/2018/06/why-is-morocco-abbreviated-mar-at-the-world-cup.html",
+   "https://en.wikipedia.org/wiki/Morocco_national_football_team",
+   "https://sports.yahoo.com/articles/why-morocco-abbreviated-mar-instead-194500253.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 33,
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 394 minutes?",
+  "a": "Netherlands (NED)",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "Georgia",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a player with 3 goals and 1 assist in 394 minutes; source 0 only lists goal scorers (Brobbey, Gakpo, Summerville, Elanga) without season stats or minutes played.",
+  "url": null,
+  "sources": [
+   "https://www.espn.com/soccer/report/_/gameId/760447",
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+   "https://www.ussoccer.com/stories/2015/06/usa-records-win-for-the-history-books-with-4-3-victory-against-netherlands"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 34,
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+  "a": "Belgium (BEL)",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "UEFA profile for Malick Fofana lists 'Country: Belgium' and 'Minutes played: 279' (though this page shows 1 goal, 0 assists for this season, the 279 minutes match identifies the player as Belgian)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250169622--malick-fofana/",
+  "sources": [
+   "https://www.uefa.com/uefachampionsleague/clubs/players/250169622--malick-fofana/",
+   "https://www.instagram.com/p/DaeVL0QCMim/",
+   "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 35,
+  "q": "A coach wants the highest-ranked player from Senegal. Who is it?",
+  "a": "Ismaila Sarr",
+  "type": "use",
+  "page": 2,
+  "closed_book": "Sadio Mané",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources confirm Ismaila Sarr is a Senegal attacker (BBC: 'the Senegal attacker'; Just Football: 'Nationality: Senegalese'), but neither source states he is the highest-ranked Senegalese player.",
+  "url": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/articles/cx2zm5d7emyo",
+   "https://www.just-football.com/2017/05/ismaila-sarr-metz-winger-taking-ligue-1-by-storm/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 36,
+  "q": "A coach wants the highest-ranked player from Mexico. Who is it?",
+  "a": "Julian Quinones",
+  "type": "use",
+  "page": 2,
+  "closed_book": "Guillermo Ochoa",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources call Quiñones 'Mexico's star at the 2026 World Cup' [0] and note he is the 'second-ever Mexican player nominated' for the Ballon d'Or [2], but none explicitly states he is the highest-ranked player from Mexico.",
+  "url": null,
+  "sources": [
+   "https://sports.yahoo.com/articles/everything-know-juli-n-quinones-185230706.html",
+   "https://en.wikipedia.org/wiki/Juli%C3%A1n_Qui%C3%B1ones",
+   "https://www.foxnews.com/sports/julian-quinones-becomes-second-ever-mexican-player-nominated-ballon-dor"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 37,
+  "q": "A coach wants the highest-ranked player from Argentina. Who is it?",
+  "a": "Lionel Messi",
+  "type": "use",
+  "page": 2,
+  "closed_book": "Lionel Messi",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Argentina manager Lionel Scaloni: Messi will be the best as long as he wants",
+  "url": "https://sports.yahoo.com/articles/argentina-manager-lionel-scaloni-messi-024052582.html",
+  "sources": [
+   "https://sports.yahoo.com/articles/argentina-manager-lionel-scaloni-messi-024052582.html",
+   "https://en.wikipedia.org/wiki/Lionel_Messi",
+   "https://www.espn.com/soccer/story/_/id/37635594/maradona-was-great-prefer-lionel-messi-argentina-coach-scaloni"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 38,
+  "q": "A coach wants the highest-ranked player from USA. Who is it?",
+  "a": "Folarin Balogun",
+  "type": "use",
+  "page": 2,
+  "closed_book": "Fabiano Caruana",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources describe Balogun as 'the USA's Breakout World Cup Star' and list his stats, but none state he is the highest-ranked player from USA.",
+  "url": null,
+  "sources": [
+   "https://www.foxsports.com/stories/soccer/usmnt-folarin-balogun-usas-breakout-world-cup-star",
+   "https://www.ussoccer.com/players/b/folarin-balogun",
+   "https://en.wikipedia.org/wiki/Folarin_Balogun"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 39,
+  "q": "A coach wants the highest-ranked player from Japan. Who is it?",
+  "a": "Ayase Ueda",
+  "type": "use",
+  "page": 2,
+  "closed_book": "Hikaru Nakamura",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The sources describe Ayase Ueda (Wikipedia bio, ESPN article on him as Eredivisie top scorer, Transfermarkt profile) but none explicitly states he is the highest-ranked player from Japan.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayase_Ueda",
+   "https://www.espn.com/soccer/story/_/id/49046353/how-eredivisie-top-scorer-ueda-now-plot-netherlands-downfall",
+   "https://www.transfermarkt.us/ayase-ueda/profil/spieler/589128"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 40,
+  "q": "How many teams did the 2026 FIFA World Cup feature for the first time?",
+  "a": "48",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "48",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The 2026 edition of the World Cup will be the first with 48 teams",
+  "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa-world-cup-2026-hosts-cities-dates-usa-mexico-canada",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa-world-cup-2026-hosts-cities-dates-usa-mexico-canada",
+   "https://www.espn.com/soccer/story/_/id/48871263/world-cup-2026-key-players-facts-expectations-fixtures-odds-all-48-teams"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 41,
+  "q": "What was the 2026 FIFA World Cup the first edition to be co-hosted by?",
+  "a": "Three countries",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "three countries",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "aims to be the first World Cup to have three host countries",
+  "url": "https://africa.espn.com/football/story/_/id/37518625/us-mexico-canada-officially-launch-bid-co-host-2026-world-cup",
+  "sources": [
+   "https://ministryofsport.com/3-nations-to-host-2026-fifa-world-cup-for-the-first-time-in-history/",
+   "https://africa.espn.com/football/story/_/id/37518625/us-mexico-canada-officially-launch-bid-co-host-2026-world-cup"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 42,
+  "q": "Which three countries co-hosted the 2026 FIFA World Cup?",
+  "a": "United States, Canada, Mexico",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Canada, Mexico, United States",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "FIFA Announces 16 Cities To Host 2026 FIFA World Cup Across The USA, Mexico And Canada... The 2026 FIFA World Cup will mark the first time that three countries have hosted the competition.",
+  "url": "https://www.ussoccer.com/stories/0001/01/fifa-announces-16-cities-to-host-2026-fifa-world-cup-across-the-usa-mexico-and-canada-app",
+  "sources": [
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/host-cities",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "https://www.ussoccer.com/stories/0001/01/fifa-announces-16-cities-to-host-2026-fifa-world-cup-across-the-usa-mexico-and-canada-app"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 43,
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Mexico?",
+  "a": "Canada",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "Canada",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Hosting of the tournament will be shared between Canada, Mexico and the USA",
+  "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa-world-cup-2026-hosts-cities-dates-usa-mexico-canada",
+  "sources": [
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/host-cities",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa-world-cup-2026-hosts-cities-dates-usa-mexico-canada"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 44,
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside Canada and Mexico?",
+  "a": "United States",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "United States",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The 2026 FIFA World Cup was jointly hosted by the United States, Canada, and Mexico.",
+  "url": "https://www.britannica.com/question/Has-the-United-States-ever-won-the-World-Cup",
+  "sources": [
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/host-cities",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "https://www.britannica.com/question/Has-the-United-States-ever-won-the-World-Cup"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 45,
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Canada?",
+  "a": "Mexico",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "Mexico",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The leaders of Mexico and Canada gleefully cheered winning the right to host the 2026 World Cup jointly with the United States",
+  "url": "https://www.reuters.com/article/sports/mexico-canada-welcome-hosting-2026-world-cup-with-us-despite-frayed-ties-idUSKBN1J91AJ/",
+  "sources": [
+   "https://www.reuters.com/article/sports/mexico-canada-welcome-hosting-2026-world-cup-with-us-despite-frayed-ties-idUSKBN1J91AJ/",
+   "https://bleacherreport.com/articles/2702754-usa-canada-mexico-submit-joint-bid-to-host-2026-fifa-world-cup"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 46,
+  "q": "What was the score of the 2026 FIFA World Cup final?",
+  "a": "Spain 1-0 Argentina",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Neither source states the final score. Source [0]'s URL slug only hints 'world-cup-spain-win-lionel-messi-argentina' and source [1] is titled 'Spain vs. Argentina: Fast facts about 2026 World Cup final', but the visible text contains only navigation menus with no score reported.",
+  "url": null,
+  "sources": [
+   "https://www.espn.co.uk/football/story/_/id/49402253/world-cup-spain-win-lionel-messi-argentina-reaction-analysis-ferran-torres",
+   "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-vs-argentina-fast-facts-about-2026-world-cup-final"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 47,
+  "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+  "a": "Argentina",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "FIFA World Cup, Final ... Spain 1 AET Argentina 0 (Ferran Torres - 106')",
+  "url": "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/final"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 48,
+  "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+  "a": "Argentina",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Argentina's road to runners-up finish — Lionel Messi and Argentina fell one win short of back-to-back FIFA World Cup titles after losing to Spain in the 2026 final.",
+  "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/argentina-road-so-far",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/final-tournament-standings",
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/argentina-road-so-far"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 49,
+  "q": "Which two teams contested the 2026 FIFA World Cup final?",
+  "a": "Spain and Argentina",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Spain and Argentina set up historic FIFA World Cup 2026™ final as record-breaking tournament reaches its climax",
+  "url": "https://inside.fifa.com/organisation/news/spain-argentina-historic-world-cup-2026-final-record-breaking-tournament",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-vs-argentina-fast-facts-about-2026-world-cup-final",
+   "https://inside.fifa.com/organisation/news/spain-argentina-historic-world-cup-2026-final-record-breaking-tournament"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 50,
+  "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+  "a": "New York New Jersey Stadium",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "MetLife Stadium",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The final match of the 2026 FIFA World Cup will play out at MetLife Stadium in East Rutherford, New Jersey... 'the spectacular final in New York New Jersey'",
+  "url": "https://sports.yahoo.com/metlife-stadium-jersey-host-2026-005709553.html",
+  "sources": [
+   "https://sports.yahoo.com/metlife-stadium-jersey-host-2026-005709553.html",
+   "https://www.wsj.com/sports/soccer/new-york-new-jersey-2026-world-cup-final-7b4e6b73",
+   "https://www.wrvo.org/2024-02-04/the-2026-world-cup-final-will-take-place-at-new-jerseys-metlife-stadium"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 51,
+  "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "a": "Spain",
+  "type": "use",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Spain crowned FIFA World Cup 2026™ Champions in New York New Jersey — \"Spain claim second FIFA World Cup™ title with thrilling extra-time win over Argentina\"",
+  "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+   "https://www.cbsnews.com/news/2026-fifa-world-cup-final-spain-argentina-sunday/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 52,
+  "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "a": "Argentina",
+  "type": "use",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Torres puts Spain on top of the world",
+  "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+   "https://www.espn.com/soccer/story/_/id/49402253/world-cup-spain-win-lionel-messi-argentina-reaction-analysis-ferran-torres"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 53,
+  "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+  "a": "Second",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Spain claim second FIFA World Cup™ title with thrilling extra-time win over Argentina",
+  "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+  "sources": [
+   "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+   "https://en.wikipedia.org/wiki/Spain_at_the_FIFA_World_Cup",
+   "https://www.france24.com/en/sport/20260719-world-cup-2026-spain-crowned-champions-after-extra-time-thriller-against-argentina"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 54,
+  "q": "Which country claimed its second World Cup title in 2026?",
+  "a": "Spain",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Spain claim second FIFA World Cup™ title with thrilling extra-time win over Argentina",
+  "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+  "sources": [
+   "https://www.northcountrypublicradio.org/news/npr/nx-s1-5899071/spain-is-the-2026-world-cup-champion-defeating-argentina-for-its-2nd-title",
+   "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+   "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 55,
+  "q": "Which two FOX services are described as the complete home for World Cup content?",
+  "a": "FOX Sports and FOX One",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "FOX Sports and Tubi",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.fox.com/",
+   "https://www.foxcorporation.com/news/corp-press-releases/2026/fox-sports-unveils-historic-fifa-world-cup-2026-broadcast-schedule/",
+   "https://en.wikipedia.org/wiki/Fox_Sports_(United_States)"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 56,
+  "q": "What types of World Cup content are available on FOX Sports and FOX One?",
+  "a": "Full-match replays, highlights, commentary and analysis",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Live matches, highlights, analysis, and studio programming.",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Watch FIFA World Cup 2026™: Stream Games & Highlights on FOX One ... Argentina Holds Off Cape Verde in INSTANT CLASSIC 🚨 Zlatan & Thierry Henry's INSTANT Analysis",
+  "url": "https://www.fox.com/sports/soccer/fifa-world-cup",
+  "sources": [
+   "https://www.fox.com/sports/soccer/fifa-world-cup",
+   "https://www.fox.com/sports"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 57,
+  "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+  "a": "New York New Jersey Stadium",
+  "type": "use",
+  "page": 3,
+  "closed_book": "MetLife Stadium",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "New York New Jersey to host World Cup 2026 final (URL: .../new-york-new-jersey-stadium-host-world-cup-2026-final)",
+  "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/new-york-new-jersey-stadium-host-world-cup-2026-final",
+  "sources": [
+   "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/new-york-new-jersey-stadium-host-world-cup-2026-final",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://www.instagram.com/p/DbBUiBACOdg/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 58,
+  "q": "A student is describing the 2026 World Cup final result. What score should they write?",
+  "a": "1-0",
+  "type": "use",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources state the result of the 2026 World Cup final; source [0] only lists historical scoreline frequencies and source [1] only gives the final's date (July 19) without a result.",
+  "url": null,
+  "sources": [
+   "https://www.fifa.com/en/tournaments/mens/worldcup/articles/most-common-scores-scorelines",
+   "https://www.britannica.com/event/2026-FIFA-World-Cup",
+   "https://www.mlssoccer.com/news/2026-fifa-world-cup-tiebreakers-how-can-teams-advance"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 59,
+  "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+  "a": "Argentina",
+  "type": "use",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Spain is the 2026 World Cup champion, defeating Argentina for its 2nd title",
+  "url": "https://laist.com/brief/news/spain-is-the-2026-world-cup-champion-defeating-argentina-for-its-2nd-title",
+  "sources": [
+   "https://laist.com/brief/news/spain-is-the-2026-world-cup-champion-defeating-argentina-for-its-2nd-title",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://testbook.com/question-answer/which-of-the-following-countries-won-the-2026-fifa--6abe5b3f9e707fb4e5a463bc"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 60,
+  "q": "Who was the head coach of the 2026 World Cup champions?",
+  "a": "De la Fuente",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "the coach who guided them to the Euro 2024 title and has now added the 2026 World Cup title",
+  "url": "https://www.squawka.com/us/news/luis-de-la-fuente/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_de_la_Fuente_(footballer,_born_1961)",
+   "https://www.squawka.com/us/news/luis-de-la-fuente/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 61,
+  "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+  "a": "Sidny Lopes Cabral",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Sidny Lopes Cabral's stunning strike for Cabo Verde against Argentina has won FIFA's Goal of the Tournament award for the 2026 World Cup",
+  "url": "https://www.si.com/soccer/lionel-messi-kylian-mbappe-snubbed-2026-world-cup-goal-tournament-announced",
+  "sources": [
+   "https://sports.yahoo.com/articles/cape-verdes-sidny-lopes-cabral-130456549.html",
+   "https://www.goal.com/en-us/lists/lionel-messi-kylian-mbappe-world-cup-goal-tournament-award-iconic-strike-argentina-prize/bltc07304b073d956b8",
+   "https://www.si.com/soccer/lionel-messi-kylian-mbappe-snubbed-2026-world-cup-goal-tournament-announced"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 62,
+  "q": "Which two national teams played the 2026 World Cup final?",
+  "a": "Spain and Argentina",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Spain vs. Argentina Confirmed For World Cup Final: Here's What To Know",
+  "url": "https://www.foxsports.com/stories/soccer/spain-vs-england-argentina-confirmed-world-cup-final-heres-what-know",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-vs-argentina-fast-facts-about-2026-world-cup-final",
+   "https://www.foxsports.com/stories/soccer/spain-vs-england-argentina-confirmed-world-cup-final-heres-what-know"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 63,
+  "q": "What date was the 2026 World Cup final held on?",
+  "a": "19 July 2026",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "July 19, 2026",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The World Cup final is set to take place on Sunday, July 19 with kickoff at 3 p.m. ET.",
+  "url": "https://sports.yahoo.com/articles/does-world-cup-end-date-130002948.html",
+  "sources": [
+   "https://sports.yahoo.com/articles/does-world-cup-end-date-130002948.html",
+   "https://www.telegraph.co.uk/football/2026/07/19/world-cup-final-2026-spain-date-time-venue/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 64,
+  "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+  "a": "France and England",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "France meet England in the FIFA World Cup 2026 third-place play-off on Saturday (18 July)",
+  "url": "https://www.olympics.com/en/news/france-vs-england-football-fifa-world-cup-2026-third-place-play-off-kylian-mbappe-jude-bellingham-schedule-h2h-watch-live",
+  "sources": [
+   "https://www.espn.com/soccer/match/_/gameId/760516/england-france",
+   "https://www.starsandstripesfc.com/concacaf-gold-cup/44941/france-vs-england-2026-world-cup-3rd-place-match-match-thread-and-discussion",
+   "https://www.olympics.com/en/news/france-vs-england-football-fifa-world-cup-2026-third-place-play-off-kylian-mbappe-jude-bellingham-schedule-h2h-watch-live"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 65,
+  "q": "Which two teams played the 2026 semi-final that did not feature England?",
+  "a": "France and Spain",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "France faces Spain on Tuesday, July 14, before Argentina meets England on Wednesday, July 15.",
+  "url": "https://www.fox5ny.com/news/world-cup-semi-finals-set-france-vs-spain-argentina-vs-england",
+  "sources": [
+   "https://abc7ny.com/post/what-know-world-cup-semifinals-france-spain-england-argentina-teams-are-playing-schedules-biggest-stars/19498273/",
+   "https://www.aljazeera.com/sports/2026/7/12/which-teams-are-in-the-world-cup-semifinals-and-whats-the-match-schedule",
+   "https://www.fox5ny.com/news/world-cup-semi-finals-set-france-vs-spain-argentina-vs-england"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 66,
+  "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+  "a": "Norway and England",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "England defeats Norway to advance to World Cup semifinal ... a thrilling quarterfinal against Norway that needed extra time.",
+  "url": "https://www.npr.org/2026/07/11/nx-s1-5890169/2026-world-cup-fifa-england-norway-quarterfinal",
+  "sources": [
+   "https://www.englandfootball.com/articles/2026/Nov/20/england-learn-uefa-nations-league-quarter-final-draw-20262011",
+   "https://www.npr.org/2026/07/11/nx-s1-5890169/2026-world-cup-fifa-england-norway-quarterfinal",
+   "https://www.olympics.com/en/news/fifa-world-cup-2026-watch-norway-england-quarter-finals-head-to-head-full-schedule"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 67,
+  "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+  "a": "Argentina and Egypt",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "defending champion Argentina takes on Egypt in the Round of 16",
+  "url": "https://www.fox5atlanta.com/news/world-cup-atlanta-messi-argentina-face-egypt-atlanta-tuesday",
+  "sources": [
+   "https://www.espn.com/soccer/match/_/gameId/760509/egypt-argentina",
+   "https://sports.yahoo.com/articles/egypts-world-cup-lineup-vs-100747891.html",
+   "https://www.fox5atlanta.com/news/world-cup-atlanta-messi-argentina-face-egypt-atlanta-tuesday"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 68,
+  "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+  "a": "Switzerland and Colombia",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "2026 FIFA World Cup™ Round of 16: Switzerland vs. Colombia",
+  "url": "https://www.cosm.com/dallas/events/wc-round-16-match-2-gsc-2026-07-07-1500",
+  "sources": [
+   "https://www.espn.com/soccer/story/_/id/49297866/world-cup-reaction-switzerland-beat-colombia-4-3-penalties-set-quarterfinal-argentina",
+   "https://www.cosm.com/dallas/events/wc-round-16-match-2-gsc-2026-07-07-1500"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 69,
+  "q": "Which three nations hosted the 2026 World Cup?",
+  "a": "Canada, Mexico, United States",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Canada, Mexico, United States",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "FIFA Announces 16 Cities To Host 2026 FIFA World Cup Across The USA, Mexico And Canada",
+  "url": "https://www.ussoccer.com/stories/0001/01/fifa-announces-16-cities-to-host-2026-fifa-world-cup-across-the-usa-mexico-and-canada-app",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "https://www.ussoccer.com/stories/0001/01/fifa-announces-16-cities-to-host-2026-fifa-world-cup-across-the-usa-mexico-and-canada-app",
+   "https://sports.yahoo.com/articles/why-2026-world-cup-spread-133500991.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 70,
+  "q": "What stage of the 2026 tournament was Spain v Belgium?",
+  "a": "Quarter-final",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "FIFA World Cup 2026 – Spain 2-1 Belgium, quarter-final: Mikel Merino's late goal secures semi clash against France",
+  "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-vs-belgium-quarter-final-score-lineups-live-updates",
+  "sources": [
+   "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-vs-belgium-quarter-final-score-lineups-live-updates",
+   "https://www.tiktok.com/@fifaworldcup/video/7716187464431373590",
+   "https://www.espn.com/soccer/story/_/id/49320409/world-cup-updates-spain-take-belgium-second-quarterfinal"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 71,
+  "q": "What stage of the 2026 tournament was Mexico v England?",
+  "a": "Round of 16",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "FIFA World Cup, Round of 16 ... Mexico v England",
+  "url": "https://www.espn.com/soccer/match/_/gameId/760505/england-mexico",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage",
+   "https://www.olympics.com/en/news/fifa-world-cup-2026-how-to-watch-mexico-vs-england-round-16-head-to-head-full-schedule",
+   "https://www.espn.com/soccer/match/_/gameId/760505/england-mexico"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 72,
+  "q": "What stage of the 2026 tournament was Brazil v Norway?",
+  "a": "Round of 16",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "FIFA World Cup, Round of 16 ... Brazil v Norway",
+  "url": "https://www.espn.com/soccer/report/_/gameId/760504",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage",
+   "https://www.espn.com/soccer/report/_/gameId/760504"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 73,
+  "q": "What stage of the 2026 tournament was Paraguay v France?",
+  "a": "Round of 16",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "FIFA World Cup, Round of 16 ... Paraguay v France",
+  "url": "https://www.espn.com/soccer/match/_/gameId/760503/france-paraguay",
+  "sources": [
+   "https://www.espn.com/soccer/match/_/gameId/760503/france-paraguay",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage",
+   "https://www.olympics.com/en/news/fifa-world-cup-2026-paraguay-vs-france-round-of-16-score-lineups-live-updates"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 74,
+  "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+  "a": "Round of 32",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Stage **Round of 32**",
+  "url": "https://blog.snigdhainvitations.com/sports/fifa-world-cup/matches/colombia-v-ghana-round-of-32-2026-07-03",
+  "sources": [
+   "https://www.bigsoccer.com/threads/2026-world-cup-round-of-32-colombia-vs-ghana-7-3-26-%E2%80%93-friday-%E2%80%93-9-30-pm-est.2139292/",
+   "https://www.tsn.ca/soccer/fifa-world-cup/video/2026/07/04/2026-fifa-world-cup-round-of-32-colombia-vs-ghana/",
+   "https://blog.snigdhainvitations.com/sports/fifa-world-cup/matches/colombia-v-ghana-round-of-32-2026-07-03"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 75,
+  "q": "A feature on the USA's young players names two standouts. Who are they?",
+  "a": "Hall and Sullivan",
+  "type": "use",
+  "page": 4,
+  "closed_book": "Josh Sargent and Andrew Carleton",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "pochettino-cautious-young-stars-usmnt-camp-buzz-cavan-sullivan-julian-hall",
+  "url": "https://www.espn.com/soccer/story/_/id/49860427/pochettino-cautious-young-stars-usmnt-camp-buzz-cavan-sullivan-julian-hall",
+  "sources": [
+   "https://www.espn.com/soccer/story/_/id/49860427/pochettino-cautious-young-stars-usmnt-camp-buzz-cavan-sullivan-julian-hall"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 76,
+  "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+  "a": "Paraguay",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "5 Takeaways From Paraguay's Upset Win vs. Germany In The Round Of 32",
+  "url": "https://www.foxsports.com/stories/soccer/paraguay-vs-germany-5-takeaways-2026-world-cup-round-of-32",
+  "sources": [
+   "https://www.foxsports.com/stories/soccer/paraguay-vs-germany-5-takeaways-2026-world-cup-round-of-32"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 77,
+  "q": "A player said he would give anything to play for Argentina forever. Who said it?",
+  "a": "Messi",
+  "type": "use",
+  "page": 4,
+  "closed_book": "Javier Mascherano",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The provided source excerpts contain only navigation menus and page headers; neither includes the quote about giving anything to play for Argentina forever.",
+  "url": null,
+  "sources": [
+   "https://www.espn.com/soccer/story/_/id/50120909/lionel-messi-last-argentina-game-vs-benin-retirement",
+   "https://en.wikipedia.org/wiki/Lionel_Messi"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 78,
+  "q": "A player said Haiti went crazy when he scored. Who was the player?",
+  "a": "Isidor",
+  "type": "use",
+  "page": 4,
+  "closed_book": "Emmanuel Sanon",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "\"L'Hispaniola c'est Haiti! This is Haiti!\" star player Wilson Isido[r]... It took six words after a soccer match to unleash racial, political and economic tensions that have long simmered between Haiti and the Dominican Republic.",
+  "url": "https://www.thetelegraph.com/sports/article/a-celebratory-remark-after-a-soccer-game-deepens-22463536.php",
+  "sources": [
+   "https://www.thetelegraph.com/sports/article/a-celebratory-remark-after-a-soccer-game-deepens-22463536.php",
+   "https://www.tiktok.com/@foxsoccer/video/7655098831352204574"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 79,
+  "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+  "a": "Egypt",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Egypt will face Australia in the FIFA World Cup 2026 round of 32 in Dallas, Texas, on Friday (3 July).",
+  "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-how-to-watch-australia-vs-egypt-in-the-round-of-32-head-to-head-full-schedule",
+  "sources": [
+   "https://sports.yahoo.com/articles/world-cup-2026-r32-australia-081000099.html",
+   "https://www.theguardian.com/football/2026/jun/27/australia-socceroos-egypt-world-cup-last-32-dallas",
+   "https://www.olympics.com/en/news/fifa-world-cup-2026-how-to-watch-australia-vs-egypt-in-the-round-of-32-head-to-head-full-schedule"
+  ],
+  "vetted": true
+ }
+]

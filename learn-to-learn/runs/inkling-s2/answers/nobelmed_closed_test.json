@@ -1,0 +1,212 @@
+[
+ {
+  "q": "What organization produced the illustration of the 2026 medicine discovery?",
+  "gold": "The Nobel Committee for Physiology or Medicine",
+  "pred": "NIH",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?",
+  "gold": "Physiology or Medicine",
+  "pred": "Physiology or Medicine",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "Which 2026 medicine laureate's lecture title includes the word 'Animals'?",
+  "gold": "Karl Deisseroth",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What university is Georg Nagel affiliated with?",
+  "gold": "University of Würzburg",
+  "pred": "University of Vienna",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which scientist made the light-controlled switch for nerve cells work in living mice brains?",
+  "gold": "Karl Deisseroth",
+  "pred": "Karl Deisseroth",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Who envisioned activating individual nerve cells in a living brain?",
+  "gold": "Francis Crick",
+  "pred": "Santiago Ramón y Cajal",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Approximately how much does the human brain weigh according to the page?",
+  "gold": "Around 1.3 kilograms",
+  "pred": "About 3 pounds (1.4 kg)",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which two 2026 medicine laureates' lecture titles both include Channelrhodopsin?",
+  "gold": "Peter Hegemann and Georg Nagel",
+  "pred": "Not enough reliable information",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A scientist wants to trigger a nerve signal in channelrhodopsin-expressing rat nerve cells. What color light should they use?",
+  "gold": "blue",
+  "pred": "Blue light",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "What technique can switch individual nerve cells on or off in a living brain?",
+  "gold": "Optogenetics",
+  "pred": "Optogenetics",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Which molecule appears in both Peter Hegemann's and Georg Nagel's 2026 Nobel lecture titles?",
+  "gold": "Channelrhodopsin",
+  "pred": "Channelrhodopsin",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What did Hegemann ask about Chlamydomonas?",
+  "gold": "How can it react so rapidly to light?",
+  "pred": "How it senses light direction",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?",
+  "gold": "light-gated ion channels and optogenetics",
+  "pred": "discoveries of peripheral immune tolerance",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did older brain methods fail to prove?",
+  "gold": "That a specific type of nerve cell directly caused a certain feeling or behaviour",
+  "pred": "that brain activity causes consciousness",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "A neuroscientist wants to control nerve cells in a living mouse brain with light. Which laureate's 2007 work first achieved this?",
+  "gold": "Karl Deisseroth",
+  "pred": "Osamu Shimomura",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?",
+  "gold": "nerve cells",
+  "pred": "Rat neurons",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "light-gated ion channels and optogenetics",
+  "pred": "Not available",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "If a laureate was born in 1953, who is it?",
+  "gold": "Georg Nagel",
+  "pred": "Peter Higgs?",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?",
+  "gold": "Half a millisecond",
+  "pred": "1 ms",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What did optogenetics allow researchers to control with light?",
+  "gold": "nerve signals",
+  "pred": "Neuron activity",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Besides memories and feelings, what can optogenetics drive?",
+  "gold": "Behaviours",
+  "pred": "behavior",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "A scientist wants to study neurons involved in schizophrenia and Alzheimer's using light. What category of disorders does the page say optogenetics can help study?",
+  "gold": "Psychiatric and neurological disorders",
+  "pred": "Neurological disorders",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?",
+  "gold": "Restore sight",
+  "pred": "Restore vision by activating retinal neurons",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "A historian asks which 2026 laureate's later work showed the light-controlled switch worked in living mice. Who should they name?",
+  "gold": "Karl Deisseroth",
+  "pred": "Karl Deisseroth",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "Who is the second-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "Peter Hegemann",
+  "pred": "Not yet announced",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "12 million Swedish kronor",
+  "pred": "11 million Swedish kronor",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What does optogenetics allow researchers to switch on or off in a living brain?",
+  "gold": "activity of individual nerve cells",
+  "pred": "Specific neurons/neural activity",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?",
+  "gold": "Physiology or Medicine",
+  "pred": "Physiology or Medicine",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What did Crick investigate a few decades after the DNA double helix discovery?",
+  "gold": "Mechanisms underlying human consciousness",
+  "pred": "the neural basis of consciousness",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "A lab wants to turn a chosen neuron type on or off in a living mouse brain using light. What technique should they use?",
+  "gold": "Optogenetics",
+  "pred": "Optogenetics",
+  "ok": true,
+  "type": "use"
+ }
+]

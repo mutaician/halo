@@ -1,0 +1,218 @@
+{
+ "nobelmed": {
+  "inkling-s2/nobelmed_closed_test": {
+   "full": 0.467,
+   "n_full": 30,
+   "vetted": 0.417,
+   "n_vetted": 12
+  },
+  "menu-nobelmed/learned_top3": {
+   "full": 0.34,
+   "n_full": 100,
+   "vetted": 0.375,
+   "n_vetted": 48
+  },
+  "menu-nobelmed/uniform_all8": {
+   "full": 0.39,
+   "n_full": 100,
+   "vetted": 0.417,
+   "n_vetted": 48
+  },
+  "probe-nobelmed/qa_best_half": {
+   "full": 0.34,
+   "n_full": 100,
+   "vetted": 0.354,
+   "n_vetted": 48
+  },
+  "probe-nobelmed/qa_random_half": {
+   "full": 0.4,
+   "n_full": 100,
+   "vetted": 0.417,
+   "n_vetted": 48
+  },
+  "qa-nobelmed/base": {
+   "full": 0.1,
+   "n_full": 100,
+   "vetted": 0.062,
+   "n_vetted": 48
+  },
+  "qa-nobelmed/notes_all": {
+   "full": 0.36,
+   "n_full": 100,
+   "vetted": 0.312,
+   "n_vetted": 48
+  },
+  "qa-nobelmed/notes_plus_qa": {
+   "full": 0.53,
+   "n_full": 100,
+   "vetted": 0.583,
+   "n_vetted": 48
+  },
+  "qa-nobelmed/qa_only": {
+   "full": 0.53,
+   "n_full": 100,
+   "vetted": 0.583,
+   "n_vetted": 48
+  },
+  "qa-nobelmed/raw_x": {
+   "full": 0.18,
+   "n_full": 100,
+   "vetted": 0.146,
+   "n_vetted": 48
+  }
+ },
+ "riemann": {
+  "inkling-s2/riemann_closed_test": {
+   "full": 0.1,
+   "n_full": 30,
+   "vetted": 0.0,
+   "n_vetted": 14
+  },
+  "menu-riemann/learned_top3": {
+   "full": 0.23,
+   "n_full": 100,
+   "vetted": 0.2,
+   "n_vetted": 45
+  },
+  "menu-riemann/uniform_all8": {
+   "full": 0.24,
+   "n_full": 100,
+   "vetted": 0.289,
+   "n_vetted": 45
+  },
+  "probe-riemann/qa_best_half": {
+   "full": 0.2,
+   "n_full": 100,
+   "vetted": 0.156,
+   "n_vetted": 45
+  },
+  "probe-riemann/qa_random_half": {
+   "full": 0.2,
+   "n_full": 100,
+   "vetted": 0.178,
+   "n_vetted": 45
+  },
+  "qa-riemann/base": {
+   "full": 0.05,
+   "n_full": 100,
+   "vetted": 0.0,
+   "n_vetted": 45
+  },
+  "qa-riemann/notes_all": {
+   "full": 0.16,
+   "n_full": 100,
+   "vetted": 0.111,
+   "n_vetted": 45
+  },
+  "qa-riemann/notes_plus_qa": {
+   "full": 0.34,
+   "n_full": 100,
+   "vetted": 0.289,
+   "n_vetted": 45
+  },
+  "qa-riemann/qa_only": {
+   "full": 0.34,
+   "n_full": 100,
+   "vetted": 0.311,
+   "n_vetted": 45
+  },
+  "qa-riemann/raw_x": {
+   "full": 0.1,
+   "n_full": 100,
+   "vetted": 0.044,
+   "n_vetted": 45
+  },
+  "scale-riemann/base": {
+   "full": 0.0,
+   "n_full": 40,
+   "vetted": 0.0,
+   "n_vetted": 2
+  },
+  "scale-riemann/notes_all": {
+   "full": 0.15,
+   "n_full": 40,
+   "vetted": 0.0,
+   "n_vetted": 2
+  },
+  "scale-riemann/notes_best_half": {
+   "full": 0.125,
+   "n_full": 40,
+   "vetted": 0.5,
+   "n_vetted": 2
+  },
+  "scale-riemann/notes_random_half": {
+   "full": 0.2,
+   "n_full": 40,
+   "vetted": 0.5,
+   "n_vetted": 2
+  },
+  "scale-riemann/raw_x": {
+   "full": 0.15,
+   "n_full": 40,
+   "vetted": 0.5,
+   "n_vetted": 2
+  }
+ },
+ "worldcup": {
+  "inkling-s2/worldcup_closed_test": {
+   "full": 0.2,
+   "n_full": 30,
+   "vetted": 0.2,
+   "n_vetted": 15
+  },
+  "menu-worldcup/learned_top3": {
+   "full": 0.338,
+   "n_full": 80,
+   "vetted": 0.242,
+   "n_vetted": 33
+  },
+  "menu-worldcup/uniform_all8": {
+   "full": 0.338,
+   "n_full": 80,
+   "vetted": 0.333,
+   "n_vetted": 33
+  },
+  "probe-worldcup/qa_best_half": {
+   "full": 0.275,
+   "n_full": 80,
+   "vetted": 0.242,
+   "n_vetted": 33
+  },
+  "probe-worldcup/qa_random_half": {
+   "full": 0.287,
+   "n_full": 80,
+   "vetted": 0.212,
+   "n_vetted": 33
+  },
+  "qa-worldcup/base": {
+   "full": 0.15,
+   "n_full": 80,
+   "vetted": 0.091,
+   "n_vetted": 33
+  },
+  "qa-worldcup/notes_all": {
+   "full": 0.225,
+   "n_full": 80,
+   "vetted": 0.182,
+   "n_vetted": 33
+  },
+  "qa-worldcup/notes_plus_qa": {
+   "full": 0.412,
+   "n_full": 80,
+   "vetted": 0.333,
+   "n_vetted": 33
+  },
+  "qa-worldcup/qa_only": {
+   "full": 0.425,
+   "n_full": 80,
+   "vetted": 0.333,
+   "n_vetted": 33
+  },
+  "qa-worldcup/raw_x": {
+   "full": 0.138,
+   "n_full": 80,
+   "vetted": 0.152,
+   "n_vetted": 33
+  }
+ }
+}

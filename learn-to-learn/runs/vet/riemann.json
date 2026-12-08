@@ -1,0 +1,1780 @@
+[
+ {
+  "i": 0,
+  "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+  "a": "Levent Alpöge",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Christian Wolf",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Has mathematician Levent Alpöge's proof of the Riemann Hypothesis built with AI tools gained widespread acceptance...",
+  "url": "https://www.quora.com/Has-mathematician-Levent-Alp%C3%B6ge-s-proof-of-the-Riemann-Hypothesis-built-with-AI-tools-gained-widespread-acceptance-or-does-Lean-checking-fall-short-of-the-deeper-rigor-required-of-a-true-mathematical-proof",
+  "sources": [
+   "https://alpo.ge/remark.pdf",
+   "https://www.quora.com/Has-mathematician-Levent-Alp%C3%B6ge-s-proof-of-the-Riemann-Hypothesis-built-with-AI-tools-gained-widespread-acceptance-or-does-Lean-checking-fall-short-of-the-deeper-rigor-required-of-a-true-mathematical-proof"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 1,
+  "q": "Which expanded conjecture did Alpöge say his proof confirms?",
+  "a": "Generalized Riemann Hypothesis",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis",
+  "url": "https://alpo.ge/remark.pdf",
+  "sources": [
+   "https://alpo.ge/remark.pdf",
+   "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 2,
+  "q": "Which mathematician from the Pontifical Catholic University of Chile compared the proof's effect to a Rosetta Stone?",
+  "a": "Hector Pasten",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "Héctor Pastén",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "\"If the [Riemann #Hypothesis] #Proof is correct and understood, this completes a dictionary between different branches of math where the connections were only partial, something like a Rosetta Stone.\" - Hector Pasten - Mathematician at the Pontifical Catholic University of Chile",
+  "url": "https://www.instagram.com/p/DgByhunodmu/",
+  "sources": [
+   "https://www.instagram.com/p/DgByhunodmu/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 3,
+  "q": "What did Andrew Sutherland call the event in his reaction?",
+  "a": "A human triumph / a day for celebration",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "a war zone",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "to me this is a human triumph, and a day for celebration",
+  "url": "https://news.mit.edu/topic/artificial-intelligence2?type=2&page=1",
+  "sources": [
+   "https://news.mit.edu/topic/artificial-intelligence2?type=2&page=1",
+   "https://iwh.gr/en/blog/hybrid-or-baton/",
+   "https://www.nacionale.com/en/articles/who-are-andrew-sutherland-kevin-buzzard-riemann-hypothesis-proof-checkers-mit-imperial"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 4,
+  "q": "According to Sutherland, what was perhaps the single most important step in the proof?",
+  "a": "Building a machine that can think",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "the weak Mordell–Weil theorem",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "But perhaps the single most important step in the proof was building a machine that can think.",
+  "url": "https://timesofindia.indiatimes.com/world/us/anthropic-mathematician-claims-to-solve-167-year-old-riemann-hypothesis-with-claude-what-is-the-1-million-maths-puzzle/articleshow/136044031.cms",
+  "sources": [
+   "https://timesofindia.indiatimes.com/world/us/anthropic-mathematician-claims-to-solve-167-year-old-riemann-hypothesis-with-claude-what-is-the-1-million-maths-puzzle/articleshow/136044031.cms",
+   "http://wexler.free.fr/library/files/sutherland%20(1963)%20sketchpad.%20a%20man-machine%20graphical%20communication%20system.pdf",
+   "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-574.pdf"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 5,
+  "q": "What date appears on the editor's note about the breaking news story?",
+  "a": "11/20/26",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Editor's note: This story has been updated.",
+  "url": "https://abcnews.com/US/fbis-national-crime-database-targeted-hack-trump/story?id=138347810",
+  "sources": [
+   "https://abcnews.com/US/fbis-national-crime-database-targeted-hack-trump/story?id=138347810",
+   "https://www.justsecurity.org/165471/early-edition-november-20-2026/",
+   "https://www.npr.org/2026/11/20/nx-s1-6048777/the-news-roundup-for-november-20-2026"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 6,
+  "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?",
+  "a": "Grief",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "embarrassment",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Alpöge's statement is elegiac—recognizing the sense of grief many mathematicians are feeling—but also optimistic.",
+  "url": "https://www.linkedin.com/posts/aaronfulkerson_anthropic-mathematician-proves-riemann-hypothesis-activity-7529635483442745345-AIsa",
+  "sources": [
+   "https://alpo.ge/remark.pdf",
+   "https://www.linkedin.com/posts/aaronfulkerson_anthropic-mathematician-proves-riemann-hypothesis-activity-7529635483442745345-AIsa"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 7,
+  "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?",
+  "a": "Dawn",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "small step",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater",
+  "url": "https://www.wusa9.com/article/news/nation-world/riemann-hypothesis-anthropic-mathematician-claude-proof/507-a3b45fe0-7e34-4334-9a17-b108e46140a6",
+  "sources": [
+   "https://www.wusa9.com/article/news/nation-world/riemann-hypothesis-anthropic-mathematician-claude-proof/507-a3b45fe0-7e34-4334-9a17-b108e46140a6",
+   "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
+   "https://www.sciencemediacentre.org/experts-comment-on-announcement-from-levant-alpoge-that-he-has-solved-the-riemann-hypothesis-with-the-help-of-claude/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 8,
+  "q": "What did Alpöge's July Claude-generated solution kick off?",
+  "a": "Math's unprecedented summer",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "the AI for Math project",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention a July Claude-generated solution or 'Math's unprecedented summer'; the sources only discuss Alpöge's proof of the Riemann Hypothesis with Claude's help.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+   "https://www.abc10.com/article/news/nation-world/riemann-hypothesis-anthropic-mathematician-claude-proof/507-a3b45fe0-7e34-4334-9a17-b108e46140a6",
+   "https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 9,
+  "q": "What role did Lean play in Alpöge's proof?",
+  "a": "It verifies the mathematical correctness of each argument",
+  "type": "recall",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The proof is formalized in Lean, a proof assistant. On 21 November, the Lean FRO and the Mathlib Initiative announced that they had verified the proof and had full confidence in its correctness.",
+  "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+  "sources": [
+   "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+   "https://medium.com/@adnanmasood/riemann-hypothesis-explained-claude-lean-proof-0cbe6a4ff681"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 10,
+  "q": "The Rosetta Stone comparison was made by which mathematician?",
+  "a": "Hector Pasten",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "Edward Frenkel",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Hector Pasten, a mathematician at Pontificia Universidad Católica de Chile... He compares it to the Rosetta Stone",
+  "url": "https://www.theangryoptimist.org/p/the-most-famous-unsolved-problem",
+  "sources": [
+   "https://www.instagram.com/p/DgHT3Uns5sD/",
+   "https://www.postandcourier.com/nation-world/news/anthropic-mathematician-says-ai-helped-solve-famous-math-problem/article_23333126-b817-49b4-8233-eec166c4f4ad.html",
+   "https://www.theangryoptimist.org/p/the-most-famous-unsolved-problem"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 11,
+  "q": "Which AI company employed the mathematician who claimed the Riemann proof?",
+  "a": "Anthropic",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "DeepMind",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Alpöge is a mathematician with a background in number theory who has been employed by artificial intelligence company Anthropic since 2024.",
+  "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+   "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+   "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 12,
+  "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+  "a": "Andrew Sutherland",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "Bjorn Poonen",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Every machine check that Andrew Sutherland of MIT ran on Levent Alpöge's Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions, made with Claude, had finished by November 26",
+  "url": "https://vibemathlab.com/news/riemann-hypothesis-polymath-2026-11",
+  "sources": [
+   "https://vibemathlab.com/news/riemann-hypothesis-polymath-2026-11",
+   "https://www.founderbuilt.ai/news/lean-mathlib-certify-riemann-hypothesis-proof",
+   "https://principia-math.com/projects/d16ab288ed353bc5b10e292ace0ddbc1"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 13,
+  "q": "The phrase 'the world has changed' was said by which mathematician?",
+  "a": "Andrew Sutherland",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "Alan Turing",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "\"This is indeed an historic moment,\" Sutherland tells me today after he had independently compiled Alpöge's result in Lean. \"The world has changed....\"",
+  "url": "https://science.slashdot.org/story/26/11/22/2031237/the-new-riemann-hypothesis-proof-has-been-confirmed-in-mathliblean-communities",
+  "sources": [
+   "https://science.slashdot.org/story/26/11/22/2031237/the-new-riemann-hypothesis-proof-has-been-confirmed-in-mathliblean-communities",
+   "https://www.theaugmentededucator.com/p/the-world-changed-on-november-20"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 14,
+  "q": "What did the Riemann result cap off, according to the article?",
+  "a": "Technology's year-long conquest of math",
+  "type": "reverse",
+  "page": 0,
+  "closed_book": "a distinguished career",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "would cap off the technology's year-long conquest of math in spectacular fashion",
+  "url": "https://science.slashdot.org/story/26/11/21/028221/anthropic-mathematician-claims-to-prove-riemann-hypothesis",
+  "sources": [
+   "https://science.slashdot.org/story/26/11/21/028221/anthropic-mathematician-claims-to-prove-riemann-hypothesis"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 15,
+  "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?",
+  "a": "Anthropic's record-breaking stock market debut",
+  "type": "use",
+  "page": 0,
+  "closed_book": "OpenAI announced GPT-4.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Levent Alpöge... says the timing of his announcement had nothing to do with his employer's stock market debut the day before... Scientific American called it a record-breaking debut",
+  "url": "https://www.nacionale.com/en/articles/why-alpoge-riemann-proof-claim-day-after-anthropic-ipo-timing-explained",
+  "sources": [
+   "https://www.nacionale.com/en/articles/why-alpoge-riemann-proof-claim-day-after-anthropic-ipo-timing-explained",
+   "https://www.npr.org/2026/11/21/g-s1-154922/anthropic-worker-claims-to-have-solved-a-holy-grail-of-math-problems-with-the-help-of-ai",
+   "https://www.bbc.com/news/videos/cwg7l01vg081o"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 16,
+  "q": "A skeptic asks whether the proof will immediately improve banking or internet speed. What is the page's answer?",
+  "a": "No immediate real-world applications",
+  "type": "use",
+  "page": 0,
+  "closed_book": "No, but it will win you a million dollars.",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a mathematical proof or its real-world applications; they cover phishing scams, AP Psychology scoring, and telemedicine.",
+  "url": null,
+  "sources": [
+   "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+   "https://apcentral.collegeboard.org/media/pdf/ap-psychology-ced-student-responses-and-scoring-commentary.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8590973/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 17,
+  "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+  "a": "That the hypothesis is properly coded and the proof is correct",
+  "type": "use",
+  "page": 0,
+  "closed_book": "They verified that the proof was correct.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct.",
+  "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+  "sources": [
+   "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+   "https://thedefiant.io/frontier/ai/lean-groups-certify-claude-assisted-riemann-proof"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 18,
+  "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+  "a": "From unreliable college student to superhuman force",
+  "type": "use",
+  "page": 0,
+  "closed_book": "from grade-school math to Olympiad-level math",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "it will cap off a year in which AI's mathematical capabilities ascended from unreliable college student to a superhuman force",
+  "url": "https://science.slashdot.org/story/26/11/21/028221/anthropic-mathematician-claims-to-prove-riemann-hypothesis",
+  "sources": [
+   "https://science.slashdot.org/story/26/11/21/028221/anthropic-mathematician-claims-to-prove-riemann-hypothesis",
+   "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 19,
+  "q": "A mathematician asks why most top experts spent little time on the Riemann hypothesis before. What is the reason?",
+  "a": "There was no obvious path to proving it",
+  "type": "use",
+  "page": 0,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts state why top experts spent little time on the Riemann hypothesis; they discuss belief in its truth, Atiyah's claimed proof, and Eswaran's claimed proof, but not a lack of an obvious path to a proof.",
+  "url": null,
+  "sources": [
+   "https://www.quora.com/Why-do-mathematicians-believe-the-Riemann-Hypothesis-is-true",
+   "https://www.newsweek.com/riemann-hypothesis-million-dollar-math-mystery-michael-atiyah-1146244",
+   "https://www.researchgate.net/post/Do_you_think_the_Riemann_Hypothesis_is_true_or_not_and_why_Is_there_any_reason_to_believe_that_it_might_be_false"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 20,
+  "q": "Which AI company has kept Levent Alpöge on staff since 2024?",
+  "a": "Anthropic",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "OpenAI",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The Anthropic mathematician's Riemann hypothesis proof is the product of unfettered ambition",
+  "url": "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+  "sources": [
+   "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+   "https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb",
+   "https://www.businessinsider.com/reimann-hypothesis-anthropic-claude-solved-biggest-problem-in-math-2026-11"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 21,
+  "q": "What version of Claude did Alpöge rely on to develop the proof?",
+  "a": "An internal version of Claude",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Claude 3.5 Sonnet",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann",
+   "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+   "https://www.anthropic.com/research/riemann-zeta"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 22,
+  "q": "What broader L-function case did Alpöge's argument cover in addition to the classical Riemann hypothesis?",
+  "a": "The generalized Riemann hypothesis for Dirichlet L-functions",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "the generalized Riemann hypothesis",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.researchgate.net/publication/338416584_The_Lindelof_hypothesis_for_primes_is_equivalent_to_the_Riemann_hypothesis",
+   "https://polbyte.com/en/news/hipoteza-riemanna-dowod-lean-alpoge/",
+   "https://arxiv.org/html/1509.05576v1"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 23,
+  "q": "What proof assistant was used to make Alpöge's argument machine-checkable?",
+  "a": "Lean",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Lean",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The proof was released as a formal proof in the Lean proof assistant: 175,187 files, about 17 million lines.",
+  "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+  "sources": [
+   "https://insight.tmcnet.com/insight/anthropic-s-levent-alp-ge-posts-claude-assisted-riemann-proof-mx4bv8sv",
+   "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+   "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 24,
+  "q": "Who produced the shorter 300,000-line version of the proof, and when?",
+  "a": "Luke Sernau, on 25 November 2026",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Thomas Hales and a team of researchers, in 2014.",
+  "known_before": false,
+  "verdict": "not_found",
+  "sources": [],
+  "evidence": "",
+  "vetted": false
+ },
+ {
+  "i": 25,
+  "q": "By what date had no complete human-readable account of the proof appeared in an academic journal?",
+  "a": "3 December 2026",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "2023",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention any proof or a human-readable account of a proof appearing in an academic journal; they concern JAMA author instructions, PubMed help pages, and the Federal Register.",
+  "url": null,
+  "sources": [
+   "https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
+   "https://pubmed.ncbi.nlm.nih.gov/help/",
+   "https://www.federalregister.gov/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 26,
+  "q": "What counterexample did Alpöge announce on 19 July, with Claude credited?",
+  "a": "A counterexample to the Jacobian conjecture",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "contradicted",
+  "evidence": "Levent Alpoge said he used the company's AI chatbot, Claude, to develop a proof of the Riemann Hypothesis, a math problem concerning the mysterious and unpredictable structure of the prime numbers.",
+  "url": "https://www.wqad.com/article/news/nation-world/riemann-hypothesis-anthropic-mathematician-claude-proof/507-a3b45fe0-7e34-4334-9a17-b108e46140a6",
+  "sources": [
+   "https://www.wqad.com/article/news/nation-world/riemann-hypothesis-anthropic-mathematician-claude-proof/507-a3b45fe0-7e34-4334-9a17-b108e46140a6",
+   "https://www.12news.com/article/news/nation-world/riemann-hypothesis-anthropic-mathematician-claude-proof/507-a3b45fe0-7e34-4334-9a17-b108e46140a6"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 27,
+  "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+  "a": "Jarred Sumner",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "Alex Albert",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Jarred Sumner, an Anthropic staff member (and non-mathematician), prompted Claude to \"take a real stab\" at the hypothesis itself, leaving the mathematical choices from there up to the model.",
+  "url": "https://www.anthropic.com/research/riemann-zeta",
+  "sources": [
+   "https://www.anthropic.com/research/riemann-zeta",
+   "https://www.datacamp.com/tutorial/claude-and-the-riemann-hypothesis",
+   "https://x.com/i/web/status/2086869681785500011"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 28,
+  "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?",
+  "a": "A lower bound on the proportion of zeros on the critical line",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "The upper bound for the de Bruijn–Newman constant.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "An unreleased research version of Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis... it has increased this bound from 41.6% to 67.2%.",
+  "url": "https://www.anthropic.com/research/riemann-zeta",
+  "sources": [
+   "https://www.anthropic.com/research/riemann-zeta",
+   "https://www.datacamp.com/tutorial/claude-and-the-riemann-hypothesis",
+   "https://alphasignal.ai/news/anthropic-s-claude-pushes-a-160-year-old-math-boundary-from-41-6-to-67-2"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 29,
+  "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?",
+  "a": "As an application of Stepanov's method, but without a multiplicity argument",
+  "type": "recall",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Alpöge, says he recognised it at once as “Stepanov without multiplicity,” though he kept that private.",
+  "url": "https://www.linkedin.com/posts/suhnylla-kler-17312b3_how-was-levant-alp%C3%B6ge-able-to-one-up-openai-activity-7531425516839489536-IXwZ",
+  "sources": [
+   "https://alpo.ge/remark.pdf",
+   "https://www.linkedin.com/posts/suhnylla-kler-17312b3_how-was-levant-alp%C3%B6ge-able-to-one-up-openai-activity-7531425516839489536-IXwZ",
+   "https://www.alphaxiv.org/abs/2611.claimed-riemann-hypothesis-proof"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 30,
+  "q": "Long Island is where which future mathematician grew up?",
+  "a": "Levent Alpöge",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "Raymond Smullyan",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention Long Island or where Levent Alpöge grew up.",
+  "url": null,
+  "sources": [
+   "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+   "https://www.nacionale.com/en/articles/who-is-levent-alpoge-anthropic-mathematician-riemann-hypothesis-claude-proof",
+   "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 31,
+  "q": "1992 is the birth year of which mathematician?",
+  "a": "Levent Alpöge",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Levent Alpöge (born 1992) is an American number theorist, with US and Turkish citizenship, who works at Anthropic",
+  "url": "https://www.effortlessmath.com/blog/levent-alpoge/",
+  "sources": [
+   "https://www.clarin.com/us-news/who-is-levent-alpoge-the-anthropic-mathematician-who-claims-solved-the-riemann-hypothesis-with-claude_0_2WdGvYKBVM.html",
+   "https://www.effortlessmath.com/blog/levent-alpoge/",
+   "https://x.com/i/web/status/2124012291972804671"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 32,
+  "q": "The Ross Mathematics Program at Ohio State introduced which mathematician to number theory?",
+  "a": "Levent Alpöge",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "Kenneth Ribet",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.ams.org/notices/201504/rnoti-p421.pdf",
+   "https://socfell.fas.harvard.edu/news/2026/12/former-jf-levent-alpoge-develops-proof-riemann-hypothesis-using-claude",
+   "https://www.eurekalert.org/news-releases/773523"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 33,
+  "q": "Benedict Gross supervised which mathematician's study of algebraic number theory?",
+  "a": "Levent Alpöge",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "Henri Darmon",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention Benedict Gross or who supervised Alpöge's study of algebraic number theory; they only note his degrees from Harvard, Cambridge, and Princeton.",
+  "url": null,
+  "sources": [
+   "https://eu.36kr.com/en/p/4080814741394560",
+   "https://www.clarin.com/us-news/who-is-levent-alpoge-the-anthropic-mathematician-who-claims-solved-the-riemann-hypothesis-with-claude_0_2WdGvYKBVM.html",
+   "https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 34,
+  "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?",
+  "a": "Levent Alpöge",
+  "type": "reverse",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Senior thesis: _The average elliptic curve has few integral points_ Advisor: Jacob Tsimerman",
+  "url": "https://alpo.ge/cv.pdf",
+  "sources": [
+   "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+   "https://alpo.ge/cv.pdf",
+   "https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 35,
+  "q": "A historian asks what Jarred Sumner actually did during the early August Riemann hypothesis attempt. What was his role?",
+  "a": "Solely to write encouraging messages for Claude to keep trying",
+  "type": "use",
+  "page": 1,
+  "closed_book": "He prompted Claude 3.5 Sonnet to attempt the proof and shared the output.",
+  "known_before": false,
+  "verdict": "contradicted",
+  "evidence": "Jarred prompted Claude to try again... Jarred's input was mostly limited to sending Claude messages of encouragement",
+  "url": "https://www.anthropic.com/research/riemann-zeta",
+  "sources": [
+   "https://www.anthropic.com/research/riemann-zeta",
+   "https://x.com/i/web/status/2086869681785500011",
+   "https://www.mindstudio.ai/blog/claude-riemann-hypothesis-progress"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 36,
+  "q": "A student asks what prompting was used for the early August Riemann hypothesis attempt. What earlier prompt was it similar to?",
+  "a": "Alpöge's prompt for the Jacobian conjecture",
+  "type": "use",
+  "page": 1,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Source [0] says only that 'an Anthropic staff member, Jarred Sumner, simply prompted Claude... to attempt the Riemann hypothesis,' and source [1] states 'The exact prompt, intermediate attempts, human steering, and division of insight have not been published in enough detail' for the Jacobian conjec",
+  "url": null,
+  "sources": [
+   "https://www.datacamp.com/tutorial/claude-and-the-riemann-hypothesis",
+   "https://explainx.ai/blog/what-is-jacobian-conjecture-fable-5-counterexample-explained-2026",
+   "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 37,
+  "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?",
+  "a": "31 million output tokens on 650 ideas over 60 agents",
+  "type": "use",
+  "page": 1,
+  "closed_book": "A 12-page proof and a 3-page disproof.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "using a total of 31 million output tokens... Claude generated and tried 650 ideas... coordinating about 60 Claude subagents",
+  "url": "https://www.anthropic.com/research/riemann-zeta",
+  "sources": [
+   "https://www.anthropic.com/research/riemann-zeta",
+   "https://x.com/i/web/status/2086920569799463332",
+   "https://explainx.ai/blog/claude-riemann-zeta-lower-bound-67-percent-august-2026"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 38,
+  "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+  "a": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+  "type": "use",
+  "page": 1,
+  "closed_book": "The Riemann hypothesis is false.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "We don't expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+  "url": "https://www.anthropic.com/research/riemann-zeta",
+  "sources": [
+   "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+   "https://www.anthropic.com/research/riemann-zeta",
+   "https://www.datacamp.com/tutorial/claude-and-the-riemann-hypothesis"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 39,
+  "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+  "a": "An epochal year in which AI has systematically conquered mathematics",
+  "type": "use",
+  "page": 1,
+  "closed_book": "The Year of AI Mathematics",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Alpöge's quiet upload capped off an epochal year in which AI has systematically conquered humanity's oldest discipline",
+  "url": "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+  "sources": [
+   "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+   "https://www.scientificamerican.com/article/ai-is-disrupting-math-is-science-next/",
+   "https://letter.palladiummag.com/p/mathematics-has-been-conquered"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 40,
+  "q": "On what date did OpenAI announce 377 results?",
+  "a": "October 6, 2026",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "On October 6, 2026, OpenAI announced 377 results produced by its models.",
+  "url": "https://atlabyte.com/en/news/openai-proved-the-quasi-riemann-hypothesis-heres-what-that-means",
+  "sources": [
+   "https://shattered.io/openai-377-math-claims-verification-fight-2026/",
+   "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers",
+   "https://atlabyte.com/en/news/openai-proved-the-quasi-riemann-hypothesis-heres-what-that-means"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 41,
+  "q": "How many results did OpenAI announce on October 6, 2026?",
+  "a": "377",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Quanta Magazine (which reported the October 6, 2026 release as 377 results across 722 papers)",
+  "url": "https://shattered.io/openai-377-math-claims-verification-fight-2026/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers",
+   "https://shattered.io/openai-377-math-claims-verification-fight-2026/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 42,
+  "q": "What did one of OpenAI's announced results claim to settle?",
+  "a": "the quasi-Riemann hypothesis",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "whether AI can reason",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Among the 377 results that OpenAI announced on October 6, 2026, one stood out. It claimed to settle the \"quasi-Riemann hypothesis\" — a weaker version of the Riemann hypothesis",
+  "url": "https://chemistry.gatech.edu/news/ai-proved-quasi-riemann-hypothesis-what-happens-now",
+  "sources": [
+   "https://chemistry.gatech.edu/news/ai-proved-quasi-riemann-hypothesis-what-happens-now",
+   "https://www.linkedin.com/posts/quanta-magazine_among-the-377-results-that-openai-announced-activity-7517977083306844161-AbGi",
+   "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 43,
+  "q": "What is the quasi-Riemann hypothesis a weaker version of?",
+  "a": "the Riemann hypothesis",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Riemann hypothesis",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "It claimed to settle the \"quasi-Riemann hypothesis\" — a weaker version of the Riemann hypothesis, which is arguably the biggest open question in math.",
+  "url": "https://chemistry.gatech.edu/news/ai-proved-quasi-riemann-hypothesis-what-happens-now",
+  "sources": [
+   "https://www.nacionale.com/en/articles/what-is-quasi-riemann-hypothesis-openai-7-8-proof-explained-vs-riemann-hypothesis",
+   "https://chemistry.gatech.edu/news/ai-proved-quasi-riemann-hypothesis-what-happens-now",
+   "https://www.effortlessmath.com/blog/quasi-riemann-hypothesis-explained/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 44,
+  "q": "At which institution did Alexander Dunn work?",
+  "a": "Georgia Institute of Technology",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "Stanford University",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Source [1] lists Alexander Jason Dunn's Ph.D. as 'University of Illinois at Urbana-Champaign 2020' but does not state any employer; source [2] refers to a different person (Elijah Dunn) at Georgia Institute of Technology.",
+  "url": null,
+  "sources": [
+   "https://issuu.com/gtalumni/docs/1990_66_1/28",
+   "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=262283",
+   "https://www.linkedin.com/in/elijah-dunn-806810306"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 45,
+  "q": "In what year did Riemann first make the Riemann hypothesis?",
+  "a": "1859",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "1859",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "First posed in 1859 by Bernhard Riemann",
+  "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+   "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+   "https://www.claymath.org/collections/riemanns-1859-manuscript/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 46,
+  "q": "What did Riemann prove about the location of nontrivial zeros?",
+  "a": "they can only be in a vertical strip between 0 and 1",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "They lie in the critical strip: \\(0 < \\operatorname{Re}(s) < 1\\).",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Riemann was able to prove that they must all lie in the vertical strip defined by 0 < Re(z) < 1, which is now known as the critical strip.",
+  "url": "https://empslocal.ex.ac.uk/people/staff/mrwatkin/zeta/ss-o.htm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+   "https://mathoverflow.net/questions/13647/why-does-the-riemann-zeta-function-have-non-trivial-zeros",
+   "https://empslocal.ex.ac.uk/people/staff/mrwatkin/zeta/ss-o.htm"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 47,
+  "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?",
+  "a": "the first 12 trillion",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "10^13 (10 trillion)",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Mathematicians have numerically verified that the first 12 trillion nontrivial zeros are on the 1/2 line.",
+  "url": "https://tildes.net/~science/1wka/ai_proved_the_quasi_riemann_hypothesis_what_happens_now",
+  "sources": [
+   "https://www.scichart.com/documentation/js/current/learn/applications/riemann-hypothesis/",
+   "https://tildes.net/~science/1wka/ai_proved_the_quasi_riemann_hypothesis_what_happens_now",
+   "https://math.stackexchange.com/questions/2680093/how-much-of-the-riemann-hypothesis-has-been-solved"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 48,
+  "q": "What date is given for the first version of OpenAI's quasi-RH proof?",
+  "a": "September 30, 2026",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "12 September 2024",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "Sources mention the quasi-Riemann hypothesis result (e.g., Wikipedia: 'OpenAI's results included the \"quasi-Riemann hypothesis\", claiming a zero-free region Re(s)>7/8') but none gives a date for the first version of the quasi-RH proof.",
+  "url": null,
+  "sources": [
+   "https://mathoverflow.net/questions/515849/which-of-the-results-released-by-openai-went-against-the-conventional-mathematic",
+   "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers",
+   "https://medium.com/@ZombieCodeKill/claudes-on-the-significance-of-openai-s-mathematical-manuscripts-67e99eefd139"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 49,
+  "q": "What did the page say about other recent AI proofs compared to this one?",
+  "a": "Unlike other recent AI proofs, this one has been unpacked by human experts.",
+  "type": "recall",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.instagram.com/p/Deab3X-gFH8/",
+   "https://www.tryplox.com/news/openai-ai-proofs-expert-review-math-computer-science-physics",
+   "https://i10x.ai/news/openai-ai-generated-proofs-math-physics"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 50,
+  "q": "Who said the proof is “a surprising synthesis of well-known ideas”?",
+  "a": "Alexander Dunn",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "John Conway",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "\"The proof is a surprising synthesis of well-known ideas,\" said Alexander Dunn of the Georgia Institute of Technology.",
+  "url": "https://chemistry.gatech.edu/news/ai-proved-quasi-riemann-hypothesis-what-happens-now",
+  "sources": [
+   "https://smithery.com/2026/10/22/a-surprising-synthesis-of-well-known-ideas/",
+   "https://chemistry.gatech.edu/news/ai-proved-quasi-riemann-hypothesis-what-happens-now",
+   "https://x.com/i/web/status/2114473075488047208"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 51,
+  "q": "Who wrote that failure of RH would “create havoc in the distribution of prime numbers”?",
+  "a": "Enrico Bombieri",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "Enrico Bombieri",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "as the number theorist Enrico Bombieri, Professor Emeritus in the School of Mathematics, wrote in his description of the problem, \"the failure of the Riemann hypothesis would create havoc in the distribution of prime numbers.\"",
+  "url": "https://www.ias.edu/in-the-media/2017/million-dollar-question",
+  "sources": [
+   "https://www.ias.edu/in-the-media/2017/million-dollar-question",
+   "https://math.stackexchange.com/questions/988439/consequences-of-the-negation-of-the-riemann-hypothesis",
+   "https://libquotes.com/enrico-bombieri/quote/lbl1d5b"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 52,
+  "q": "What are negative even numbers called in the zeta function?",
+  "a": "trivial zeros",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "trivial zeros",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Trivial zeros occur at negative even integers: -2, -4, -6, -8, -10, -12, etc.",
+  "url": "https://www.academia.edu/50898851/Trivial_Zero_of_Riemann_zeta_function",
+  "sources": [
+   "https://math.stackexchange.com/questions/3327207/why-is-the-riemann-zeta-function-rational-at-negative-odd-numbers-or-is-it",
+   "https://arxiv.org/html/1804.04700v20",
+   "https://www.academia.edu/50898851/Trivial_Zero_of_Riemann_zeta_function"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 53,
+  "q": "What are the other zeros of the zeta function called?",
+  "a": "nontrivial zeros",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "nontrivial zeros",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "An investigation of the non-trivial zeros of the Riemann zeta function ... The Riemann hypothesis posits that all the non-trivial zeros of the zeta function",
+  "url": "https://www.researchgate.net/publication/324536336_An_investigation_of_the_non-trivial_zeros_of_the_Riemann_zeta_function",
+  "sources": [
+   "https://www.researchgate.net/publication/324536336_An_investigation_of_the_non-trivial_zeros_of_the_Riemann_zeta_function",
+   "https://vixra.org/pdf/1506.0142v4.pdf",
+   "https://www.academia.edu/13084199/The_Non_Trivial_Zeros_Of_The_Riemann_Zeta_Function"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 54,
+  "q": "Which problem was the only one carried over from Hilbert's list?",
+  "a": "the Riemann hypothesis",
+  "type": "reverse",
+  "page": 2,
+  "closed_book": "Riemann hypothesis",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Of all the 7 problems on this list, only the Riemann hypothesis was also to be found on Hilbert's list making it stand out as a mathematical crown jewel.",
+  "url": "https://www.cantorsparadise.com/the-millennium-problems-explained-one-by-one-2cde43f67ce1",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hilbert%27s_problems",
+   "https://www.cantorsparadise.com/the-millennium-problems-explained-one-by-one-2cde43f67ce1",
+   "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 55,
+  "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?",
+  "a": "the quasi-Riemann hypothesis",
+  "type": "use",
+  "page": 2,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The quasi-Riemann hypothesis says they lie in some narrower strip a ≤ Re(z) ≤ 1 – a",
+  "url": "https://johncarlosbaez.wordpress.com/2026/10/21/the-quasi-riemann-hypothesis/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+   "https://johncarlosbaez.wordpress.com/2026/10/21/the-quasi-riemann-hypothesis/",
+   "https://www.effortlessmath.com/blog/quasi-riemann-hypothesis-explained/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 56,
+  "q": "If a proof of quasi-RH relies on techniques pioneered by Radziwiłł and Dunn, what does the page say it did not need to introduce?",
+  "a": "any new concepts",
+  "type": "use",
+  "page": 2,
+  "closed_book": "new ideas",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "None of the three sources mention a quasi-Riemann Hypothesis proof based on techniques by Radziwiłł and Dunn, nor state what such a proof did not need to introduce.",
+  "url": null,
+  "sources": [
+   "https://www.researchgate.net/publication/367818213_Riemann's_Hypothesis_New_Proof",
+   "https://faculty.etsu.edu/gardnerr/3120/notes-Dudley/Dudley-Supplement-Riemann-Hypothesis-History.pdf",
+   "https://www.researchgate.net/publication/388690664_A_Brief_Survey_on_the_Riemann_Hypothesis_and_Some_Attempts_to_Prove_It"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 57,
+  "q": "If a nontrivial zero were found at real part 0.6, what would the page say it implies about primes?",
+  "a": "primes must form an extremely surprising pattern never observed",
+  "type": "use",
+  "page": 2,
+  "closed_book": "The error term in the prime number theorem would be at least \\(x^{0.6}\\).",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts state what a zero off the critical line (e.g., at real part 0.6) would imply about the primes; source [0] only says 'If the claim is true, primes are distributed about as regularly as anyone could hope,' and sources [1] and [2] do not address the consequence of a",
+  "url": null,
+  "sources": [
+   "https://goremy.ai/blog/articles/what-is-the-reimann-hypothesis",
+   "https://morrisonkuhlsen.com/riemann-hypothesis-zeros-primes-julia/",
+   "https://www.quora.com/What-are-these-non-trivial-zeros-in-the-Riemann-Hypothesis-and-why-are-they-so-important"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 58,
+  "q": "If a proof shows nontrivial zeros cannot lie on the edges of the 0-to-1 strip, what important theorem follows directly?",
+  "a": "the prime number theorem",
+  "type": "use",
+  "page": 2,
+  "closed_book": "Prime Number Theorem",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "None of the sources state that proving nontrivial zeros cannot lie on the edges of the critical strip (Re(z)=0 or Re(z)=1) directly yields the prime number theorem. Source [1] only says 'The prime number theorem determines the average distribution of the primes. The Riemann hypothesis tells us about",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+   "https://www.claymath.org/millennium/riemann-hypothesis/",
+   "https://goremy.ai/blog/articles/what-is-the-reimann-hypothesis"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 59,
+  "q": "If RH holds, what does the page say about deviations from the prime number theorem's average?",
+  "a": "they are always small",
+  "type": "use",
+  "page": 2,
+  "closed_book": "O(√x log x)",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources address the size of deviations from the prime number theorem's average under RH; source [0] only asks for a proof that RH implies PNT, source [1] is an abstract of Zagier's short proof of PNT, and source [2]'s excerpt does not discuss deviations.",
+  "url": null,
+  "sources": [
+   "https://math.stackexchange.com/questions/4556962/rh-implies-prime-number-theorem",
+   "https://www.semanticscholar.org/paper/Newman%27s-short-proof-of-the-prime-number-theorem-Zagier/97b9394a4f65b50f85d7fa43e2c399d2358c0d70",
+   "https://medium.com/@bongsang/the-riemann-hypothesis-why-prime-numbers-lead-to-a-mysterious-line-5b2f1b4ff178"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 60,
+  "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+  "a": "An unreleased research version",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Claude 3.7 Sonnet",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "An unreleased research version of Claude spent roughly 36 hours across two Claude Code sessions raising the proven lower bound",
+  "url": "https://www.linkedin.com/posts/anthropic-just-moved-a-90-year-old-math-activity-7493328001078771712-MyxR",
+  "sources": [
+   "https://www.linkedin.com/posts/anthropic-just-moved-a-90-year-old-math-activity-7493328001078771712-MyxR",
+   "https://www.resultsense.com/news/2026-08-11-claude-riemann-zeta-lower-bound/",
+   "https://www.instagram.com/p/DcRCCCeDGEK/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 61,
+  "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+  "a": "Jarred Sumner",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Alex Albert",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Jarred Sumner, an Anthropic staff member (and non-mathematician) prompted Claude to “take a real stab” at the hypothesis itself",
+  "url": "https://news.ycombinator.com/item?id=49247150",
+  "sources": [
+   "https://x.com/i/web/status/2086920569799463332",
+   "https://news.ycombinator.com/item?id=49247150",
+   "https://www.instagram.com/p/Db6O_rwTJ8N/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 62,
+  "q": "What was Jarred Sumner’s role at Anthropic?",
+  "a": "Staff member (non-mathematician)",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Member of Technical Staff",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Jarred Sumner, an Anthropic staff member (and non-mathematician) prompted Claude to \"take a real stab\" at the hypothesis itself",
+  "url": "https://news.ycombinator.com/item?id=49247150",
+  "sources": [
+   "https://news.ycombinator.com/item?id=49247150",
+   "https://alphasignal.ai/news/anthropic-s-claude-pushes-a-160-year-old-math-boundary-from-41-6-to-67-2",
+   "https://aiidelist.com/blog/jarred-sumner-bun-creator-anthropic"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 63,
+  "q": "How many ideas did Claude initially generate and try before the successful attempt?",
+  "a": "650",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Claude generated and tried 650 ideas, none of which worked.",
+  "url": "https://aiweekly.co/alerts/anthropic-unreleased-claude-improves-zeta-bound-to-672",
+  "sources": [
+   "https://aiweekly.co/alerts/anthropic-unreleased-claude-improves-zeta-bound-to-672",
+   "https://www.forbes.com/sites/jonmarkman/2026/08/13/claude-just-broke-a-math-record-that-stood-for-37-years/",
+   "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 64,
+  "q": "About how many Claude subagents did the successful attempt coordinate?",
+  "a": "About 60",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "50",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a successful attempt coordinating about 60 Claude subagents; source [1] only references teams summoning 'a dozen subagents' and source [2] mentions '26 simulated colleagues' and '60 files', which are unrelated to the question.",
+  "url": null,
+  "sources": [
+   "https://eu.36kr.com/en/p/4060672855757954",
+   "https://www.linkedin.com/posts/towards-artificial-intelligence_its-crazy-how-many-teams-summon-a-dozen-activity-7528832041929408512-_q6b",
+   "https://yage.ai/share/swe-cowork-digital-employee-gap-en-20261203.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 65,
+  "q": "How long did Claude spend coordinating subagents during the successful attempt?",
+  "a": "A day and a half",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "6 hours",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention how long Claude spent coordinating subagents during a successful attempt; they discuss agent concurrency limits, wrap-up budgets, and review capacity instead.",
+  "url": null,
+  "sources": [
+   "https://www.linkedin.com/posts/richardvantland_your-agents-did-brilliant-work-then-the-activity-7504235935178371072-eQT2",
+   "https://www.linkedin.com/posts/anilpervaiz_claude-code-shipped-a-small-change-this-week-activity-7510002904288911360-JFjf",
+   "https://thehybridleader.substack.com/p/how-many-ai-agents-can-you-actually"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 66,
+  "q": "How many output tokens did the unreleased research version use for the result?",
+  "a": "31 million",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "10,000",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Token spend | ~ 31 million output tokens total",
+  "url": "https://explainx.ai/blog/claude-riemann-zeta-lower-bound-67-percent-august-2026",
+  "sources": [
+   "https://explainx.ai/blog/claude-riemann-zeta-lower-bound-67-percent-august-2026",
+   "https://aiweekly.co/alerts/anthropic-unreleased-claude-improves-zeta-bound-to-672",
+   "https://techcrunch.com/2026/08/11/an-unreleased-anthropic-model-made-progress-on-one-of-maths-biggest-unsolved-problems/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 67,
+  "q": "Over how many Claude Code sessions was the new lower bound found?",
+  "a": "Two",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a new lower bound or the number of Claude Code sessions involved; they discuss usage limits and a 2x usage promotion.",
+  "url": null,
+  "sources": [
+   "https://news.ycombinator.com/item?id=47535897",
+   "https://docs.bswen.com/blog/2026-03-25-claude-code-usage-limits-fast/",
+   "https://dev.to/sivarampg/claudes-2x-usage-boost-is-live-heres-how-to-maximize-it-march-13-28-2026-31d0"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 68,
+  "q": "What did the subagents write besides running shell commands?",
+  "a": "Hundreds of Python scripts",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "",
+  "url": null,
+  "sources": [
+   "https://www.thetoolnerd.com/p/supercharge-claude-code-custom-commands-thetoolnerd",
+   "https://www.skillsdirectory.com/skills/kouroshez-shell-scripting",
+   "https://www.cliffsnotes.com/study-notes/26868476"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 69,
+  "q": "What did the subagents run thousands of against known zeta zeros?",
+  "a": "Numerical checks",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The helpers ran thousands of number checks, wrote hundreds of small programs, hunted for earlier research, and checked each other's work like referees.",
+  "url": "https://rogueaitracker.com/research/anthropic-riemann-zeta-subagents/",
+  "sources": [
+   "https://mlq.ai/news/anthropic-says-an-unreleased-claude-raised-a-riemann-zeta-bound-to-672/",
+   "https://rogueaitracker.com/research/anthropic-riemann-zeta-subagents/",
+   "https://ai-tldr.dev/releases/anthropic-claude-riemann-zeta-bound/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 70,
+  "q": "What did the subagents do to one another’s work?",
+  "a": "Refereed it",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "reviewed it",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "None of the sources describe subagents reviewing or refereeing one another's work; they only describe subagents as isolated helpers that return summaries to the main thread.",
+  "url": null,
+  "sources": [
+   "https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents",
+   "https://pipeline2insights.substack.com/p/ai-agents-in-action-part-5-sub-agents-for-data-engineers",
+   "https://medium.com/@sathishkraju/claude-code-subagents-the-complete-guide-to-ai-agent-delegation-d0a9aba419d0"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 71,
+  "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+  "a": "Messages of encouragement",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Throughout this process, Jarred's input was mostly limited to sending Claude messages of encouragement (mostly variants of \"keep going\" or \"believe in yourself\").",
+  "url": "https://news.ycombinator.com/item?id=49247070",
+  "sources": [
+   "https://news.ycombinator.com/item?id=49247070",
+   "https://courts.ca.gov/sites/default/files/courts/default/2024-12/handbook.pdf",
+   "https://www.congress.gov/event/118th-congress/house-event/LC74263/text"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 72,
+  "q": "What initial attitude did Jarred’s encouragement help Claude overcome?",
+  "a": "Skepticism that it could make meaningful progress",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "This seems to have helped Claude overcome some initial skepticism that it could make meaningful progress.",
+  "url": "https://news.ycombinator.com/item?id=49249028",
+  "sources": [
+   "https://news.ycombinator.com/item?id=49249028",
+   "https://x.com/i/web/status/2086912873444606367",
+   "https://swedenherald.com/article/claude-doubts-itself-but-encouragement-helps-it-make-progress-on-riemann-hypothesis"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 73,
+  "q": "How many arXiv papers did subagents download to check whether the finding was already known?",
+  "a": "54",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "20",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "download 54 papers from arXiv to confirm the finding hadn't already been made",
+  "url": "https://alphasignal.ai/news/anthropic-s-claude-pushes-a-160-year-old-math-boundary-from-41-6-to-67-2",
+  "sources": [
+   "https://x.com/i/web/status/2087032370058899854",
+   "https://alphasignal.ai/news/anthropic-s-claude-pushes-a-160-year-old-math-boundary-from-41-6-to-67-2",
+   "https://news.ycombinator.com/item?id=50576295"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 74,
+  "q": "What did Claude do to independently test its own finding?",
+  "a": "Re-prove it from scratch",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "wrote and ran code",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention Claude independently testing its own finding or re-proving something from scratch.",
+  "url": null,
+  "sources": [
+   "https://www.npr.org/2026/02/18/nx-s1-5717561/do-the-people-building-the-ai-chatbot-claude-understand-what-theyve-created",
+   "https://medium.com/the-tech-trek-by-tech-chick/i-stopped-prompting-claude-and-built-a-system-that-prompts-itself-484792fdd2df",
+   "https://venturebeat.com/business/anthropics-claude-3-knew-when-researchers-were-testing-it"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 75,
+  "q": "Which two Anthropic mathematicians examined Claude’s work?",
+  "a": "Levent Alpöge and Ralph Furman",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Sam McCandlish and Tom Henighan",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The result was reviewed by Anthropic mathematicians Levent Alpöge and Ralph Furman",
+  "url": "https://www.eweek.com/news/grapheneos-post-quantum-tls-default/",
+  "sources": [
+   "https://www.eweek.com/news/grapheneos-post-quantum-tls-default/",
+   "https://www.zerohedge.com/science/did-claude-just-solve-maths-most-famous-problem-even-anthropics-mathematician-admits-timing",
+   "https://thelibertydaily.com/did-claude-just-solve-maths-most-famous-problem/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 76,
+  "q": "Who worked with Claude on the Lean formalization?",
+  "a": "Eric Easley",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Terence Tao",
+  "known_before": false,
+  "verdict": "not_found",
+  "sources": [],
+  "evidence": "",
+  "vetted": false
+ },
+ {
+  "i": 77,
+  "q": "What standard validation tool did the Lean formalization pass?",
+  "a": "Comparator",
+  "type": "recall",
+  "page": 3,
+  "closed_book": "Lean's kernel",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Comparator v4.33.0 reports 'Your solution is okay!'. ... `lake comparator` (Lean v4.36.0), run on the canonical challenge, reports 'Your solution is okay!'.",
+  "url": "https://math.mit.edu/~drew/grh/",
+  "sources": [
+   "https://math.mit.edu/~drew/grh/",
+   "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+   "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 78,
+  "q": "In Claude’s method, positive-definite subspaces arise from zeros in which location?",
+  "a": "On the line",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "left half-plane",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention positive-definite subspaces or where they arise from; the sources only discuss zeros on the critical line and a unified geometric treatment of zeros on and off the line.",
+  "url": null,
+  "sources": [
+   "https://news.lavx.hu/article/claude-finds-a-stronger-bound-for-zeros-tied-to-the-riemann-hypothesis",
+   "https://arxiv.org/html/2608.13637v1",
+   "https://alphasignal.ai/news/anthropic-s-claude-pushes-a-160-year-old-math-boundary-from-41-6-to-67-2"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 79,
+  "q": "In Claude’s method, negative-definite subspaces arise from zeros in which location?",
+  "a": "Off the line",
+  "type": "reverse",
+  "page": 3,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention negative-definite subspaces or where they arise from; the sources only describe the unified geometric treatment of zeros on and off the critical line and the 41.6% to 67.2% bound improvement.",
+  "url": null,
+  "sources": [
+   "https://alphasignal.ai/news/anthropic-s-claude-pushes-a-160-year-old-math-boundary-from-41-6-to-67-2",
+   "https://xenospectrum.com/en/claude-riemann-zeta-critical-line-lower-bound/",
+   "https://explainx.ai/blog/claude-riemann-zeta-lower-bound-67-percent-august-2026"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 80,
+  "q": "Who is the professor of mathematics at Rutgers University who explains the AI result?",
+  "a": "Alex Kontorovich",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Alex Kontorovich",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "Alex Kontorovich, professor of mathematics at Rutgers University, joins Brian Greene to explain the result, and what it means for a field that has worked on these questions for more than a century.",
+  "url": "https://www.worldsciencefestival.com/videos/ai-closes-in-on-maths-biggest-target/",
+  "sources": [
+   "https://x.com/AlexKontorovich",
+   "https://www.worldsciencefestival.com/videos/ai-closes-in-on-maths-biggest-target/",
+   "https://sites.math.rutgers.edu/~alexk/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 81,
+  "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?",
+  "a": "Brian Greene",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Steven Strogatz",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Alex Kontorovich, professor of mathematics at Rutgers University, joins Brian Greene to explain the result",
+  "url": "https://selfrealization.blog/2026/11/19/ai-closes-in-on-the-riemann-hypothesis/",
+  "sources": [
+   "https://x.com/i/web/status/2123817967301558657",
+   "https://selfrealization.blog/2026/11/19/ai-closes-in-on-the-riemann-hypothesis/",
+   "https://www.worldsciencefestival.com/page/28/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 82,
+  "q": "What does the Riemann Hypothesis hold the key to?",
+  "a": "Distribution of prime numbers",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "distribution of prime numbers",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The Riemann hypothesis is often called the 'holy grail of mathematics' for its far reaching implications on the distribution of prime numbers",
+  "url": "https://seattlemathmuseum.org/resources-content/whats-the-deal-with-the-riemann-hypothesis",
+  "sources": [
+   "https://www.claymath.org/millennium/riemann-hypothesis/",
+   "https://thatsmaths.com/2023/11/30/the-golden-key-to-riemanns-hypothesis/",
+   "https://seattlemathmuseum.org/resources-content/whats-the-deal-with-the-riemann-hypothesis"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 83,
+  "q": "What function does Kontorovich connect to prime numbers?",
+  "a": "Riemann zeta function",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Möbius function",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention Kontorovich; they only discuss the Riemann zeta function and prime numbers in general (e.g., 'Prime numbers and Riemann zeta function'), without attributing any connection to Kontorovich.",
+  "url": null,
+  "sources": [
+   "https://www.researchgate.net/publication/261214920_Prime_numbers_and_Riemann_zeta_function",
+   "https://www.linkedin.com/pulse/riemann-hypothesis-enigma-prime-numbers-million-dollar-asad-khan-ipikc",
+   "https://www.quora.com/Why-is-the-zeta-function-related-to-primes"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 84,
+  "q": "What does Kontorovich argue the value of a mathematician is shifting toward?",
+  "a": "Understanding and communication",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Asking good questions.",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "A mathematician will be expected to have excellent skills in communicating mathematics to others and continued evidence of contributing to human understanding of mathematics.",
+  "url": "https://arxiv.org/html/2610.14362v1",
+  "sources": [
+   "https://arxiv.org/html/2610.14362v1",
+   "https://epubs.siam.org/doi/10.1137/25M1806764"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 85,
+  "q": "What series is the program part of?",
+  "a": "Rethinking Reality",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The World Science Festival's Rethinking Reality initiative invites audiences to explore the most profound and enduring questions at the intersection of science, philosophy, and human experience",
+  "url": "https://www.templeton.org/grant/rethinking-reality",
+  "sources": [
+   "https://www.templeton.org/grant/rethinking-reality",
+   "https://open.spotify.com/show/4LxaXTFEBwlDt5oIiFxHsZ",
+   "https://thinkgrowprosper.com/blog/rethinking-reality-with-cognitive-scientist-donald-hoffman"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 86,
+  "q": "What foundation supported the program?",
+  "a": "John Templeton Foundation",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Ford Foundation",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The sources describe the John Templeton Foundation generally (e.g., 'The John Templeton Foundation supports interdisciplinary research and catalyzes conversations that inspire awe and wonder.'), but none identifies which foundation supported the specific program in question.",
+  "url": null,
+  "sources": [
+   "https://www.templeton.org/pt/partners",
+   "https://en.wikipedia.org/wiki/John_Templeton_Foundation",
+   "https://www.templeton.org/funding-areas"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 87,
+  "q": "What postulate is discussed as an example of 'useless' knowledge?",
+  "a": "Euclid's Fifth Postulate",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "The sources discuss Euclid's Fifth Postulate in detail (e.g., 'Euclid's Elements contained 23 definitions, a few common notions, and five postulates'), but none of them mention it as an example of 'useless' knowledge.",
+  "url": null,
+  "sources": [
+   "https://www.studley.ai/study-sets/mathematics/euclids-fifth-postulate",
+   "https://www.quora.com/What-is-the-essence-of-the-real-fifth-postulate-to-the-life-of-all-mathematicians",
+   "https://www.scribd.com/document/521351683/LE-1"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 88,
+  "q": "What theorem is mentioned in connection with primes?",
+  "a": "Prime Number Theorem",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Prime number theorem",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "One favorite is the prime number theorem — a statement that describes the distribution of prime numbers, those whose only divisors are 1 and themselves.",
+  "url": "https://www.mathnasium.com/math-centers/westcounty/news/mathematicians-will-never-stop-proving-the-prime-number-theorem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_number_theorem",
+   "https://www.mathnasium.com/math-centers/westcounty/news/mathematicians-will-never-stop-proving-the-prime-number-theorem",
+   "https://susam.net/journey-to-prime-number-theorem.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 89,
+  "q": "Who is mentioned as writing down many things?",
+  "a": "Gauss",
+  "type": "recall",
+  "page": 4,
+  "closed_book": "Solomon",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the provided source excerpts mention anyone 'writing down many things'; the visible text covers Gauss's biography, education, and publications but contains no such statement.",
+  "url": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+   "https://kids.britannica.com/students/article/Carl-Friedrich-Gauss/274510",
+   "https://www.ebsco.com/research-starters/history/carl-friedrich-gauss/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 90,
+  "q": "The AI math milestone occurred in what summer?",
+  "a": "Summer of '24",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "summer 2024",
+  "known_before": true,
+  "verdict": "contradicted",
+  "evidence": "Alpöge shared the work on November 20, 2026, detailing a collaboration with Claude to build and formalize the proof in Lean 4",
+  "url": "https://www.hhh.k12.ny.us/district/news/news-post/~board/news/post/hills-west-alumnus-makes-historic-mathematical-breakthrough",
+  "sources": [
+   "https://www.ibm.com/think/news/anthropic-claude-riemann-hypothesis-math-proof",
+   "https://www.hhh.k12.ny.us/district/news/news-post/~board/news/post/hills-west-alumnus-makes-historic-mathematical-breakthrough",
+   "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 91,
+  "q": "The fraction mentioned in connection with progress is what?",
+  "a": "7/8",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "one-tenth",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "No source mentions a fraction in connection with progress; source 0 only names the fraction 7/8 ('seven eighths') without any link to progress, and source 1 mentions 'track progress' but no specific fraction.",
+  "url": null,
+  "sources": [
+   "https://brainly.com/question/1672170",
+   "https://www.khanacademy.org/math/7th-engage-ny/engage-7th-module-2/7th-module-2-topic-b/v/converting-fractions-to-decimals-example",
+   "https://math.answers.com/math-and-arithmetic/What_is_7_over_8_equals_in_fractions"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 92,
+  "q": "The zeros that would make Kontorovich's heart skip are on what line?",
+  "a": "Half line",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "critical line",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "The Riemann hypothesis says all the \"zeros\" of that function sit at exactly the same point along that strip... down to the one-half line the full hypothesis requires",
+  "url": "https://www.thefabulous.co/pod/lex-fridman/ai-and-the-math-crisis-riemann-navier-stokes-explained/",
+  "sources": [
+   "https://www.thefabulous.co/pod/lex-fridman/ai-and-the-math-crisis-riemann-navier-stokes-explained/",
+   "https://en.wikipedia.org/wiki/Kantorovich_inequality",
+   "https://theoryofabsolutes.com/261031-ai-machine-proofs-and-the-future-of-mathematics/"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 93,
+  "q": "When zeros are counted, what happens to Kontorovich's heart?",
+  "a": "It skips",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "skips a beat",
+  "known_before": true,
+  "verdict": "not_found",
+  "evidence": "The provided excerpt of the Lex Fridman transcript only shows the table of contents and does not include any statement about Kontorovich's heart when zeros are counted.",
+  "url": null,
+  "sources": [
+   "https://www.seattletimes.com/nation-world/breathtaking-devastating-mathematics-reels-after-new-openai-release/",
+   "https://lexfridman.com/math-ai-crisis-transcript/",
+   "https://www.jacc.org/doi/10.1016/j.jacbts.2021.06.001"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 94,
+  "q": "The ratio of circumference to diameter is what?",
+  "a": "pi",
+  "type": "reverse",
+  "page": 4,
+  "closed_book": "pi",
+  "known_before": true,
+  "verdict": "confirmed",
+  "evidence": "pi ... is a mathematical constant, approximately equal to 3.14159, that is the ratio of a circle's circumference to its diameter",
+  "url": "https://en.wikipedia.org/wiki/Pi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pi",
+   "https://bhanzu.com/math/geometry/ratio-of-circumference-to-diameter",
+   "https://medium.com/@wjleon/a-little-tribute-to-pi-54417ee03029"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 95,
+  "q": "A student is asked what AI took an unprecedented step toward. What should they answer?",
+  "a": "Solving the Riemann Hypothesis",
+  "type": "use",
+  "page": 4,
+  "closed_book": "solving protein folding",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+  "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+  "sources": [
+   "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+   "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+   "https://spectrum.ieee.org/riemann-ai-proof"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 96,
+  "q": "A student is asked what harder question the speakers turn to. What should they answer?",
+  "a": "What mathematics becomes when machines can produce theorems",
+  "type": "use",
+  "page": 4,
+  "closed_book": "What is virtue?",
+  "known_before": false,
+  "verdict": "contradicted",
+  "evidence": "raising a deceptively difficult question: is solving a problem the same as understanding it?",
+  "url": "https://www.kqed.org/news/12106682/is-math-a-canary-in-the-ai-coal-mine-with-bryna-kra",
+  "sources": [
+   "https://spectrum.ieee.org/ai-in-mathematics",
+   "https://www.kqed.org/news/12106682/is-math-a-canary-in-the-ai-coal-mine-with-bryna-kra",
+   "https://scottaaronson.blog/?p=10448"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 97,
+  "q": "A student is asked what question the talk raises about communication. What should they answer?",
+  "a": "Will communication matter more than discovery?",
+  "type": "use",
+  "page": 4,
+  "closed_book": "unknown",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources raise or answer the question of whether communication will matter more than discovery; source [0] discusses curiosity and question-asking in communication, and sources [1] and [2] cover general communication skills and news.",
+  "url": null,
+  "sources": [
+   "https://www.gsb.stanford.edu/insights/question-everything-why-curiosity-communications-secret-weapon",
+   "https://www.helpguide.org/relationships/communication/effective-communication",
+   "https://www.cipp.org.uk/resources/news/the-importance-of-communication.html"
+  ],
+  "vetted": false
+ },
+ {
+  "i": 98,
+  "q": "A student is asked what question the talk raises about math departments. What should they answer?",
+  "a": "Will math departments still exist?",
+  "type": "use",
+  "page": 4,
+  "closed_book": "What about the math departments?",
+  "known_before": false,
+  "verdict": "confirmed",
+  "evidence": "The Dialectical Theorem: The future of universities, mathematics departments, and training of human mathematicians — with the discussion noting claims that 'math is solved' and that 'mathematicians will no longer exist in the future'",
+  "url": "https://arxiv.org/html/2610.14362v1",
+  "sources": [
+   "https://arxiv.org/html/2610.14362v1",
+   "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
+   "https://maa.org/math-values/leveraging-data-about-math-departments/"
+  ],
+  "vetted": true
+ },
+ {
+  "i": 99,
+  "q": "A student is asked what question the talk raises about AI as the greatest mathematician. What should they answer?",
+  "a": "Is AI now the greatest mathematician of all time?",
+  "type": "use",
+  "page": 4,
+  "closed_book": "Can AI be creative?",
+  "known_before": false,
+  "verdict": "not_found",
+  "evidence": "None of the sources mention a talk raising the question of whether AI is 'the greatest mathematician of all time'; source [0] quotes 'It's probably the end of mathematics as we know it' and sources [1]-[2] discuss AI's role in mathematics without that framing.",
+  "url": null,
+  "sources": [
+   "https://www.nature.com/articles/d41586-026-03719-3",
+   "https://spectrum.ieee.org/ai-in-mathematics",
+   "https://teorth.github.io/tao-web/ai-views.html"
+  ],
+  "vetted": false
+ }
+]

@@ -122,7 +122,15 @@ def web_search(run: Run, query: str, limit: int = 5) -> list[dict]:
     fc = Firecrawl(api_key=os.environ["FIRECRAWL_API_KEY"])
 
     def call():
-        res = fc.search(query, limit=limit, scrape_options={"formats": ["markdown"], "onlyMainContent": True})
+        for attempt in range(12):   # the plan allows ~10 searches a minute: wait out the limit and retry
+            try:
+                res = fc.search(query, limit=limit, scrape_options={"formats": ["markdown"], "onlyMainContent": True})
+                break
+            except Exception as e:
+                if "Rate limit" not in str(e) or attempt == 11:
+                    raise
+                m = re.search(r"retry after (\d+)s", str(e))
+                time.sleep(int(m.group(1)) + 2 if m else 30)
         items = getattr(res, "web", None) or (res.get("web") if isinstance(res, dict) else None) or []
         pages = []
         for it in items:

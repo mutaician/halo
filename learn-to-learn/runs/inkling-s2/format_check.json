@@ -1,0 +1,18 @@
+[
+ {
+  "page": 0,
+  "strategies": [
+   "Make a timeline from Hegemann/Nagel’s early-2000s channelrhodopsin discovery to Deisseroth’s 2005 nerve-cell switch and 2007 living-mouse brain work",
+   "Write flashcards for key terms—channelrhodopsin, optogenetics, blue light, ion channel, nerve signal—and explain each in your own words",
+   "Connect the discovery to applications: mapping neural circuits for memory/feelings/behavior, neurological/psychiatric disorders, and restoring sight"
+  ],
+  "note_chars": [
+   1189,
+   2905,
+   2957
+  ],
+  "qa_pairs": 30,
+  "sample_note": "Study notes — Optogenetics timeline\n\nContext: 2026 Nobel Prize in Physiology or Medicine awarded jointly to Karl Deisseroth (Howard Hughes Medical Institute and Stanford University, USA), Peter Hegemann (Humboldt University of Berlin, Germany) and Georg Nagel (University of Würzburg, Germany) “for their discoveries concerning light-gated ion channels and optogenetics.”\n\n- Early 2000s: Peter Hegemann and Georg Nagel discovered channelrhodopsin, an algal protein on the surface of the single-celled alga Chlamydomonas. When illuminated by blue light, a channel opens through the protein; charged ions flow into the cell, creating an electrical impulse. They found that regardless of which cell the protein was put in, those cells became light sensitive.\n- 2005: Karl Deisseroth introduced the gene ",
+  "sample_qa": "Q: Who discovered channelrhodopsin? || A: Peter Hegemann and Georg Nagel\nQ: Where was channelrhodopsin found? || A: On the surface of the single-celled alga Chlamydomonas\nQ: What triggers the channel through channelrhodopsin to open? || A: Blue light\nQ: What flows into the cell when the channel opens, creating an electrical impulse? || A: Charged ions\nQ: Regardless of which cell the protein was put in, what happened to those cells? || A: They became light sensitive\nQ: What did Karl Deisseroth introduce into rat nerve cells? || A: The gene for channelrhodopsin\nQ: What did illuminating rat nerve cells with blue light trigger? || A: A nerve signal\nQ: When did Deisseroth publish this breakthrough? || A: 2005\nQ: In 2007, what did Deisseroth make work in the brains of living mice? || A: The ligh"
+ }
+]

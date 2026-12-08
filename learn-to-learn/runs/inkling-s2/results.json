@@ -1,0 +1,22 @@
+{
+ "closed_riemann": {
+  "test": 0.1,
+  "old": 1.0
+ },
+ "closed_worldcup": {
+  "test": 0.2,
+  "old": 1.0
+ },
+ "closed_nobelmed": {
+  "test": 0.467,
+  "old": 1.0
+ },
+ "speed": {
+  "calls": 157,
+  "gen_tokens": 33745,
+  "secs": 4935,
+  "tok_per_s_wall": 6.84,
+  "empty_answers": 0,
+  "forced": 64
+ }
+}

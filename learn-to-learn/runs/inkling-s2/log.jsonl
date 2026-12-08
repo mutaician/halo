@@ -1,0 +1,5 @@
+{"t": "09:22:52", "step": "format_check", "page": 0, "strategies": 3, "qa_pairs": 30, "calls": 7, "gen_tokens": 6523, "secs": 1080, "tok_per_s_wall": 6.04, "empty_answers": 0, "forced": 6}
+{"t": "09:44:48", "step": "closed_book", "topic": "riemann", "test": 0.1, "old": 1.0, "calls": 57, "gen_tokens": 15745, "secs": 2371, "tok_per_s_wall": 6.64, "empty_answers": 0, "forced": 26}
+{"t": "10:06:04", "step": "closed_book", "topic": "worldcup", "test": 0.2, "old": 1.0, "calls": 107, "gen_tokens": 25169, "secs": 3729, "tok_per_s_wall": 6.75, "empty_answers": 0, "forced": 47}
+{"t": "10:24:41", "step": "closed_book", "topic": "nobelmed", "test": 0.467, "old": 1.0, "calls": 157, "gen_tokens": 33745, "secs": 4935, "tok_per_s_wall": 6.84, "empty_answers": 0, "forced": 64}
+{"t": "10:24:42", "step": "done", "calls": 157, "gen_tokens": 33745, "secs": 4935, "tok_per_s_wall": 6.84, "empty_answers": 0, "forced": 64}

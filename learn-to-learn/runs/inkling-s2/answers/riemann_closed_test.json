@@ -1,0 +1,212 @@
+[
+ {
+  "q": "What did the page say about other recent AI proofs compared to this one?",
+  "gold": "Unlike other recent AI proofs, this one has been unpacked by human experts.",
+  "pred": "Smaller and less ambitious",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "A student is asked what question the talk raises about communication. What should they answer?",
+  "gold": "Will communication matter more than discovery?",
+  "pred": "How can we communicate effectively?",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What are the other zeros of the zeta function called?",
+  "gold": "nontrivial zeros",
+  "pred": "Nontrivial zeros",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "What date appears on the editor's note about the breaking news story?",
+  "gold": "11/20/26",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Benedict Gross supervised which mathematician's study of algebraic number theory?",
+  "gold": "Levent Alpöge",
+  "pred": "Ken Ribet",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "How long did Claude spend coordinating subagents during the successful attempt?",
+  "gold": "A day and a half",
+  "pred": "Not specified",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What was Jarred Sumner’s role at Anthropic?",
+  "gold": "Staff member (non-mathematician)",
+  "pred": "Chief Scientist",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who wrote that failure of RH would “create havoc in the distribution of prime numbers”?",
+  "gold": "Enrico Bombieri",
+  "pred": "G. H. Hardy",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+  "gold": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+  "pred": "No proof; the attempt did not establish the Riemann hypothesis.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "pred": "Terence Tao",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "In what year did Riemann first make the Riemann hypothesis?",
+  "gold": "1859",
+  "pred": "1859",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What did Claude do to independently test its own finding?",
+  "gold": "Re-prove it from scratch",
+  "pred": "Re-ran the check independently.",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "pred": "Jack Clark",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "About how many Claude subagents did the successful attempt coordinate?",
+  "gold": "About 60",
+  "pred": "About a dozen",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+  "gold": "That the hypothesis is properly coded and the proof is correct",
+  "pred": "That it is correct",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student asks what prompting was used for the early August Riemann hypothesis attempt. What earlier prompt was it similar to?",
+  "gold": "Alpöge's prompt for the Jacobian conjecture",
+  "pred": "The earlier prompt for the Collatz conjecture attempt",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What series is the program part of?",
+  "gold": "Rethinking Reality",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+  "gold": "Andrew Sutherland",
+  "pred": "Jeremy Avigad",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "In Claude’s method, negative-definite subspaces arise from zeros in which location?",
+  "gold": "Off the line",
+  "pred": "the Hessian",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "The Ross Mathematics Program at Ohio State introduced which mathematician to number theory?",
+  "gold": "Levent Alpöge",
+  "pred": "Manjul Bhargava",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What did the subagents write besides running shell commands?",
+  "gold": "Hundreds of Python scripts",
+  "pred": "code",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What standard validation tool did the Lean formalization pass?",
+  "gold": "Comparator",
+  "pred": "Lean kernel",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+  "gold": "From unreliable college student to superhuman force",
+  "pred": "from GPT-3 to GPT-4",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+  "gold": "An epochal year in which AI has systematically conquered mathematics",
+  "pred": "the year of AI",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What does the Riemann Hypothesis hold the key to?",
+  "gold": "Distribution of prime numbers",
+  "pred": "the distribution of prime numbers",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What role did Lean play in Alpöge's proof?",
+  "gold": "It verifies the mathematical correctness of each argument",
+  "pred": "It formalized and verified the proof.",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did one of OpenAI's announced results claim to settle?",
+  "gold": "the quasi-Riemann hypothesis",
+  "pred": "A long-standing open problem in mathematics",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+  "gold": "An unreleased research version",
+  "pred": "Claude Opus 4.6",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+  "gold": "Messages of encouragement",
+  "pred": "button presses",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which two Anthropic mathematicians examined Claude’s work?",
+  "gold": "Levent Alpöge and Ralph Furman",
+  "pred": "Anthropic mathematicians",
+  "ok": false,
+  "type": "recall"
+ }
+]

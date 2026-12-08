@@ -1,0 +1,212 @@
+[
+ {
+  "q": "Which two teams contested the 2026 FIFA World Cup final?",
+  "gold": "Spain and Argentina",
+  "pred": "Not yet determined",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+  "gold": "Second",
+  "pred": "2",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Which Spanish goalkeeper played 857.42 minutes?",
+  "gold": "Unai Simon",
+  "pred": "Marc-André ter Stegen",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 394 minutes?",
+  "gold": "Netherlands (NED)",
+  "pred": "Brazil",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Which two teams played the 2026 semi-final that did not feature England?",
+  "gold": "France and Spain",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which two national teams played the 2026 World Cup final?",
+  "gold": "Spain and Argentina",
+  "pred": "Not yet determined",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "gold": "Spain",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A coach wants the highest-ranked player from USA. Who is it?",
+  "gold": "Folarin Balogun",
+  "pred": "Hikaru Nakamura",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+  "gold": "Sidny Lopes Cabral",
+  "pred": "Not available",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Canada?",
+  "gold": "Mexico",
+  "pred": "Mexico",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+  "gold": "Johan Manzambi",
+  "pred": "Granit Xhaka",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+  "gold": "France and England",
+  "pred": "Not determined",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "If comparing Kylian Mbappe and Brahim Diaz by assists, who has more?",
+  "gold": "Tie (both 4)",
+  "pred": "Brahim Díaz",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Mexico. Who is it?",
+  "gold": "Julian Quinones",
+  "pred": "Hirving Lozano",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+  "gold": "Argentina and Egypt",
+  "pred": "Egypt and Paraguay",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What pass total is listed for Aymeric Laporte?",
+  "gold": "660",
+  "pred": "2,000+",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 411 minutes?",
+  "gold": "Morocco (MAR)",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A student is describing the 2026 World Cup final result. What score should they write?",
+  "gold": "1-0",
+  "pred": "Not yet played",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+  "gold": "Belgium (BEL)",
+  "pred": "England",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What stage of the 2026 tournament was Spain v Belgium?",
+  "gold": "Quarter-final",
+  "pred": "Quarter-final",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "What stage of the 2026 tournament was Paraguay v France?",
+  "gold": "Round of 16",
+  "pred": "Round of 16",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "What stage of the 2026 tournament was Brazil v Norway?",
+  "gold": "Round of 16",
+  "pred": "Group stage",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+  "gold": "New York New Jersey Stadium",
+  "pred": "MetLife Stadium",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which French forward has 4 assists?",
+  "gold": "Kylian Mbappe",
+  "pred": "Kylian Mbappé",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Which player appears in both the 857.42-minute group and the 87986.05-m total-distance row?",
+  "gold": "Marc Cucurella",
+  "pred": "Unknown",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which French forward covered 84499.58 m?",
+  "gold": "Michael Olise",
+  "pred": "Kylian Mbappé",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What was the score of the 2026 FIFA World Cup final?",
+  "gold": "Spain 1-0 Argentina",
+  "pred": "Not played yet",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which Spanish forward made 27 attempts at goal?",
+  "gold": "Lamine Yamal",
+  "pred": "Alvaro Morata",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Mexico?",
+  "gold": "Canada",
+  "pred": "Canada",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Which England midfielder has 7 goals and 1 assist?",
+  "gold": "Jude Bellingham",
+  "pred": "Declan Rice",
+  "ok": false,
+  "type": "recall"
+ }
+]

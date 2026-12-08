@@ -1,0 +1,642 @@
+[
+ {
+  "q": "Name the Argentine forward at the top of the listed Golden Boot scorers with 8 goals.",
+  "gold": "Lionel Messi",
+  "tinker": "Lionel Messi",
+  "h200": "Lionel Messi",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which Spanish defender recorded 690 passes?",
+  "gold": "Pau Cubarsi",
+  "tinker": "Sergio Ramos",
+  "h200": "Sergio Ramos",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Argentine midfielder recorded 565 passes?",
+  "gold": "Leandro Paredes",
+  "tinker": "Enzo Fernández",
+  "h200": "Rodrigo De Paul",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which English defender recorded 532 passes?",
+  "gold": "Marc Guehi",
+  "tinker": "Trent Alexander-Arnold",
+  "h200": "John Terry",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Spanish forward made 27 attempts at goal?",
+  "gold": "Lamine Yamal",
+  "tinker": "Alvaro Morata",
+  "h200": "David Villa",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Spanish goalkeeper played 857.42 minutes?",
+  "gold": "Unai Simon",
+  "tinker": "Marc-André ter Stegen",
+  "h200": "David Soria",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which French forward covered 84499.58 m?",
+  "gold": "Michael Olise",
+  "tinker": "Olivier Giroud",
+  "h200": "Kylian Mbappé",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Moroccan forward has 4 assists?",
+  "gold": "Brahim Diaz",
+  "tinker": "Amine Harit",
+  "h200": "Youssef En-Nesyri",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Brazilian midfielder has 4 assists?",
+  "gold": "Bruno Guimaraes",
+  "tinker": "",
+  "h200": "Lucas Paquetá",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which French forward has 4 assists?",
+  "gold": "Kylian Mbappe",
+  "tinker": "Antoine Griezmann",
+  "h200": "Kylian Mbappé",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "How many Golden Boot assists are listed for Lionel Messi?",
+  "gold": "4",
+  "tinker": "0",
+  "h200": "0",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many Golden Boot assists are listed for Erling Haaland?",
+  "gold": "0",
+  "tinker": "9",
+  "h200": "2",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What pass total is listed for Aymeric Laporte?",
+  "gold": "660",
+  "tinker": "0",
+  "h200": "1,000+",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What total distance is listed for Marc Cucurella?",
+  "gold": "87986.05",
+  "tinker": "0.00",
+  "h200": "Not available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What total distance is listed for Pau Cubarsi?",
+  "gold": "85956.03",
+  "tinker": "11.4 km",
+  "h200": "42.195 km",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If comparing Lionel Messi and Lamine Yamal by attempts at goal, who has more?",
+  "gold": "Lionel Messi",
+  "tinker": "Lionel Messi",
+  "h200": "Lionel Messi",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "If comparing Pau Cubarsi and Aymeric Laporte by passes, who has more?",
+  "gold": "Pau Cubarsi",
+  "tinker": "Aymeric Laporte",
+  "h200": "Aymeric Laporte",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If comparing Kylian Mbappe and Brahim Diaz by assists, who has more?",
+  "gold": "Tie (both 4)",
+  "tinker": "Kylian Mbappe",
+  "h200": "Brahim Diaz",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which player appears in both the 857.42-minute group and the 690-pass row?",
+  "gold": "Pau Cubarsi",
+  "tinker": "Nikola Jokic",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which player appears in both the 857.42-minute group and the 87986.05-m total-distance row?",
+  "gold": "Marc Cucurella",
+  "tinker": "<|channel|>final<|message|><|content_text|>Jayson Tatum",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which player is ranked first with 10 goals and 4 assists?",
+  "gold": "Kylian Mbappe",
+  "tinker": "Player",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which England midfielder has 7 goals and 1 assist?",
+  "gold": "Jude Bellingham",
+  "tinker": "Declan Rice",
+  "h200": "Jude Bellingham",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "Which French forward has 6 goals and 2 assists?",
+  "gold": "Ousmane Dembele",
+  "tinker": "<|channel|>final<|message|><|content_text|>O. Giroud",
+  "h200": "Randal Kolo Muani",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which England forward has 6 goals and 1 assist?",
+  "gold": "Harry Kane",
+  "tinker": "Harry Kane",
+  "h200": "Harry Kane",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which Spanish forward has 5 goals and 1 assist?",
+  "gold": "Mikel Oyarzabal",
+  "tinker": "Dani Olmo",
+  "h200": "Ferran Torres",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Brazilian forward has 3 goals and 0 assists in 324 minutes?",
+  "gold": "Matheus Cunha",
+  "tinker": "Gabriel Jesus",
+  "h200": "Endrick",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Portuguese forward has 3 goals and 0 assists in 490 minutes?",
+  "gold": "Cristiano Ronaldo",
+  "tinker": "Cristiano Ronaldo",
+  "h200": "Rafael Leão",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+  "gold": "Johan Manzambi",
+  "tinker": "Xherdan Shaqiri",
+  "h200": "Xherdan Shaqiri",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which German forward has 3 goals and 2 assists in 174 minutes?",
+  "gold": "Deniz Undav",
+  "tinker": "Timo Werner",
+  "h200": "Kai Havertz",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+  "gold": "Bukayo Saka",
+  "tinker": "Unknown",
+  "h200": "Phil Foden",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 475 minutes?",
+  "gold": "Canada (CAN)",
+  "tinker": "Poland",
+  "h200": "Brazil",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 392 minutes?",
+  "gold": "Germany (GER)",
+  "tinker": "Egypt",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 0 assists in 411 minutes?",
+  "gold": "Morocco (MAR)",
+  "tinker": "Norway",
+  "h200": "Brazil",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 394 minutes?",
+  "gold": "Netherlands (NED)",
+  "tinker": "France",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+  "gold": "Belgium (BEL)",
+  "tinker": "Norway",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Senegal. Who is it?",
+  "gold": "Ismaila Sarr",
+  "tinker": "Sadio Mané",
+  "h200": "Sadio Mané",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Mexico. Who is it?",
+  "gold": "Julian Quinones",
+  "tinker": "Carlos Rodón",
+  "h200": "No context provided",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Argentina. Who is it?",
+  "gold": "Lionel Messi",
+  "tinker": "Lionel Messi",
+  "h200": "Lionel Messi",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A coach wants the highest-ranked player from USA. Who is it?",
+  "gold": "Folarin Balogun",
+  "tinker": "Lionel Messi",
+  "h200": "Hikaru Nakamura",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A coach wants the highest-ranked player from Japan. Who is it?",
+  "gold": "Ayase Ueda",
+  "tinker": "Kei Nishikori",
+  "h200": "Naomi Osaka",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many teams did the 2026 FIFA World Cup feature for the first time?",
+  "gold": "48",
+  "tinker": "48 teams",
+  "h200": "16",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "What was the 2026 FIFA World Cup the first edition to be co-hosted by?",
+  "gold": "Three countries",
+  "tinker": "Three countries",
+  "h200": "Three countries",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which three countries co-hosted the 2026 FIFA World Cup?",
+  "gold": "United States, Canada, Mexico",
+  "tinker": "United States, Canada, Mexico",
+  "h200": "United States, Canada, Mexico",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Mexico?",
+  "gold": "Canada",
+  "tinker": "Canada",
+  "h200": "Canada",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside Canada and Mexico?",
+  "gold": "United States",
+  "tinker": "United States",
+  "h200": "United States",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Canada?",
+  "gold": "Mexico",
+  "tinker": "Mexico",
+  "h200": "Mexico",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What was the score of the 2026 FIFA World Cup final?",
+  "gold": "Spain 1-0 Argentina",
+  "tinker": "Not played yet",
+  "h200": "Not played yet",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+  "gold": "Argentina",
+  "tinker": "Unknown",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+  "gold": "Argentina",
+  "tinker": "Not yet determined",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two teams contested the 2026 FIFA World Cup final?",
+  "gold": "Spain and Argentina",
+  "tinker": "Not yet held",
+  "h200": "Not yet determined",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+  "gold": "New York New Jersey Stadium",
+  "tinker": "MetLife Stadium",
+  "h200": "MetLife Stadium",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "gold": "Spain",
+  "tinker": "Unknown",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+  "gold": "Argentina",
+  "tinker": "Unknown",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+  "gold": "Second",
+  "tinker": "2",
+  "h200": "2",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which country claimed its second World Cup title in 2026?",
+  "gold": "Spain",
+  "tinker": "France",
+  "h200": "Argentina",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two FOX services are described as the complete home for World Cup content?",
+  "gold": "FOX Sports and FOX One",
+  "tinker": "FOX and FOX Sports",
+  "h200": "FOX and FOX Sports",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What types of World Cup content are available on FOX Sports and FOX One?",
+  "gold": "Full-match replays, highlights, commentary and analysis",
+  "tinker": "",
+  "h200": "Live matches, highlights, analysis, and documentaries",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+  "gold": "New York New Jersey Stadium",
+  "tinker": "MetLife Stadium",
+  "h200": "MetLife Stadium",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is describing the 2026 World Cup final result. What score should they write?",
+  "gold": "1-0",
+  "tinker": "Not yet played",
+  "h200": "Not yet played",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+  "gold": "Argentina",
+  "tinker": "Not yet determined",
+  "h200": "Not yet determined",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who was the head coach of the 2026 World Cup champions?",
+  "gold": "De la Fuente",
+  "tinker": "Not yet determined",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+  "gold": "Sidny Lopes Cabral",
+  "tinker": "Unknown",
+  "h200": "Not available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two national teams played the 2026 World Cup final?",
+  "gold": "Spain and Argentina",
+  "tinker": "Not yet played</content_text>",
+  "h200": "Not yet played",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What date was the 2026 World Cup final held on?",
+  "gold": "19 July 2026",
+  "tinker": "July 19, 2026",
+  "h200": "July 19, 2026",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+  "gold": "France and England",
+  "tinker": "Not yet determined",
+  "h200": "Not yet determined",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two teams played the 2026 semi-final that did not feature England?",
+  "gold": "France and Spain",
+  "tinker": "Spain and France",
+  "h200": "Spain and France",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+  "gold": "Norway and England",
+  "tinker": "Norway vs France",
+  "h200": "Not yet determined",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+  "gold": "Argentina and Egypt",
+  "tinker": "Egypt vs. ?",
+  "h200": "Egypt vs. ?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+  "gold": "Switzerland and Colombia",
+  "tinker": "Colombia vs. [opponent]",
+  "h200": "Colombia and Ghana",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which three nations hosted the 2026 World Cup?",
+  "gold": "Canada, Mexico, United States",
+  "tinker": "United States, Canada, Mexico",
+  "h200": "United States, Canada, Mexico",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What stage of the 2026 tournament was Spain v Belgium?",
+  "gold": "Quarter-final",
+  "tinker": "Quarter-final",
+  "h200": "Semifinal",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "What stage of the 2026 tournament was Mexico v England?",
+  "gold": "Round of 16",
+  "tinker": "Quarter-final",
+  "h200": "Group stage",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What stage of the 2026 tournament was Brazil v Norway?",
+  "gold": "Round of 16",
+  "tinker": "Round of 32",
+  "h200": "Round of 16",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "What stage of the 2026 tournament was Paraguay v France?",
+  "gold": "Round of 16",
+  "tinker": "Round of 16",
+  "h200": "Round of 16",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+  "gold": "Round of 32",
+  "tinker": "Group stage",
+  "h200": "Group stage",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A feature on the USA's young players names two standouts. Who are they?",
+  "gold": "Hall and Sullivan",
+  "tinker": "No information provided.",
+  "h200": "Christian Pulisic and Weston McKennie",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+  "gold": "Paraguay",
+  "tinker": "None yet",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A player said he would give anything to play for Argentina forever. Who said it?",
+  "gold": "Messi",
+  "tinker": "Lionel Messi",
+  "h200": "Lionel Messi",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A player said Haiti went crazy when he scored. Who was the player?",
+  "gold": "Isidor",
+  "tinker": "Clint Dempsey",
+  "h200": "Jean Sony Alcántara",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+  "gold": "Egypt",
+  "tinker": "Unknown",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ }
+]

@@ -1,0 +1,6 @@
+{"t": "13:55:59", "step": "parity", "key": "riemann_test", "tinker": 0.15, "h200": 0.17, "agree": 0.92, "secs": 970}
+{"t": "13:56:10", "step": "parity", "key": "riemann_old", "tinker": 1.0, "h200": 1.0, "agree": 1.0, "secs": 10}
+{"t": "13:58:14", "step": "parity", "key": "worldcup_test", "tinker": 0.225, "h200": 0.225, "agree": 0.925, "secs": 124}
+{"t": "13:58:39", "step": "parity", "key": "worldcup_old", "tinker": 1.0, "h200": 1.0, "agree": 1.0, "secs": 25}
+{"t": "14:00:31", "step": "parity", "key": "nobelmed_test", "tinker": 0.31, "h200": 0.3, "agree": 0.87, "secs": 112}
+{"t": "14:00:51", "step": "parity", "key": "nobelmed_old", "tinker": 1.0, "h200": 1.0, "agree": 1.0, "secs": 20}

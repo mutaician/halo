@@ -1,0 +1,38 @@
+{
+ "riemann_test": {
+  "tinker": 0.15,
+  "h200": 0.17,
+  "agree": 0.92,
+  "secs": 970
+ },
+ "riemann_old": {
+  "tinker": 1.0,
+  "h200": 1.0,
+  "agree": 1.0,
+  "secs": 10
+ },
+ "worldcup_test": {
+  "tinker": 0.225,
+  "h200": 0.225,
+  "agree": 0.925,
+  "secs": 124
+ },
+ "worldcup_old": {
+  "tinker": 1.0,
+  "h200": 1.0,
+  "agree": 1.0,
+  "secs": 25
+ },
+ "nobelmed_test": {
+  "tinker": 0.31,
+  "h200": 0.3,
+  "agree": 0.87,
+  "secs": 112
+ },
+ "nobelmed_old": {
+  "tinker": 1.0,
+  "h200": 1.0,
+  "agree": 1.0,
+  "secs": 20
+ }
+}

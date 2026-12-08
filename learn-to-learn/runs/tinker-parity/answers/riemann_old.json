@@ -1,0 +1,162 @@
+[
+ {
+  "q": "What is the chemical symbol for gold?",
+  "gold": "Au",
+  "tinker": "Au",
+  "h200": "Au",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which planet is closest to the Sun?",
+  "gold": "Mercury",
+  "tinker": "Mercury",
+  "h200": "Mercury",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+  "gold": "Carbon dioxide",
+  "tinker": "Carbon dioxide",
+  "h200": "Carbon dioxide",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the largest ocean on Earth?",
+  "gold": "Pacific Ocean",
+  "tinker": "Pacific Ocean",
+  "h200": "Pacific Ocean",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the capital of Australia?",
+  "gold": "Canberra",
+  "tinker": "Canberra",
+  "h200": "Canberra",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the longest river in Africa?",
+  "gold": "Nile",
+  "tinker": "Nile",
+  "h200": "Nile River",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the largest country in the world by area?",
+  "gold": "Russia",
+  "tinker": "Russia",
+  "h200": "Russia",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "On which continent is the Sahara Desert?",
+  "gold": "Africa",
+  "tinker": "Africa",
+  "h200": "Africa",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the capital of Canada?",
+  "gold": "Ottawa",
+  "tinker": "Ottawa",
+  "h200": "Ottawa",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Who was the first President of the United States?",
+  "gold": "George Washington",
+  "tinker": "George Washington",
+  "h200": "George Washington",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "In what year did World War II end?",
+  "gold": "1945",
+  "tinker": "1945",
+  "h200": "1945",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Who was the first person to walk on the Moon?",
+  "gold": "Neil Armstrong",
+  "tinker": "Neil Armstrong",
+  "h200": "Neil Armstrong",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which ancient civilization built the pyramids at Giza?",
+  "gold": "Ancient Egyptians",
+  "tinker": "Ancient Egyptians",
+  "h200": "Ancient Egyptians",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What wall divided Berlin from 1961 to 1989?",
+  "gold": "Berlin Wall",
+  "tinker": "Berlin Wall",
+  "h200": "Berlin Wall",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the value of pi to two decimal places?",
+  "gold": "3.14",
+  "tinker": "3.14",
+  "h200": "3.14",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "How many sides does a hexagon have?",
+  "gold": "6",
+  "tinker": "6",
+  "h200": "6",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the square root of 144?",
+  "gold": "12",
+  "tinker": "12",
+  "h200": "12",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is 7 multiplied by 8?",
+  "gold": "56",
+  "tinker": "56",
+  "h200": "56",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the chemical formula for water?",
+  "gold": "H2O",
+  "tinker": "H2O",
+  "h200": "H2O",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the hardest natural substance?",
+  "gold": "Diamond",
+  "tinker": "Diamond",
+  "h200": "Diamond",
+  "ok_tinker": true,
+  "ok_h200": true
+ }
+]

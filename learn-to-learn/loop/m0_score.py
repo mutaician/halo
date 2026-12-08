@@ -29,7 +29,8 @@ def main():
 
     results = {}
     for cond in ("base", "trained"):
-        A = load(f"{cond}_answers{sfx if cond == 'trained' else ''}.json")
+        A = load(f"trained_answers{sfx}.json") if cond == "trained" else \
+            (load("base_answers-matched.json") or {}) if args.variant in ("c",) else load("base_answers.json")
         if not A:
             continue
         for t, splits in A.items():

@@ -22,6 +22,8 @@ def main():
         if topic is None or "_old" in cond or run.startswith("smoke"):
             continue
         rows = json.loads(f.read_text())
+        if not rows or "ok" not in rows[0]:   # e.g. tinker-parity answers, which hold two marks per row
+            continue
         keep = [r for r in rows if r["q"] in vetted[topic]]
         if not keep:
             continue

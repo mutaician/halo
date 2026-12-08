@@ -28,6 +28,11 @@ app = modal.App("l2l-m0")
 # Training variants over the same study material: "" is Halo's recipe as shipped (r16, 4 epochs, lr 3e-4) and
 # underfits (recall of its own practice answers 20-34%); "b" trains harder.
 VARIANTS = {"": {}, "b": {"num_train_epochs": 10.0, "learning_rate": 5e-4, "lora_r": 64, "lora_alpha": 128}}
+# "c" = "b" with training rows in the exam's own format: the answer system prompt, a short reasoning turn
+# (the template's reasoning_content), then the answer. Exams for "c" (base model included) are rendered by the same
+# chat template, so what the model is tested on is what it was trained on.
+VARIANTS["c"] = dict(VARIANTS["b"], log_decoded_samples=True)
+MATCHED = {"c"}
 image = (
     modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
     .entrypoint([])
@@ -66,7 +71,7 @@ class Gen:
         self.stop = [self.tok.convert_tokens_to_ids(e) for e in END]
         self.pad = self.tok.convert_tokens_to_ids("<|endoftext|>")
 
-    def gen(self, texts: list[str], max_new: int, temperature: float = 0.0, batch: int = 16) -> list[str]:
+    def gen(self, texts: list[str], max_new: int, temperature: float = 0.0, batch: int = 64) -> list[str]:
         order = sorted(range(len(texts)), key=lambda i: len(texts[i]))   # similar lengths share a batch
         out = [""] * len(texts)
         for s in range(0, len(order), batch):
@@ -98,6 +103,17 @@ class Gen:
         tails = [h + clean(r) + ("" if any(e in r for e in END) else "\nTime is up; write it now.")
                  + "<|end_message|><|message_model|><|content_text|>" for h, r in zip(heads, first)]
         return [clean(x) for x in self.gen(tails, max_new, temperature)]
+
+
+def matched_exam(g: "Gen", prompts: list[str], system: str, think: int = 300, max_new: int = 48) -> list[str]:
+    """The exam in the training rows' format: the release's chat template (system + user), then reasoning for at most
+    `think` tokens, closed if needed, then the answer. Greedy."""
+    heads = [g.tok.apply_chat_template([{"role": "system", "content": system}, {"role": "user", "content": p}],
+                                       tokenize=False) + "<|message_model|><|content_thinking|>" for p in prompts]
+    first = g.gen(heads, think)
+    tails = [h + clean(r) + ("" if any(e in r for e in END) else "\nTime is up; write it now.")
+             + "<|end_message|><|message_model|><|content_text|>" for h, r in zip(heads, first)]
+    return [clean(x) for x in g.gen(tails, max_new)]
 
 
 def parse_qa(text: str) -> list[tuple[str, str]]:
@@ -148,14 +164,18 @@ def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
         inputs = dict(inputs, replay_prompts=inputs["replay_prompts"][:2])
     sys_ = inputs["answer_sys"]
 
+    matched = variant in MATCHED
+
     def exam(g, qs):   # closed book: reason briefly (at most 300 tokens), then a short answer; greedy
+        if matched:
+            return matched_exam(g, qs, sys_)
         return g.think(qs, max_new=48, think=300, temperature=0.0, system=sys_)
 
     G = Gen()
     log("loaded", secs=round(time.time() - t0))
 
     # 1. base exam
-    stage("base_answers", lambda: {t: {s: exam(G, [q["q"] for q in d[s]]) for s in ("test", "old")}
+    stage("base_answers" + ("-matched" if matched else ""), lambda: {t: {s: exam(G, [q["q"] for q in d[s]]) for s in ("test", "old")}
                                    for t, d in topics.items()})
 
     # 2. the learner's own study material
@@ -190,13 +210,19 @@ def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
     sfx = f"-{variant}" if variant else ""
     adapter_dir = out / f"adapter{sfx}"
     if not list(adapter_dir.rglob("adapter_config.json")):
-        rows = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]}
-                for ps in P.values() for x in ps]
+        if matched:
+            rows = [{"messages": [{"role": "system", "content": sys_}, {"role": "user", "content": x["q"]},
+                                  {"role": "assistant", "content": x["a"],
+                                   "reasoning_content": f"From what I studied: {x['a']}."}]}
+                    for ps in P.values() for x in ps]
+        else:
+            rows = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]}
+                    for ps in P.values() for x in ps]
         rng = random.Random(0)
         replay = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]} for x in R]
         rows += [rng.choice(replay) for _ in range(len(rows) // 4)] if replay else []
         rng.shuffle(rows)
-        data = out / "train.jsonl"
+        data = out / f"train{sfx}.jsonl"
         data.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
         log("train_data", rows=len(rows))
 

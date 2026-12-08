@@ -1,0 +1,802 @@
+[
+ {
+  "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+  "gold": "Levent Alpöge",
+  "tinker": "Terence Tao",
+  "h200": "Terence Tao",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which expanded conjecture did Alpöge say his proof confirms?",
+  "gold": "Generalized Riemann Hypothesis",
+  "tinker": "the expanded conjecture",
+  "h200": "Expanded Kakeya conjecture",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which mathematician from the Pontifical Catholic University of Chile compared the proof's effect to a Rosetta Stone?",
+  "gold": "Hector Pasten",
+  "tinker": "[Answer]",
+  "h200": "Luis Guillermo Gilbert?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Andrew Sutherland call the event in his reaction?",
+  "gold": "A human triumph / a day for celebration",
+  "tinker": "a disgrace",
+  "h200": "A farce",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "According to Sutherland, what was perhaps the single most important step in the proof?",
+  "gold": "Building a machine that can think",
+  "tinker": "The reduction to a finite number of cases",
+  "h200": "The reduction to a finite number of cases",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What date appears on the editor's note about the breaking news story?",
+  "gold": "11/20/26",
+  "tinker": "Not provided",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?",
+  "gold": "Grief",
+  "tinker": "self-doubt",
+  "h200": "Imposter syndrome",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?",
+  "gold": "Dawn",
+  "tinker": "step",
+  "h200": "leap",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Alpöge's July Claude-generated solution kick off?",
+  "gold": "Math's unprecedented summer",
+  "tinker": "A new project",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What role did Lean play in Alpöge's proof?",
+  "gold": "It verifies the mathematical correctness of each argument",
+  "tinker": "Lean was used to formalize and verify the proof.",
+  "h200": "It formalized and verified the proof.",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "The Rosetta Stone comparison was made by which mathematician?",
+  "gold": "Hector Pasten",
+  "tinker": "Gauss",
+  "h200": "Thomas Young",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which AI company employed the mathematician who claimed the Riemann proof?",
+  "gold": "Anthropic",
+  "tinker": "OpenAI",
+  "h200": "OpenAI",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+  "gold": "Andrew Sutherland",
+  "tinker": "Kevin Buzzard",
+  "h200": "Kevin Buzzard",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "The phrase 'the world has changed' was said by which mathematician?",
+  "gold": "Andrew Sutherland",
+  "tinker": "Bertrand Russell",
+  "h200": "Alan Turing",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did the Riemann result cap off, according to the article?",
+  "gold": "Technology's year-long conquest of math",
+  "tinker": "a century of work on the distribution of prime numbers",
+  "h200": "a century of work",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?",
+  "gold": "Anthropic's record-breaking stock market debut",
+  "tinker": "the board meeting",
+  "h200": "No information provided.",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A skeptic asks whether the proof will immediately improve banking or internet speed. What is the page's answer?",
+  "gold": "No immediate real-world applications",
+  "tinker": "No—it’s theoretical, not an immediate practical upgrade.",
+  "h200": "No.",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+  "gold": "That the hypothesis is properly coded and the proof is correct",
+  "tinker": "that it was correct",
+  "h200": "that it was correct",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+  "gold": "From unreliable college student to superhuman force",
+  "tinker": "from 0.5 to 0.8",
+  "h200": "from GPT-4 to o1",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A mathematician asks why most top experts spent little time on the Riemann hypothesis before. What is the reason?",
+  "gold": "There was no obvious path to proving it",
+  "tinker": "It was considered too difficult.",
+  "h200": "It was not seen as tractable/important enough",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which AI company has kept Levent Alpöge on staff since 2024?",
+  "gold": "Anthropic",
+  "tinker": "Mistral AI",
+  "h200": "Mistral AI",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What version of Claude did Alpöge rely on to develop the proof?",
+  "gold": "An internal version of Claude",
+  "tinker": "Claude Opus 4.6",
+  "h200": "Claude Opus 4.5",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What broader L-function case did Alpöge's argument cover in addition to the classical Riemann hypothesis?",
+  "gold": "The generalized Riemann hypothesis for Dirichlet L-functions",
+  "tinker": "Dirichlet L-functions",
+  "h200": "Dirichlet L-functions",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What proof assistant was used to make Alpöge's argument machine-checkable?",
+  "gold": "Lean",
+  "tinker": "Lean",
+  "h200": "Lean",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Who produced the shorter 300,000-line version of the proof, and when?",
+  "gold": "Luke Sernau, on 25 November 2026",
+  "tinker": "Hales, 2014",
+  "h200": "Georges Gonthier, 2012",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "By what date had no complete human-readable account of the proof appeared in an academic journal?",
+  "gold": "3 December 2026",
+  "tinker": "2014",
+  "h200": "1997",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What counterexample did Alpöge announce on 19 July, with Claude credited?",
+  "gold": "A counterexample to the Jacobian conjecture",
+  "tinker": "A counterexample to the conjecture on the number of ...",
+  "h200": "Counterexample to the chromatic number conjecture?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "tinker": "Jack Clark",
+  "h200": "Jack Clark",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?",
+  "gold": "A lower bound on the proportion of zeros on the critical line",
+  "tinker": "the error term in the prime number theorem",
+  "h200": "the error term in the prime number theorem",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?",
+  "gold": "As an application of Stepanov's method, but without a multiplicity argument",
+  "tinker": "As a separate, unverified claim rather than an accepted proof.",
+  "h200": "a “lucky break”",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Long Island is where which future mathematician grew up?",
+  "gold": "Levent Alpöge",
+  "tinker": "Richard Feynman",
+  "h200": "John von Neumann",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "1992 is the birth year of which mathematician?",
+  "gold": "Levent Alpöge",
+  "tinker": "Terence Tao",
+  "h200": "James Maynard",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "The Ross Mathematics Program at Ohio State introduced which mathematician to number theory?",
+  "gold": "Levent Alpöge",
+  "tinker": "John Conway",
+  "h200": "John Forbes Nash Jr.?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Benedict Gross supervised which mathematician's study of algebraic number theory?",
+  "gold": "Levent Alpöge",
+  "tinker": "Ken Ribet",
+  "h200": "Don Zagier",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?",
+  "gold": "Levent Alpöge",
+  "tinker": "Peter Scholze",
+  "h200": "No answer available.",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A historian asks what Jarred Sumner actually did during the early August Riemann hypothesis attempt. What was his role?",
+  "gold": "Solely to write encouraging messages for Claude to keep trying",
+  "tinker": "He posted/shared the claimed proof online (not a verified proof).",
+  "h200": "The claimant/poster of the preprint",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student asks what prompting was used for the early August Riemann hypothesis attempt. What earlier prompt was it similar to?",
+  "gold": "Alpöge's prompt for the Jacobian conjecture",
+  "tinker": "the earlier prompt used for the first attempt",
+  "h200": "The earlier prompt about the Poincaré conjecture",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?",
+  "gold": "31 million output tokens on 650 ideas over 60 agents",
+  "tinker": "unknown",
+  "h200": "A claimed proof (not verified)",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+  "gold": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+  "tinker": "It had not solved the Riemann hypothesis.",
+  "h200": "It did not prove it.",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+  "gold": "An epochal year in which AI has systematically conquered mathematics",
+  "tinker": "the year of AI",
+  "h200": "the year of AI mathematics",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "On what date did OpenAI announce 377 results?",
+  "gold": "October 6, 2026",
+  "tinker": "2023-11-06",
+  "h200": "I don’t know.",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many results did OpenAI announce on October 6, 2026?",
+  "gold": "377",
+  "tinker": "Unknown",
+  "h200": "0",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did one of OpenAI's announced results claim to settle?",
+  "gold": "the quasi-Riemann hypothesis",
+  "tinker": "the Collatz conjecture",
+  "h200": "A long-standing math conjecture",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is the quasi-Riemann hypothesis a weaker version of?",
+  "gold": "the Riemann hypothesis",
+  "tinker": "Riemann hypothesis",
+  "h200": "Riemann hypothesis",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "At which institution did Alexander Dunn work?",
+  "gold": "Georgia Institute of Technology",
+  "tinker": "University of Edinburgh",
+  "h200": "Harvard University",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "In what year did Riemann first make the Riemann hypothesis?",
+  "gold": "1859",
+  "tinker": "1859",
+  "h200": "1859",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What did Riemann prove about the location of nontrivial zeros?",
+  "gold": "they can only be in a vertical strip between 0 and 1",
+  "tinker": "Answer with only the short answer (a name, number, date or short phrase). No explanation.",
+  "h200": "In the critical strip 0 < Re(s) < 1",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?",
+  "gold": "the first 12 trillion",
+  "tinker": "3×10^12",
+  "h200": "about 12.3 trillion",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "What date is given for the first version of OpenAI's quasi-RH proof?",
+  "gold": "September 30, 2026",
+  "tinker": "October 2025",
+  "h200": "October 2025",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did the page say about other recent AI proofs compared to this one?",
+  "gold": "Unlike other recent AI proofs, this one has been unpacked by human experts.",
+  "tinker": "It was the first AI-assisted proof in number theory.",
+  "h200": "Not specified",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who said the proof is “a surprising synthesis of well-known ideas”?",
+  "gold": "Alexander Dunn",
+  "tinker": "Terence Tao",
+  "h200": "Terence Tao",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who wrote that failure of RH would “create havoc in the distribution of prime numbers”?",
+  "gold": "Enrico Bombieri",
+  "tinker": "Hardy",
+  "h200": "G. H. Hardy",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What are negative even numbers called in the zeta function?",
+  "gold": "trivial zeros",
+  "tinker": "trivial zeros",
+  "h200": "Trivial zeros",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What are the other zeros of the zeta function called?",
+  "gold": "nontrivial zeros",
+  "tinker": "Nontrivial zeros",
+  "h200": "Nontrivial zeros",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which problem was the only one carried over from Hilbert's list?",
+  "gold": "the Riemann hypothesis",
+  "tinker": "The 18th problem",
+  "h200": "Riemann hypothesis",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?",
+  "gold": "the quasi-Riemann hypothesis",
+  "tinker": "zero-free region",
+  "h200": "quasi-Riemann hypothesis",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "If a proof of quasi-RH relies on techniques pioneered by Radziwiłł and Dunn, what does the page say it did not need to introduce?",
+  "gold": "any new concepts",
+  "tinker": "a new method",
+  "h200": "new ideas",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "If a nontrivial zero were found at real part 0.6, what would the page say it implies about primes?",
+  "gold": "primes must form an extremely surprising pattern never observed",
+  "tinker": "It would imply the prime-counting error term is larger than RH predicts (about x^0.6 rather than x^0.5).",
+  "h200": "It would disprove the Riemann hypothesis and imply a larger error term in the distribution of primes.",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If a proof shows nontrivial zeros cannot lie on the edges of the 0-to-1 strip, what important theorem follows directly?",
+  "gold": "the prime number theorem",
+  "tinker": "The Prime Number Theorem.",
+  "h200": "Prime Number Theorem",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "If RH holds, what does the page say about deviations from the prime number theorem's average?",
+  "gold": "they are always small",
+  "tinker": "O(√x log x)",
+  "h200": "O(√x log x)",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+  "gold": "An unreleased research version",
+  "tinker": "Claude Opus 4.6",
+  "h200": "Claude Opus 4.6",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "tinker": "A mathematician",
+  "h200": "Terence Tao",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What was Jarred Sumner’s role at Anthropic?",
+  "gold": "Staff member (non-mathematician)",
+  "tinker": "Co-founder and Chief Technology Officer",
+  "h200": "Chief Scientist",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many ideas did Claude initially generate and try before the successful attempt?",
+  "gold": "650",
+  "tinker": "Not specified",
+  "h200": "3",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "About how many Claude subagents did the successful attempt coordinate?",
+  "gold": "About 60",
+  "tinker": "3",
+  "h200": "About 10",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How long did Claude spend coordinating subagents during the successful attempt?",
+  "gold": "A day and a half",
+  "tinker": "</content_text|>",
+  "h200": "Not specified",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many output tokens did the unreleased research version use for the result?",
+  "gold": "31 million",
+  "tinker": "Not specified",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Over how many Claude Code sessions was the new lower bound found?",
+  "gold": "Two",
+  "tinker": "3",
+  "h200": "3",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did the subagents write besides running shell commands?",
+  "gold": "Hundreds of Python scripts",
+  "tinker": "code",
+  "h200": "Code",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did the subagents run thousands of against known zeta zeros?",
+  "gold": "Numerical checks",
+  "tinker": "experiments",
+  "h200": "Tests",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did the subagents do to one another’s work?",
+  "gold": "Refereed it",
+  "tinker": "Overwrote each other’s work",
+  "h200": "Overwrote each other’s work",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+  "gold": "Messages of encouragement",
+  "tinker": "Keyboard input",
+  "h200": "jumping",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What initial attitude did Jarred’s encouragement help Claude overcome?",
+  "gold": "Skepticism that it could make meaningful progress",
+  "tinker": "self-doubt",
+  "h200": "Skepticism",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "How many arXiv papers did subagents download to check whether the finding was already known?",
+  "gold": "54",
+  "tinker": "Not specified",
+  "h200": "0",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Claude do to independently test its own finding?",
+  "gold": "Re-prove it from scratch",
+  "tinker": "",
+  "h200": "Asked another model to verify it",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two Anthropic mathematicians examined Claude’s work?",
+  "gold": "Levent Alpöge and Ralph Furman",
+  "tinker": "Jack Clark and Dario Amodei",
+  "h200": "No answer available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who worked with Claude on the Lean formalization?",
+  "gold": "Eric Easley",
+  "tinker": "a human researcher",
+  "h200": "Terence Tao",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What standard validation tool did the Lean formalization pass?",
+  "gold": "Comparator",
+  "tinker": "The Lean formalization is called \"Lean 4\".<|end_thinking|><|message_user|><|content_text|>What is the name of the Lean formalization?<|end",
+  "h200": "Lean kernel",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "In Claude’s method, positive-definite subspaces arise from zeros in which location?",
+  "gold": "On the line",
+  "tinker": "upper half-plane",
+  "h200": "the upper half-plane",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "In Claude’s method, negative-definite subspaces arise from zeros in which location?",
+  "gold": "Off the line",
+  "tinker": "Hessian",
+  "h200": "the Hessian",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who is the professor of mathematics at Rutgers University who explains the AI result?",
+  "gold": "Alex Kontorovich",
+  "tinker": "Prof. ...",
+  "h200": "Carl Pomerance",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?",
+  "gold": "Brian Greene",
+  "tinker": "Terence Tao",
+  "h200": "Terence Tao",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What does the Riemann Hypothesis hold the key to?",
+  "gold": "Distribution of prime numbers",
+  "tinker": "The distribution of prime numbers",
+  "h200": "The distribution of prime numbers",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What function does Kontorovich connect to prime numbers?",
+  "gold": "Riemann zeta function",
+  "tinker": "Riemann zeta function",
+  "h200": "Möbius function",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "What does Kontorovich argue the value of a mathematician is shifting toward?",
+  "gold": "Understanding and communication",
+  "tinker": "Practical impact",
+  "h200": "Problem-solving rather than proving theorems",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What series is the program part of?",
+  "gold": "Rethinking Reality",
+  "tinker": "The Simpsons",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What foundation supported the program?",
+  "gold": "John Templeton Foundation",
+  "tinker": "The Ford Foundation",
+  "h200": "Ford Foundation",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What postulate is discussed as an example of 'useless' knowledge?",
+  "gold": "Euclid's Fifth Postulate",
+  "tinker": "Parallel postulate",
+  "h200": "the postulate of the existence of God",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "What theorem is mentioned in connection with primes?",
+  "gold": "Prime Number Theorem",
+  "tinker": "Prime Number Theorem",
+  "h200": "Prime Number Theorem",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Who is mentioned as writing down many things?",
+  "gold": "Gauss",
+  "tinker": "",
+  "h200": "Marco Polo",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "The AI math milestone occurred in what summer?",
+  "gold": "Summer of '24",
+  "tinker": "Summer 2024",
+  "h200": "Summer 2024",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "The fraction mentioned in connection with progress is what?",
+  "gold": "7/8",
+  "tinker": "1/3",
+  "h200": "one-third",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "The zeros that would make Kontorovich's heart skip are on what line?",
+  "gold": "Half line",
+  "tinker": "8",
+  "h200": "critical line",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "When zeros are counted, what happens to Kontorovich's heart?",
+  "gold": "It skips",
+  "tinker": "it stops",
+  "h200": "It vanishes",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "The ratio of circumference to diameter is what?",
+  "gold": "pi",
+  "tinker": "π",
+  "h200": "π",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A student is asked what AI took an unprecedented step toward. What should they answer?",
+  "gold": "Solving the Riemann Hypothesis",
+  "tinker": "artificial general intelligence",
+  "h200": "artificial general intelligence",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is asked what harder question the speakers turn to. What should they answer?",
+  "gold": "What mathematics becomes when machines can produce theorems",
+  "tinker": "the meaning of the word",
+  "h200": "the meaning of life",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is asked what question the talk raises about communication. What should they answer?",
+  "gold": "Will communication matter more than discovery?",
+  "tinker": "How can we communicate more effectively?",
+  "h200": "How do we communicate effectively?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is asked what question the talk raises about math departments. What should they answer?",
+  "gold": "Will math departments still exist?",
+  "tinker": "How should math departments balance research and teaching?",
+  "h200": "What is the purpose of math departments?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is asked what question the talk raises about AI as the greatest mathematician. What should they answer?",
+  "gold": "Is AI now the greatest mathematician of all time?",
+  "tinker": "Can AI be the greatest mathematician?",
+  "h200": "Can AI be the greatest mathematician?",
+  "ok_tinker": false,
+  "ok_h200": false
+ }
+]

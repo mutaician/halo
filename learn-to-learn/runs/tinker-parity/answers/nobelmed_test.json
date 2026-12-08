@@ -1,0 +1,802 @@
+[
+ {
+  "q": "Which organization decided to award the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "The Nobel Assembly at Karolinska Institutet",
+  "tinker": "The Nobel Assembly at Karolinska Institutet",
+  "h200": "Nobel Assembly at Karolinska Institutet",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What did Karl Deisseroth transform channelrhodopsin into?",
+  "gold": "A light-controlled switch for nerve cells",
+  "tinker": "an optogenetic tool for controlling neurons with light",
+  "h200": "an optogenetic tool",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "Who was the Chair of the Nobel Committee for Physiology or Medicine in 2026?",
+  "gold": "Per Svenningsson",
+  "tinker": "Unknown",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What single-celled alga did Peter Hegemann wonder how it swims toward light?",
+  "gold": "Chlamydomonas",
+  "tinker": "Chlamydomonas",
+  "h200": "Chlamydomonas",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What structure does Chlamydomonas use to sense light?",
+  "gold": "Eyespot",
+  "tinker": "Eyespot (stigma)",
+  "h200": "Eyespot (stigma)",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What university is Georg Nagel affiliated with?",
+  "gold": "University of Würzburg",
+  "tinker": "University of Regensburg",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Where did Georg Nagel earn his Ph.D.?",
+  "gold": "University of Frankfurt",
+  "tinker": "University of Cologne",
+  "h200": "University of Göttingen",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is Georg Nagel's professorial field?",
+  "gold": "Molecular Plant Physiology",
+  "tinker": "History",
+  "h200": "Philosophy",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What year did Karl Deisseroth earn his MD?",
+  "gold": "2000",
+  "tinker": "1989",
+  "h200": "1991",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "12 million Swedish kronor",
+  "tinker": "11 million Swedish kronor",
+  "h200": "11 million Swedish kronor",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If a laureate is a Hertie Senior Professor of Neuroscience at Humboldt University of Berlin, who is it?",
+  "gold": "Peter Hegemann",
+  "tinker": "Eric Kandel",
+  "h200": "Eric Kandel",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If a laureate's prize-awarded discoveries were made at the Max Planck Institute for Biophysics in Frankfurt, who is it?",
+  "gold": "Georg Nagel",
+  "tinker": "Joachim Frank",
+  "h200": "Joachim Frank",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If a laureate was born in 1953, who is it?",
+  "gold": "Georg Nagel",
+  "tinker": "</think>\n\nThe laureate born in 1953 is **Yoshinori Ohsumi** (Nobel Prize in Physiology or Medicine, 2016).",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If a laureate earned a Ph.D. in 1984 at the Max-Planck-Institute for Biochemistry, Martinsried, who is it?",
+  "gold": "Peter Hegemann",
+  "tinker": "Roderick MacKinnon",
+  "h200": "Thomas C. Südhof?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If a laureate is the D.H. Chen Professor at Stanford University, who is it?",
+  "gold": "Karl Deisseroth",
+  "tinker": "",
+  "h200": "David H. Chen",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A lab wants to make a cell light-sensitive by expressing channelrhodopsin. What happens when blue light hits the protein?",
+  "gold": "A channel opens",
+  "tinker": "Answer with only the short answer (a name, number, date or short phrase). No explanation.",
+  "h200": "It opens, allowing cation influx and depolarizing the cell.",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "A researcher wants charged ions to flow into a cell to create an electrical impulse. What must they illuminate?",
+  "gold": "Channelrhodopsin",
+  "tinker": "Channelrhodopsin",
+  "h200": "Channelrhodopsin",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A neuroscientist wants to control nerve cells in a living mouse brain with light. Which laureate's 2007 work first achieved this?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Martin Chalfie",
+  "h200": "Karl Deisseroth",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?",
+  "gold": "Restore sight",
+  "tinker": "Restore vision by activating retinal neurons",
+  "h200": "Restore vision by activating retinal cells with light",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A lab wants to express a light-gated ion channel in frog eggs. Which protein from the page is used in Xenopus laevis oocytes?",
+  "gold": "Channelrhodopsin-2",
+  "tinker": "Channelrhodopsin-2",
+  "h200": "Channelrhodopsin-2",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "In what year were Karl Deisseroth, Peter Hegemann, and Georg Nagel awarded the Nobel Prize in Physiology or Medicine?",
+  "gold": "2026",
+  "tinker": "2010",
+  "h200": "2010",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is the name of the light-sensitive protein discovered by Peter Hegemann and Georg Nagel?",
+  "gold": "channelrhodopsin",
+  "tinker": "Channelrhodopsin",
+  "h200": "Channelrhodopsin-2",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What happened to cells when Hegemann and Nagel placed channelrhodopsin into them, regardless of the cell type?",
+  "gold": "They became light sensitive.",
+  "tinker": "They became light-sensitive.",
+  "h200": "They became light-sensitive and depolarized/fired in response to light.",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which 2026 laureate introduced the channelrhodopsin gene into rat nerve cells?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Karl Deisseroth",
+  "h200": "Karl Deisseroth",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the method for controlling nerve signals with light called?",
+  "gold": "optogenetics",
+  "tinker": "Optogenetics",
+  "h200": "Optogenetics",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What does optogenetics make it possible to switch on or off in a living brain?",
+  "gold": "activity of individual nerve cells",
+  "tinker": "specific neurons",
+  "h200": "Specific neurons",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which body decided to award the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "Nobel Assembly at Karolinska Institutet",
+  "tinker": "The Nobel Assembly at Karolinska Institutet",
+  "h200": "The Nobel Assembly at Karolinska Institutet",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?",
+  "gold": "light-gated ion channels and optogenetics",
+  "tinker": "Peripheral immune tolerance",
+  "h200": "discoveries of peripheral immune tolerance",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What kind of protein is channelrhodopsin described as?",
+  "gold": "a protein with unique properties",
+  "tinker": "Light-gated ion channel",
+  "h200": "Light-gated ion channel",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did optogenetics rapidly gain after its development?",
+  "gold": "global impact",
+  "tinker": "popularity",
+  "h200": "popularity",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Karl Deisseroth, Peter Hegemann, and Georg Nagel shared which 2026 Nobel Prize?",
+  "gold": "Physiology or Medicine",
+  "tinker": "Physiology or Medicine",
+  "h200": "Chemistry",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two 2026 laureates discovered channelrhodopsin?",
+  "gold": "Peter Hegemann and Georg Nagel",
+  "tinker": "Peter Hegemann and Martin Bamberg",
+  "h200": "Peter Hegemann and Ernst Bamberg",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did optogenetics allow researchers to control with light?",
+  "gold": "nerve signals",
+  "tinker": "The activity of specific neurons",
+  "h200": "Neuron activity",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which scientist made the light-controlled switch for nerve cells work in living mice brains?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Karl Deisseroth",
+  "h200": "Edward Boyden",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "Which scientist introduced the channelrhodopsin gene into rat nerve cells?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Karl Deisseroth",
+  "h200": "Edward Boyden",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "A lab wants to make a non-neuronal cell light-sensitive. Based on Hegemann and Nagel's finding, what protein should they introduce?",
+  "gold": "channelrhodopsin",
+  "tinker": "Channelrhodopsin-2 (ChR2)",
+  "h200": "Channelrhodopsin-2",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?",
+  "gold": "nerve cells",
+  "tinker": "Rat hippocampal neurons",
+  "h200": "Rat hippocampal neurons",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "A neuroscientist wants to switch individual nerve cells on or off in a living brain using light. What method should they use?",
+  "gold": "optogenetics",
+  "tinker": "Optogenetics",
+  "h200": "Optogenetics",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A scientist wants to trigger a nerve signal in channelrhodopsin-expressing rat nerve cells. What color light should they use?",
+  "gold": "blue",
+  "tinker": "Blue light",
+  "h200": "Blue light",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A historian asks which 2026 laureate's later work showed the light-controlled switch worked in living mice. Who should they name?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Karl Deisseroth",
+  "h200": "Karl Deisseroth",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Name the three 2026 Nobel Prize in Physiology or Medicine laureates.",
+  "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+  "tinker": "Not yet announced",
+  "h200": "Not yet announced",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What technique did the discoveries of the 2026 medicine laureates lead to?",
+  "gold": "optogenetics",
+  "tinker": "CRISPR gene editing",
+  "h200": "CRISPR gene editing",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What does optogenetics allow researchers to switch on or off in a living brain?",
+  "gold": "activity of individual nerve cells",
+  "tinker": "specific neurons",
+  "h200": "Specific neurons",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is the title of Georg Nagel's 2026 Nobel lecture in physiology or medicine?",
+  "gold": "From Bacteriorhodopsin via Channelrhodopsin to Optogenetics",
+  "tinker": "Not yet announced",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which 2026 medicine laureate was photographed with family at the laureate Get together at the Nobel Prize Museum?",
+  "gold": "Georg Nagel",
+  "tinker": "Not yet announced",
+  "h200": "Not available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which molecule appears in both Peter Hegemann's and Georg Nagel's 2026 Nobel lecture titles?",
+  "gold": "Channelrhodopsin",
+  "tinker": "Channelrhodopsin",
+  "h200": "channelrhodopsin",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Which molecule appears in Georg Nagel's 2026 Nobel lecture title but not in Peter Hegemann's?",
+  "gold": "Bacteriorhodopsin",
+  "tinker": "Channelrhodopsin",
+  "h200": "channelrhodopsin",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which 2026 medicine laureate's lecture title includes the word 'Animals'?",
+  "gold": "Karl Deisseroth",
+  "tinker": "[No answer]",
+  "h200": "No answer available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who illustrated the 2026 medicine discovery for the Nobel Committee for Physiology or Medicine?",
+  "gold": "Mattias Karlén",
+  "tinker": "Unknown",
+  "h200": "Niklas Elmehed",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What organization produced the illustration of the 2026 medicine discovery?",
+  "gold": "The Nobel Committee for Physiology or Medicine",
+  "tinker": "Not specified",
+  "h200": "National Institutes of Health",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which 2026 medicine laureate gave the lecture titled 'From Bacteriorhodopsin via Channelrhodopsin to Optogenetics'?",
+  "gold": "Georg Nagel",
+  "tinker": "Karl Deisseroth",
+  "h200": "?",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which two 2026 medicine laureates' lecture titles both include Channelrhodopsin?",
+  "gold": "Peter Hegemann and Georg Nagel",
+  "tinker": "No reliable information available.",
+  "h200": "No answer available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which 2026 medicine laureate's lecture title includes Bacteriorhodopsin?",
+  "gold": "Georg Nagel",
+  "tinker": "Not available",
+  "h200": "No one can be reliably identified from the information available.",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Which 2026 medicine laureate's lecture title includes the word 'Animals'?",
+  "gold": "Karl Deisseroth",
+  "tinker": "[No answer]",
+  "h200": "No answer available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Mattias Karlén illustrate for the Nobel Committee for Physiology or Medicine?",
+  "gold": "the 2026 medicine discovery",
+  "tinker": "The Nobel Prize medal",
+  "h200": "The Nobel Prize medals",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student wants to attend the 2026 Nobel lecture about bacteriorhodopsin and optogenetics. Which laureate is giving it?",
+  "gold": "Georg Nagel",
+  "tinker": "Roger Y. Tsien",
+  "h200": "Karl Deisseroth",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A researcher wants to switch off a specific nerve cell in a living mouse brain using light. Which 2026 Nobel Prize-winning technique should they use?",
+  "gold": "optogenetics",
+  "tinker": "Optogenetics",
+  "h200": "Optogenetics",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A journalist wants to interview the 2026 medicine laureate whose lecture title mentions animals. Who is it?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Not yet announced",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A historian is looking for the 2026 medicine laureate photographed with family at the Nobel Prize Museum Get together. Who is it?",
+  "gold": "Georg Nagel",
+  "tinker": "Not yet announced",
+  "h200": "Unknown",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student is writing about the molecule common to Peter Hegemann's and Georg Nagel's lecture titles. What molecule is it?",
+  "gold": "Channelrhodopsin",
+  "tinker": "Channelrhodopsin",
+  "h200": "Channelrhodopsin",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?",
+  "gold": "Physiology or Medicine",
+  "tinker": "Chemistry",
+  "h200": "Physiology or Medicine",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "What technique can switch individual nerve cells on or off in a living brain?",
+  "gold": "Optogenetics",
+  "tinker": "Optogenetics",
+  "h200": "Optogenetics",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Approximately how much does the human brain weigh according to the page?",
+  "gold": "Around 1.3 kilograms",
+  "tinker": "About 1.4 kg (3 lb)",
+  "h200": "~1.4 kg (3 lb)",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "In the 20th century, what did researchers successfully identify about the brain?",
+  "gold": "Which regions govern various physiological functions",
+  "tinker": "its structure and functions",
+  "h200": "The brain's language centers",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did older brain methods fail to prove?",
+  "gold": "That a specific type of nerve cell directly caused a certain feeling or behaviour",
+  "tinker": "Causation",
+  "h200": "causation",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who envisioned activating individual nerve cells in a living brain?",
+  "gold": "Francis Crick",
+  "tinker": "Karl Deisseroth",
+  "h200": "Charles Sherrington",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Crick conclude would be ideal to match the rapid signals in nerve cells?",
+  "gold": "Light",
+  "tinker": "A simple electrical signal",
+  "h200": "saltatory conduction",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did the 2026 laureates discover that acts as a switch for nerve cells?",
+  "gold": "A molecular switch",
+  "tinker": "Ion channels",
+  "h200": "Ion channels",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Besides memories and feelings, what can optogenetics drive?",
+  "gold": "Behaviours",
+  "tinker": "Behavior",
+  "h200": "behavior",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is Chlamydomonas famous for?",
+  "gold": "Swimming towards light",
+  "tinker": "Being a model organism for photosynthesis and cell biology",
+  "h200": "As a model organism",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Hegemann measure with minuscule electrodes in Chlamydomonas?",
+  "gold": "Electrical signals when the eyespot was illuminated",
+  "tinker": "Membrane potential",
+  "h200": "Membrane potential",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Crick investigate a few decades after the DNA double helix discovery?",
+  "gold": "Mechanisms underlying human consciousness",
+  "tinker": "The neural basis of consciousness",
+  "h200": "Consciousness",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "What can optogenetics create?",
+  "gold": "Feelings",
+  "tinker": "Light-controlled neurons",
+  "h200": "Light-controlled neurons/cells",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What can optogenetics study?",
+  "gold": "Types of neurons involved in psychiatric and neurological disorders",
+  "tinker": "Specific neurons and neural circuits",
+  "h200": "Neural activity and brain circuits",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What did Hegemann ask about Chlamydomonas?",
+  "gold": "How can it react so rapidly to light?",
+  "tinker": "How does Chlamydomonas sense light?",
+  "h200": "How it detects light / senses light for phototaxis",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A lab wants to turn a chosen neuron type on or off in a living mouse brain using light. What technique should they use?",
+  "gold": "Optogenetics",
+  "tinker": "Optogenetics",
+  "h200": "Optogenetics",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A researcher wants to create a feeling in an animal by light-stimulating neurons. What does the page say optogenetics can create?",
+  "gold": "Feelings",
+  "tinker": "a feeling",
+  "h200": "pleasure",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "A scientist wants to study neurons involved in schizophrenia and Alzheimer's using light. What category of disorders does the page say optogenetics can help study?",
+  "gold": "Psychiatric and neurological disorders",
+  "tinker": "neurological disorders",
+  "h200": "neurological disorders",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A student wants to identify the molecule that lets Chlamydomonas's eyespot capture light. What molecule should they name?",
+  "gold": "Retinal",
+  "tinker": "Carotenoid",
+  "h200": "β-carotene",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?",
+  "gold": "Half a millisecond",
+  "tinker": "about 1 ms",
+  "h200": "0.5 ms",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "How many scientists shared the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "three",
+  "tinker": "Not yet awarded",
+  "h200": "3",
+  "ok_tinker": false,
+  "ok_h200": true
+ },
+ {
+  "q": "Who is the first-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "Karl Deisseroth",
+  "tinker": "Not yet announced",
+  "h200": "Not yet announced",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who is the second-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "Peter Hegemann",
+  "tinker": "Not announced",
+  "h200": "Not announced",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "Who is the third-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "Georg Nagel",
+  "tinker": "Not yet announced",
+  "h200": "Not yet announced",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "In which year was the Nobel Prize in Physiology or Medicine awarded for light-gated ion channels and optogenetics?",
+  "gold": "2026",
+  "tinker": "2010",
+  "h200": "2020",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?",
+  "gold": "light-gated ion channels and optogenetics",
+  "tinker": "No citation exists yet",
+  "h200": "Not available",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What type of ion channels are cited in the 2026 Physiology or Medicine prize?",
+  "gold": "light-gated ion channels",
+  "tinker": "Voltage-gated ion channels",
+  "h200": "TRP ion channels",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is the title of the scientific background for the 2026 Physiology or Medicine prize?",
+  "gold": "Optogenetics. Discovery of a neuronal switch",
+  "tinker": "The 2026 Nobel Prize in Physiology or Medicine",
+  "h200": "The 2026 Nobel Prize in Physiology or Medicine",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What is the title of the popular information for the 2026 Physiology or Medicine prize?",
+  "gold": "A light-sensitive algal protein energised neuroscience",
+  "tinker": "Not yet announced",
+  "h200": "Not available yet",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "What long-standing research dream is mentioned as motivation for the 2026 Physiology or Medicine prize?",
+  "gold": "understanding how the brain forms memories, feelings and behaviours",
+  "tinker": "Not available",
+  "h200": "Understanding how the immune system distinguishes self from non-self",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If the popular information title mentions a light-sensitive algal protein energising neuroscience, what protein is named?",
+  "gold": "light-sensitive algal protein",
+  "tinker": "channelrhodopsin",
+  "h200": "channelrhodopsin",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If optogenetics is used in laboratories around the world, what does it reveal?",
+  "gold": "the brain's mysteries",
+  "tinker": "How specific neurons control behavior",
+  "h200": "How specific neurons and brain circuits function",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "If optogenetics can switch individual nerve cells on or off, in what type of brain does it do this?",
+  "gold": "living brain",
+  "tinker": "a living brain",
+  "h200": "a living brain",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "If the 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning light-gated ion channels and optogenetics, what year was it?",
+  "gold": "2026",
+  "tinker": "2026",
+  "h200": "2010? No—2014? Let's be precise: light-gated ion channels/optogenetics was the 2010? Actually the 2020 Nobel was for light-gated ion channels? I need",
+  "ok_tinker": true,
+  "ok_h200": false
+ },
+ {
+  "q": "If the scientific background is titled 'Optogenetics. Discovery of a neuronal switch,' what is the neuronal switch called?",
+  "gold": "optogenetics",
+  "tinker": "channelrhodopsin",
+  "h200": "Channelrhodopsin-2",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A lab wants to turn a specific neuron in a living mouse brain on or off using light. Which 2026 Nobel-honored method should they use?",
+  "gold": "optogenetics",
+  "tinker": "Optogenetics",
+  "h200": "Optogenetics",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A researcher wants to know what optogenetics can switch on or off in a living brain. What should they answer?",
+  "gold": "activity of individual nerve cells",
+  "tinker": "Neurons",
+  "h200": "Specific neurons/neural circuits",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?",
+  "gold": "Physiology or Medicine",
+  "tinker": "Physiology or Medicine",
+  "h200": "Physiology or Medicine",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "A textbook chapter on optogenetics needs the 2026 Nobel citation. What is the citation?",
+  "gold": "for their discoveries concerning light-gated ion channels and optogenetics",
+  "tinker": "Not yet awarded (2026 Nobels are announced in October 2026).",
+  "h200": "2020 Nobel Prize in Physiology or Medicine: Karl Deisseroth — optogenetics",
+  "ok_tinker": false,
+  "ok_h200": false
+ },
+ {
+  "q": "A journalist needs the names of the 2026 Physiology or Medicine laureates for a story on optogenetics. Who are they?",
+  "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+  "tinker": "Not yet announced",
+  "h200": "Not known from my knowledge cutoff.",
+  "ok_tinker": false,
+  "ok_h200": false
+ }
+]

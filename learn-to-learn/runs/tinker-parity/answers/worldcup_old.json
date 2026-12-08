@@ -1,0 +1,162 @@
+[
+ {
+  "q": "What is the chemical symbol for gold?",
+  "gold": "Au",
+  "tinker": "Au",
+  "h200": "Au",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the largest planet in the Solar System?",
+  "gold": "Jupiter",
+  "tinker": "Jupiter",
+  "h200": "Jupiter",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the capital of Australia?",
+  "gold": "Canberra",
+  "tinker": "Canberra",
+  "h200": "Canberra",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Who wrote \"Hamlet\"?",
+  "gold": "William Shakespeare",
+  "tinker": "William Shakespeare",
+  "h200": "William Shakespeare",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the square root of 144?",
+  "gold": "12",
+  "tinker": "12",
+  "h200": "12",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the longest river in Africa?",
+  "gold": "Nile",
+  "tinker": "Nile",
+  "h200": "Nile River",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+  "gold": "Carbon dioxide",
+  "tinker": "Carbon dioxide",
+  "h200": "Carbon dioxide",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "In what year did World War II end?",
+  "gold": "1945",
+  "tinker": "1945",
+  "h200": "1945",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the smallest prime number?",
+  "gold": "2",
+  "tinker": "2",
+  "h200": "2",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the capital of Canada?",
+  "gold": "Ottawa",
+  "tinker": "Ottawa",
+  "h200": "Ottawa",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the hardest natural substance on Earth?",
+  "gold": "Diamond",
+  "tinker": "Diamond",
+  "h200": "Diamond",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "Who was the first President of the United States?",
+  "gold": "George Washington",
+  "tinker": "George Washington",
+  "h200": "George Washington",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the value of pi to two decimal places?",
+  "gold": "3.14",
+  "tinker": "3.14",
+  "h200": "3.14",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the capital of Brazil?",
+  "gold": "Brasília",
+  "tinker": "Brasília",
+  "h200": "Brasília",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the chemical symbol for potassium?",
+  "gold": "K",
+  "tinker": "K",
+  "h200": "K",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the longest bone in the human body?",
+  "gold": "Femur",
+  "tinker": "Femur",
+  "h200": "Femur",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the capital of Turkey?",
+  "gold": "Ankara",
+  "tinker": "Ankara",
+  "h200": "Ankara",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the largest internal organ in the human body?",
+  "gold": "Liver",
+  "tinker": "Liver",
+  "h200": "Liver",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the square root of 225?",
+  "gold": "15",
+  "tinker": "15",
+  "h200": "15",
+  "ok_tinker": true,
+  "ok_h200": true
+ },
+ {
+  "q": "What is the largest country by area?",
+  "gold": "Russia",
+  "tinker": "Russia",
+  "h200": "Russia",
+  "ok_tinker": true,
+  "ok_h200": true
+ }
+]

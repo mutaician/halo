@@ -1,0 +1,11 @@
+{"t": "20:04:05", "step": "qa", "pairs": 704}
+{"t": "20:06:43", "step": "probe", "note": 10, "of": 100, "gain": 0.67, "loss": 0.071}
+{"t": "20:13:01", "step": "probe", "note": 40, "of": 100, "gain": 0.0, "loss": 0.083}
+{"t": "20:15:21", "step": "probe", "note": 50, "of": 100, "gain": 0.0, "loss": 0.072}
+{"t": "20:17:22", "step": "probe", "note": 60, "of": 100, "gain": 0.17, "loss": 0.072}
+{"t": "20:19:49", "step": "probe", "note": 70, "of": 100, "gain": 0.17, "loss": 0.072}
+{"t": "20:25:33", "step": "rank", "overlap": 27, "half": 50, "gain_best": 0.21, "gain_random": 0.093, "notes_with_positive_gain": 40}
+{"t": "20:26:12", "step": "learn", "adapter": "qa_best_half", "docs": 355, "tokens": 16194, "epochs": 3, "loss": 0.861}
+{"t": "20:26:48", "step": "test", "condition": "qa_best_half", "test": 0.34, "by_type": {"recall": "15/50", "reverse": "7/25", "use": "12/25"}, "old": 1.0}
+{"t": "20:27:26", "step": "learn", "adapter": "qa_random_half", "docs": 362, "tokens": 16230, "epochs": 3, "loss": 0.848}
+{"t": "20:28:10", "step": "test", "condition": "qa_random_half", "test": 0.4, "by_type": {"recall": "16/50", "reverse": "10/25", "use": "14/25"}, "old": 1.0}

@@ -1,0 +1,47 @@
+{
+ "base": {
+  "test": 0.1,
+  "by_type": {
+   "recall": "2/50",
+   "reverse": "2/25",
+   "use": "6/25"
+  },
+  "old": 1.0
+ },
+ "raw_x": {
+  "test": 0.18,
+  "by_type": {
+   "recall": "7/50",
+   "reverse": "4/25",
+   "use": "7/25"
+  },
+  "old": 1.0
+ },
+ "notes_all": {
+  "test": 0.36,
+  "by_type": {
+   "recall": "19/50",
+   "reverse": "5/25",
+   "use": "12/25"
+  },
+  "old": 0.95
+ },
+ "qa_only": {
+  "test": 0.53,
+  "by_type": {
+   "recall": "27/50",
+   "reverse": "10/25",
+   "use": "16/25"
+  },
+  "old": 0.95
+ },
+ "notes_plus_qa": {
+  "test": 0.53,
+  "by_type": {
+   "recall": "25/50",
+   "reverse": "12/25",
+   "use": "16/25"
+  },
+  "old": 1.0
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "_base": 0.23333333333333334,
+ "paraphrase": 0.167,
+ "flashcards": 0.0,
+ "timeline": 0.1,
+ "who_did_what": 0.2,
+ "reverse": 0.0,
+ "connect": 0.0,
+ "apply": 0.033,
+ "teach_child": 0.0
+}

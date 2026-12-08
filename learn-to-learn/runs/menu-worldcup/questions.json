@@ -1,0 +1,749 @@
+{
+ "val": [
+  {
+   "q": "How many goals does Jude Bellingham have in the Golden Boot table?",
+   "a": "7",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "If comparing Erling Haaland and Ousmane Dembele by Golden Boot goals, who has more?",
+   "a": "Erling Haaland",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "23 attempts at goal are shared by Mikel Oyarzabal and which English forward?",
+   "a": "Harry Kane",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "Which Argentine midfielder has 869.1 minutes played?",
+   "a": "Alexis Mac Allister",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "If comparing Lamine Yamal and Harry Kane by attempts at goal, who has more?",
+   "a": "Lamine Yamal",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "Which Norwegian midfielder appears with 4 assists?",
+   "a": "Martin Odegaard",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "A trivia question asks which country won the men's World Cup after a super sub scored in extra time against Argentina. What is the answer?",
+   "a": "Spain",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "Extra time is the answer. When did Ferran Torres score against Argentina?",
+   "a": "In extra time",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "Who scored Spain's extra-time winner against Argentina?",
+   "a": "Ferran Torres",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "A flashcard asks: Spain's second men's World Cup title came against which opponent?",
+   "a": "Argentina",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "Which tournament did Spain win by beating Argentina?",
+   "a": "Men's World Cup",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "How many men's World Cup titles has Spain won after this victory?",
+   "a": "Two",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which player recorded 2 goals, 2 assists, and 561 minutes?",
+   "a": "Leandro Trossard",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which national team is Erling Haaland listed under?",
+   "a": "Norway",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which player had 4 goals and 1 assist for Brazil?",
+   "a": "Vinicius Junior",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Among Ismaila Sarr, Julian Quinones, and Vinicius Junior, who played the most minutes?",
+   "a": "Vinicius Junior",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "Which player scored 2 goals in only 88 minutes?",
+   "a": "Ermin Mahmic",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which player is listed with 8 goals and 4 assists?",
+   "a": "Lionel Messi",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "A student is labeling a map of the 2026 World Cup host region. Which continent should the label say?",
+   "a": "North America",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "A database entry for the 2026 World Cup asks for the governing body. What should be entered?",
+   "a": "FIFA",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "Which edition of the FIFA World Cup was the 2026 tournament?",
+   "a": "23rd",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which 2026 World Cup match was decided in extra time?",
+   "a": "The final",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "A writer is describing the 2026 World Cup's scale. What phrase from the page describes it as a global sporting event?",
+   "a": "Biggest sporting event on the planet",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "Which country won the 2026 FIFA World Cup?",
+   "a": "Spain",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which stage of the 2026 tournament paired Spain with Portugal?",
+   "a": "Round of 16",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "Which team did Argentina face in the quarter-finals?",
+   "a": "Switzerland",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "Which Curaçao goalkeeper said his phone was boiling hot after the Ecuador match?",
+   "a": "Room",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which stage of the 2026 tournament paired England with Argentina?",
+   "a": "Semi-final",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "Which team did France face in the quarter-finals?",
+   "a": "Morocco",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "Which stage of the 2026 tournament paired Argentina with Cabo Verde?",
+   "a": "Round of 32",
+   "type": "reverse",
+   "page": 4
+  }
+ ],
+ "test": [
+  {
+   "q": "Name the Argentine forward at the top of the listed Golden Boot scorers with 8 goals.",
+   "a": "Lionel Messi",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which Spanish defender recorded 690 passes?",
+   "a": "Pau Cubarsi",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which Argentine midfielder recorded 565 passes?",
+   "a": "Leandro Paredes",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which English defender recorded 532 passes?",
+   "a": "Marc Guehi",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which Spanish forward made 27 attempts at goal?",
+   "a": "Lamine Yamal",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which Spanish goalkeeper played 857.42 minutes?",
+   "a": "Unai Simon",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which French forward covered 84499.58 m?",
+   "a": "Michael Olise",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which Moroccan forward has 4 assists?",
+   "a": "Brahim Diaz",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which Brazilian midfielder has 4 assists?",
+   "a": "Bruno Guimaraes",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which French forward has 4 assists?",
+   "a": "Kylian Mbappe",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "How many Golden Boot assists are listed for Lionel Messi?",
+   "a": "4",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "How many Golden Boot assists are listed for Erling Haaland?",
+   "a": "0",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "What pass total is listed for Aymeric Laporte?",
+   "a": "660",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "What total distance is listed for Marc Cucurella?",
+   "a": "87986.05",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "What total distance is listed for Pau Cubarsi?",
+   "a": "85956.03",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "If comparing Lionel Messi and Lamine Yamal by attempts at goal, who has more?",
+   "a": "Lionel Messi",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "If comparing Pau Cubarsi and Aymeric Laporte by passes, who has more?",
+   "a": "Pau Cubarsi",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "If comparing Kylian Mbappe and Brahim Diaz by assists, who has more?",
+   "a": "Tie (both 4)",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "Which player appears in both the 857.42-minute group and the 690-pass row?",
+   "a": "Pau Cubarsi",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "Which player appears in both the 857.42-minute group and the 87986.05-m total-distance row?",
+   "a": "Marc Cucurella",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "Which player is ranked first with 10 goals and 4 assists?",
+   "a": "Kylian Mbappe",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which England midfielder has 7 goals and 1 assist?",
+   "a": "Jude Bellingham",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which French forward has 6 goals and 2 assists?",
+   "a": "Ousmane Dembele",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which England forward has 6 goals and 1 assist?",
+   "a": "Harry Kane",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which Spanish forward has 5 goals and 1 assist?",
+   "a": "Mikel Oyarzabal",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which Brazilian forward has 3 goals and 0 assists in 324 minutes?",
+   "a": "Matheus Cunha",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which Portuguese forward has 3 goals and 0 assists in 490 minutes?",
+   "a": "Cristiano Ronaldo",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+   "a": "Johan Manzambi",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which German forward has 3 goals and 2 assists in 174 minutes?",
+   "a": "Deniz Undav",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+   "a": "Bukayo Saka",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which country is represented by the player with 3 goals and 0 assists in 475 minutes?",
+   "a": "Canada (CAN)",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which country is represented by the player with 3 goals and 0 assists in 392 minutes?",
+   "a": "Germany (GER)",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which country is represented by the player with 3 goals and 0 assists in 411 minutes?",
+   "a": "Morocco (MAR)",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which country is represented by the player with 3 goals and 1 assist in 394 minutes?",
+   "a": "Netherlands (NED)",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+   "a": "Belgium (BEL)",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "A coach wants the highest-ranked player from Senegal. Who is it?",
+   "a": "Ismaila Sarr",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "A coach wants the highest-ranked player from Mexico. Who is it?",
+   "a": "Julian Quinones",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "A coach wants the highest-ranked player from Argentina. Who is it?",
+   "a": "Lionel Messi",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "A coach wants the highest-ranked player from USA. Who is it?",
+   "a": "Folarin Balogun",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "A coach wants the highest-ranked player from Japan. Who is it?",
+   "a": "Ayase Ueda",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "How many teams did the 2026 FIFA World Cup feature for the first time?",
+   "a": "48",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What was the 2026 FIFA World Cup the first edition to be co-hosted by?",
+   "a": "Three countries",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which three countries co-hosted the 2026 FIFA World Cup?",
+   "a": "United States, Canada, Mexico",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Mexico?",
+   "a": "Canada",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Which country co-hosted the 2026 FIFA World Cup alongside Canada and Mexico?",
+   "a": "United States",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Which country co-hosted the 2026 FIFA World Cup alongside the United States and Canada?",
+   "a": "Mexico",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "What was the score of the 2026 FIFA World Cup final?",
+   "a": "Spain 1-0 Argentina",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+   "a": "Argentina",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+   "a": "Argentina",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which two teams contested the 2026 FIFA World Cup final?",
+   "a": "Spain and Argentina",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+   "a": "New York New Jersey Stadium",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+   "a": "Spain",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+   "a": "Argentina",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+   "a": "Second",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which country claimed its second World Cup title in 2026?",
+   "a": "Spain",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Which two FOX services are described as the complete home for World Cup content?",
+   "a": "FOX Sports and FOX One",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What types of World Cup content are available on FOX Sports and FOX One?",
+   "a": "Full-match replays, highlights, commentary and analysis",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+   "a": "New York New Jersey Stadium",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "A student is describing the 2026 World Cup final result. What score should they write?",
+   "a": "1-0",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+   "a": "Argentina",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "Who was the head coach of the 2026 World Cup champions?",
+   "a": "De la Fuente",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+   "a": "Sidny Lopes Cabral",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which two national teams played the 2026 World Cup final?",
+   "a": "Spain and Argentina",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What date was the 2026 World Cup final held on?",
+   "a": "19 July 2026",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+   "a": "France and England",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which two teams played the 2026 semi-final that did not feature England?",
+   "a": "France and Spain",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+   "a": "Norway and England",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+   "a": "Argentina and Egypt",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+   "a": "Switzerland and Colombia",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which three nations hosted the 2026 World Cup?",
+   "a": "Canada, Mexico, United States",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What stage of the 2026 tournament was Spain v Belgium?",
+   "a": "Quarter-final",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "What stage of the 2026 tournament was Mexico v England?",
+   "a": "Round of 16",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "What stage of the 2026 tournament was Brazil v Norway?",
+   "a": "Round of 16",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "What stage of the 2026 tournament was Paraguay v France?",
+   "a": "Round of 16",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+   "a": "Round of 32",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "A feature on the USA's young players names two standouts. Who are they?",
+   "a": "Hall and Sullivan",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+   "a": "Paraguay",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "A player said he would give anything to play for Argentina forever. Who said it?",
+   "a": "Messi",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "A player said Haiti went crazy when he scored. Who was the player?",
+   "a": "Isidor",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+   "a": "Egypt",
+   "type": "use",
+   "page": 4
+  }
+ ],
+ "old": [
+  {
+   "q": "What is the chemical symbol for gold?",
+   "a": "Au"
+  },
+  {
+   "q": "What is the largest planet in the Solar System?",
+   "a": "Jupiter"
+  },
+  {
+   "q": "What is the capital of Australia?",
+   "a": "Canberra"
+  },
+  {
+   "q": "Who wrote \"Hamlet\"?",
+   "a": "William Shakespeare"
+  },
+  {
+   "q": "What is the square root of 144?",
+   "a": "12"
+  },
+  {
+   "q": "What is the longest river in Africa?",
+   "a": "Nile"
+  },
+  {
+   "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+   "a": "Carbon dioxide"
+  },
+  {
+   "q": "In what year did World War II end?",
+   "a": "1945"
+  },
+  {
+   "q": "What is the smallest prime number?",
+   "a": "2"
+  },
+  {
+   "q": "What is the capital of Canada?",
+   "a": "Ottawa"
+  },
+  {
+   "q": "What is the hardest natural substance on Earth?",
+   "a": "Diamond"
+  },
+  {
+   "q": "Who was the first President of the United States?",
+   "a": "George Washington"
+  },
+  {
+   "q": "What is the value of pi to two decimal places?",
+   "a": "3.14"
+  },
+  {
+   "q": "What is the capital of Brazil?",
+   "a": "Brasília"
+  },
+  {
+   "q": "What is the chemical symbol for potassium?",
+   "a": "K"
+  },
+  {
+   "q": "What is the longest bone in the human body?",
+   "a": "Femur"
+  },
+  {
+   "q": "What is the capital of Turkey?",
+   "a": "Ankara"
+  },
+  {
+   "q": "What is the largest internal organ in the human body?",
+   "a": "Liver"
+  },
+  {
+   "q": "What is the square root of 225?",
+   "a": "15"
+  },
+  {
+   "q": "What is the largest country by area?",
+   "a": "Russia"
+  }
+ ],
+ "big": true
+}

@@ -1,0 +1,16 @@
+{"t": "13:36:36", "step": "study", "page": 0, "notes": 20, "strategies_from_model": 10}
+{"t": "13:38:44", "step": "study", "page": 1, "notes": 20, "strategies_from_model": 10}
+{"t": "13:40:53", "step": "study", "page": 2, "notes": 20, "strategies_from_model": 9}
+{"t": "13:42:56", "step": "study", "page": 3, "notes": 20, "strategies_from_model": 10}
+{"t": "13:45:12", "step": "study", "page": 4, "notes": 20, "strategies_from_model": 10}
+{"t": "13:46:01", "step": "test", "condition": "base", "test": 0.0, "by_type": {"recall": "0/20", "reverse": "0/13", "use": "0/7"}, "old": 1.0}
+{"t": "13:46:01", "step": "scale", "notes": 100, "note_tokens": 69849, "replay_docs": 32}
+{"t": "13:54:09", "step": "rank", "overlap_best_random": 22, "half": 50, "mean_score_best": 0.513, "mean_score_random": 0.4}
+{"t": "13:56:16", "step": "learn", "adapter": "raw_x", "docs": 100, "tokens": 88524, "epochs": 3, "loss": 0.309}
+{"t": "13:56:46", "step": "test", "condition": "raw_x", "test": 0.15, "by_type": {"recall": "2/20", "reverse": "1/13", "use": "3/7"}, "old": 0.9}
+{"t": "13:59:25", "step": "learn", "adapter": "notes_all", "docs": 148, "tokens": 87702, "epochs": 3, "loss": 0.492}
+{"t": "13:59:44", "step": "test", "condition": "notes_all", "test": 0.15, "by_type": {"recall": "3/20", "reverse": "2/13", "use": "1/7"}, "old": 0.85}
+{"t": "14:01:06", "step": "learn", "adapter": "notes_best_half", "docs": 75, "tokens": 44606, "epochs": 3, "loss": 0.589}
+{"t": "14:01:31", "step": "test", "condition": "notes_best_half", "test": 0.125, "by_type": {"recall": "3/20", "reverse": "1/13", "use": "1/7"}, "old": 0.9}
+{"t": "14:02:52", "step": "learn", "adapter": "notes_random_half", "docs": 74, "tokens": 44055, "epochs": 3, "loss": 0.588}
+{"t": "14:03:08", "step": "test", "condition": "notes_random_half", "test": 0.2, "by_type": {"recall": "3/20", "reverse": "4/13", "use": "1/7"}, "old": 0.9}

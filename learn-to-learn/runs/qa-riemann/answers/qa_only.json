@@ -1,0 +1,702 @@
+[
+ {
+  "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+  "gold": "Levent Alpöge",
+  "pred": "Levent Alpöge",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Which expanded conjecture did Alpöge say his proof confirms?",
+  "gold": "Generalized Riemann Hypothesis",
+  "pred": "Expanded conjecture",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which mathematician from the Pontifical Catholic University of Chile compared the proof's effect to a Rosetta Stone?",
+  "gold": "Hector Pasten",
+  "pred": "Hector Pasten",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What did Andrew Sutherland call the event in his reaction?",
+  "gold": "A human triumph / a day for celebration",
+  "pred": "A historic moment in mathematics",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "According to Sutherland, what was perhaps the single most important step in the proof?",
+  "gold": "Building a machine that can think",
+  "pred": "The step involving the QRH",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What date appears on the editor's note about the breaking news story?",
+  "gold": "11/20/26",
+  "pred": "October 6, 2026",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?",
+  "gold": "Grief",
+  "pred": "The emotion of surprise",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?",
+  "gold": "Dawn",
+  "pred": "One step toward the goal",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did Alpöge's July Claude-generated solution kick off?",
+  "gold": "Math's unprecedented summer",
+  "pred": "A successful proof kick off",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What role did Lean play in Alpöge's proof?",
+  "gold": "It verifies the mathematical correctness of each argument",
+  "pred": "Lean provided a formal proof of the Riemann hypothesis",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "The Rosetta Stone comparison was made by which mathematician?",
+  "gold": "Hector Pasten",
+  "pred": "Levent Alpöge",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Which AI company employed the mathematician who claimed the Riemann proof?",
+  "gold": "Anthropic",
+  "pred": "Anthropic",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+  "gold": "Andrew Sutherland",
+  "pred": "Andrew Sutherland",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "The phrase 'the world has changed' was said by which mathematician?",
+  "gold": "Andrew Sutherland",
+  "pred": "Hector Pasten",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What did the Riemann result cap off, according to the article?",
+  "gold": "Technology's year-long conquest of math",
+  "pred": "A miscalled prediction by Claude",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?",
+  "gold": "Anthropic's record-breaking stock market debut",
+  "pred": "A World Science Festival event",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A skeptic asks whether the proof will immediately improve banking or internet speed. What is the page's answer?",
+  "gold": "No immediate real-world applications",
+  "pred": "The page's answer is a technical dismissal of the skeptic's claim.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+  "gold": "That the hypothesis is properly coded and the proof is correct",
+  "pred": "Claude",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+  "gold": "From unreliable college student to superhuman force",
+  "pred": "AI's math capabilities rose from and to a certain point over the year.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A mathematician asks why most top experts spent little time on the Riemann hypothesis before. What is the reason?",
+  "gold": "There was no obvious path to proving it",
+  "pred": "The trivial zeros of the Riemann zeta function lie on the line Re(s) = 1/2.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which AI company has kept Levent Alpöge on staff since 2024?",
+  "gold": "Anthropic",
+  "pred": "Anthropic",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What version of Claude did Alpöge rely on to develop the proof?",
+  "gold": "An internal version of Claude",
+  "pred": "Version 2",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What broader L-function case did Alpöge's argument cover in addition to the classical Riemann hypothesis?",
+  "gold": "The generalized Riemann hypothesis for Dirichlet L-functions",
+  "pred": "The broader L-function case",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What proof assistant was used to make Alpöge's argument machine-checkable?",
+  "gold": "Lean",
+  "pred": "Lean",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Who produced the shorter 300,000-line version of the proof, and when?",
+  "gold": "Luke Sernau, on 25 November 2026",
+  "pred": "Luke Sernau",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "By what date had no complete human-readable account of the proof appeared in an academic journal?",
+  "gold": "3 December 2026",
+  "pred": "3 December 2026",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What counterexample did Alpöge announce on 19 July, with Claude credited?",
+  "gold": "A counterexample to the Jacobian conjecture",
+  "pred": "The counterexample",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "pred": "Jarred Sumner",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?",
+  "gold": "A lower bound on the proportion of zeros on the critical line",
+  "pred": "It made strides on a related problem",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?",
+  "gold": "As an application of Stepanov's method, but without a multiplicity argument",
+  "pred": "As a \"surprising synthesis of well-known ideas\"",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Long Island is where which future mathematician grew up?",
+  "gold": "Levent Alpöge",
+  "pred": "Levent Alpöge",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "1992 is the birth year of which mathematician?",
+  "gold": "Levent Alpöge",
+  "pred": "Bernhard Riemann",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "The Ross Mathematics Program at Ohio State introduced which mathematician to number theory?",
+  "gold": "Levent Alpöge",
+  "pred": "Benedict Gross",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Benedict Gross supervised which mathematician's study of algebraic number theory?",
+  "gold": "Levent Alpöge",
+  "pred": "Ross Mathematics Program",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?",
+  "gold": "Levent Alpöge",
+  "pred": "Aryan, a collaborator in the research,",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A historian asks what Jarred Sumner actually did during the early August Riemann hypothesis attempt. What was his role?",
+  "gold": "Solely to write encouraging messages for Claude to keep trying",
+  "pred": "He encouraged Claude, similar to how Alpöge encouraged the Jacobian conjecture.",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "A student asks what prompting was used for the early August Riemann hypothesis attempt. What earlier prompt was it similar to?",
+  "gold": "Alpöge's prompt for the Jacobian conjecture",
+  "pred": "A weaker version of the Riemann hypothesis",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?",
+  "gold": "31 million output tokens on 650 ideas over 60 agents",
+  "pred": "31 million and 66 million",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+  "gold": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+  "pred": "The student was unable to prove the Riemann hypothesis, and Anthropic did not verify the result.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+  "gold": "An epochal year in which AI has systematically conquered mathematics",
+  "pred": "The AI proved that it could prove the Riemann hypothesis.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "On what date did OpenAI announce 377 results?",
+  "gold": "October 6, 2026",
+  "pred": "October 6, 2026",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "How many results did OpenAI announce on October 6, 2026?",
+  "gold": "377",
+  "pred": "12 trillion results",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did one of OpenAI's announced results claim to settle?",
+  "gold": "the quasi-Riemann hypothesis",
+  "pred": "A weaker version of the Riemann Hypothesis",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What is the quasi-Riemann hypothesis a weaker version of?",
+  "gold": "the Riemann hypothesis",
+  "pred": "Riemann hypothesis",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "At which institution did Alexander Dunn work?",
+  "gold": "Georgia Institute of Technology",
+  "pred": "New York University",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "In what year did Riemann first make the Riemann hypothesis?",
+  "gold": "1859",
+  "pred": "1859",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What did Riemann prove about the location of nontrivial zeros?",
+  "gold": "they can only be in a vertical strip between 0 and 1",
+  "pred": "The nontrivial zeros of the zeta function lie on the line Re(s) = 1/2.",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?",
+  "gold": "the first 12 trillion",
+  "pred": "12 trillion",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What date is given for the first version of OpenAI's quasi-RH proof?",
+  "gold": "September 30, 2026",
+  "pred": "September 30, 2026",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What did the page say about other recent AI proofs compared to this one?",
+  "gold": "Unlike other recent AI proofs, this one has been unpacked by human experts.",
+  "pred": "Other recent AI proofs are considered weaker than the results here.",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who said the proof is “a surprising synthesis of well-known ideas”?",
+  "gold": "Alexander Dunn",
+  "pred": "Alexander Dunn",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Who wrote that failure of RH would “create havoc in the distribution of prime numbers”?",
+  "gold": "Enrico Bombieri",
+  "pred": "Enrico Bombieri",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "What are negative even numbers called in the zeta function?",
+  "gold": "trivial zeros",
+  "pred": "Negative even numbers are called \"negative even numbers\" in the zeta function.",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What are the other zeros of the zeta function called?",
+  "gold": "nontrivial zeros",
+  "pred": "The other zeros are called the nontrivial zeros.",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "Which problem was the only one carried over from Hilbert's list?",
+  "gold": "the Riemann hypothesis",
+  "pred": "The only problem carried over was the Riemann Hypothesis.",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?",
+  "gold": "the quasi-Riemann hypothesis",
+  "pred": "A narrower strip between 0 and 1",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "If a proof of quasi-RH relies on techniques pioneered by Radziwiłł and Dunn, what does the page say it did not need to introduce?",
+  "gold": "any new concepts",
+  "pred": "Number theory techniques pioneered by Radziwiłł and Dunn.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "If a nontrivial zero were found at real part 0.6, what would the page say it implies about primes?",
+  "gold": "primes must form an extremely surprising pattern never observed",
+  "pred": "It would suggest a deeper understanding of prime distribution",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "If a proof shows nontrivial zeros cannot lie on the edges of the 0-to-1 strip, what important theorem follows directly?",
+  "gold": "the prime number theorem",
+  "pred": "The fundamental theorem of algebra",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "If RH holds, what does the page say about deviations from the prime number theorem's average?",
+  "gold": "they are always small",
+  "pred": "It says that deviations are \"o(1)\"",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+  "gold": "An unreleased research version",
+  "pred": "Version 2",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "pred": "Jarred Sumner",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What was Jarred Sumner’s role at Anthropic?",
+  "gold": "Staff member (non-mathematician)",
+  "pred": "He was the founder and CEO of Anthropic.",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "How many ideas did Claude initially generate and try before the successful attempt?",
+  "gold": "650",
+  "pred": "650",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "About how many Claude subagents did the successful attempt coordinate?",
+  "gold": "About 60",
+  "pred": "60",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "How long did Claude spend coordinating subagents during the successful attempt?",
+  "gold": "A day and a half",
+  "pred": "60 seconds",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "How many output tokens did the unreleased research version use for the result?",
+  "gold": "31 million",
+  "pred": "31 million",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Over how many Claude Code sessions was the new lower bound found?",
+  "gold": "Two",
+  "pred": "60",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did the subagents write besides running shell commands?",
+  "gold": "Hundreds of Python scripts",
+  "pred": "Editor’s note",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did the subagents run thousands of against known zeta zeros?",
+  "gold": "Numerical checks",
+  "pred": "Claude",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did the subagents do to one another’s work?",
+  "gold": "Refereed it",
+  "pred": "They would occasionally flip through the proofs and look for counterexamples",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+  "gold": "Messages of encouragement",
+  "pred": "The successful attempt was largely driven by Claude's input",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What initial attitude did Jarred’s encouragement help Claude overcome?",
+  "gold": "Skepticism that it could make meaningful progress",
+  "pred": "A negative attitude",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "How many arXiv papers did subagents download to check whether the finding was already known?",
+  "gold": "54",
+  "pred": "24",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did Claude do to independently test its own finding?",
+  "gold": "Re-prove it from scratch",
+  "pred": "It had various subagents review the proofs, search for counterexamples, and re-prove its finding",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which two Anthropic mathematicians examined Claude’s work?",
+  "gold": "Levent Alpöge and Ralph Furman",
+  "pred": "Levent Alpöge and Ralph Furman",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Who worked with Claude on the Lean formalization?",
+  "gold": "Eric Easley",
+  "pred": "Levent Alpöge and Claude",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What standard validation tool did the Lean formalization pass?",
+  "gold": "Comparator",
+  "pred": "Lean formalization",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "In Claude’s method, positive-definite subspaces arise from zeros in which location?",
+  "gold": "On the line",
+  "pred": "Subspaces with zeros on the critical line",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "In Claude’s method, negative-definite subspaces arise from zeros in which location?",
+  "gold": "Off the line",
+  "pred": "Negative-definite subspaces arise from zeros in the critical line.",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Who is the professor of mathematics at Rutgers University who explains the AI result?",
+  "gold": "Alex Kontorovich",
+  "pred": "Alex Kontorovich",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?",
+  "gold": "Brian Greene",
+  "pred": "Brian Greene",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What does the Riemann Hypothesis hold the key to?",
+  "gold": "Distribution of prime numbers",
+  "pred": "Understanding prime number distribution",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What function does Kontorovich connect to prime numbers?",
+  "gold": "Riemann zeta function",
+  "pred": "Riemann Zeta Function",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What does Kontorovich argue the value of a mathematician is shifting toward?",
+  "gold": "Understanding and communication",
+  "pred": "Intellectual capital",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What series is the program part of?",
+  "gold": "Rethinking Reality",
+  "pred": "The Riemann Hypothesis",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What foundation supported the program?",
+  "gold": "John Templeton Foundation",
+  "pred": "John Templeton Foundation",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "What postulate is discussed as an example of 'useless' knowledge?",
+  "gold": "Euclid's Fifth Postulate",
+  "pred": "The postulate that all nontrivial zeros of the zeta function lie on the line σ = 1/2",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What theorem is mentioned in connection with primes?",
+  "gold": "Prime Number Theorem",
+  "pred": "The quadratic form and Weil's theory of quadratic forms",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who is mentioned as writing down many things?",
+  "gold": "Gauss",
+  "pred": "Claude",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "The AI math milestone occurred in what summer?",
+  "gold": "Summer of '24",
+  "pred": "2024",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "The fraction mentioned in connection with progress is what?",
+  "gold": "7/8",
+  "pred": "The fraction is denoted $\\frac{1}{2}$.",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "The zeros that would make Kontorovich's heart skip are on what line?",
+  "gold": "Half line",
+  "pred": "1/2 Line",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "When zeros are counted, what happens to Kontorovich's heart?",
+  "gold": "It skips",
+  "pred": "It beats faster",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "The ratio of circumference to diameter is what?",
+  "gold": "pi",
+  "pred": "π",
+  "ok": true,
+  "type": "reverse"
+ },
+ {
+  "q": "A student is asked what AI took an unprecedented step toward. What should they answer?",
+  "gold": "Solving the Riemann Hypothesis",
+  "pred": "The student is asked to provide a short answer, and the AI is expected to take a \"unprecedented step\" toward proving the Riemann Hypothesis.",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "A student is asked what harder question the speakers turn to. What should they answer?",
+  "gold": "What mathematics becomes when machines can produce theorems",
+  "pred": "A harder question about the Riemann Hypothesis",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student is asked what question the talk raises about communication. What should they answer?",
+  "gold": "Will communication matter more than discovery?",
+  "pred": "The talk raises the question of whether AI can truly understand human emotions.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student is asked what question the talk raises about math departments. What should they answer?",
+  "gold": "Will math departments still exist?",
+  "pred": "The student is asked to name the math department that supports the Ross Program.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "A student is asked what question the talk raises about AI as the greatest mathematician. What should they answer?",
+  "gold": "Is AI now the greatest mathematician of all time?",
+  "pred": "AI is not yet fully understood, and it cannot replace human mathematicians in all aspects of research.",
+  "ok": false,
+  "type": "use"
+ }
+]

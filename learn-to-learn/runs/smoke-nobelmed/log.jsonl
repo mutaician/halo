@@ -1,0 +1,2 @@
+{"t": "15:03:52", "step": "explore", "self_quiz": 8, "wrong": 2, "not_covered": 5, "pages": 5, "chars": 30000}
+{"t": "15:08:39", "step": "questions", "val": 30, "test": 40, "old": 20, "test_types": {"recall": 24, "reverse": 10, "use": 6}}

@@ -1,0 +1,282 @@
+[
+ {
+  "q": "What broader hypothesis does Alpöge say his proof confirms?",
+  "gold": "Generalized Riemann Hypothesis",
+  "pred": "Generalized Riemann Hypothesis",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Which company employed the mathematician who claimed the Riemann hypothesis proof?",
+  "gold": "Anthropic",
+  "pred": "Clay Mathematics Institute",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Which NYU mathematician implied during September's Navier-Stokes controversy that OpenAI had stolen his and Alpöge's work?",
+  "gold": "Tristan Buckmaster",
+  "pred": "Levent Alpöge",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Which mathematician compared the completed dictionary to a Rosetta Stone?",
+  "gold": "Hector Pasten",
+  "pred": "Claude",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+  "gold": "Levent Alpöge",
+  "pred": "Emily Buder",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "If a summary says the proof was verified only by Anthropic, what actually happened with independent verification?",
+  "gold": "Independent researchers verified it",
+  "pred": "The proof was not independently verified by any third party.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+  "gold": "Andrew Sutherland",
+  "pred": "Andrew Sutherland",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "If a report says the announcement came a day before Anthropic's stock market debut, what is the correct timing?",
+  "gold": "A day after",
+  "pred": "The correct timing is one day before the stock market debut.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What broader class of L-functions did Alpöge's proof cover in addition to the classical Riemann hypothesis?",
+  "gold": "Dirichlet L-functions",
+  "pred": "Generalized Riemann hypothesis",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did Levent Alpöge release on 19 July, credited to Claude?",
+  "gold": "A counterexample to the Jacobian conjecture",
+  "pred": "The Riemann zeta function.",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What did Luke Sernau publish on 25 November 2026?",
+  "gold": "A more efficient 300,000-line version of Alpöge's proof",
+  "pred": "A short answer is needed, but the exact name of the publication is not provided in the query.",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "A journalist asks for the date by which no complete human-readable journal account had appeared. What date?",
+  "gold": "3 December 2026",
+  "pred": "October 20, 2023",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What proof assistant was used to formalize the proof?",
+  "gold": "Lean",
+  "pred": "Lean",
+  "ok": true,
+  "type": "recall"
+ },
+ {
+  "q": "Which artificial intelligence company has employed Alpöge since 2024?",
+  "gold": "Anthropic",
+  "pred": "OpenAI",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did Jarred Sumner ask an unreleased research version of Claude to do in early August?",
+  "gold": "Take a real stab at the Riemann hypothesis",
+  "pred": "A question about a specific event in the history of AI development would require access to detailed records.",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What AI system did Alpöge use to develop the proof?",
+  "gold": "An internal version of Claude",
+  "pred": "Claude",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Which mathematician at Georgia Tech described the proof as a “surprising synthesis of well-known ideas”?",
+  "gold": "Alexander Dunn",
+  "pred": "Jared Duker Lichtman",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What did the quasi-RH proof unearth between old concepts, contrary to expectations?",
+  "gold": "hidden connections",
+  "pred": "Riemann hypothesis",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Unlike other recent AI proofs, what happened to this quasi-RH proof?",
+  "gold": "unpacked by human experts",
+  "pred": "The proof was completed by human beings.",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What date is on the first version of OpenAI’s quasi-RH proof?",
+  "gold": "September 30, 2026",
+  "pred": "02",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "If a nontrivial zero were found with real part 0.9, which OpenAI version’s claimed strip would it contradict?",
+  "gold": "first version",
+  "pred": "0.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What did one of OpenAI’s announced results claim to settle?",
+  "gold": "quasi-Riemann hypothesis",
+  "pred": "Riemann hypothesis",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "On what date did OpenAI announce the 377 results that included the quasi-Riemann hypothesis proof?",
+  "gold": "October 6, 2026",
+  "pred": "06",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "If quasi-RH is proved, what does Radziwiłł say about RH’s consequences?",
+  "gold": "vast majority already follow",
+  "pred": "The Riemann Hypothesis.",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "How many initial ideas did Claude generate and try before none worked?",
+  "gold": "650",
+  "pred": "6",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Claude's new lower bound of 67.2% surpassed what previous state-of-the-art percentage?",
+  "gold": "41.6%",
+  "pred": "71",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What did Claude download 54 of from arXiv to check novelty?",
+  "gold": "papers",
+  "pred": "Riemann hypothesis",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What did Claude coordinate about 60 of during its second attempt?",
+  "gold": "Claude subagents",
+  "pred": "60",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Who prompted Claude to \"take a real stab\" at the Riemann hypothesis?",
+  "gold": "Jarred Sumner",
+  "pred": "Emily Buder",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who were the two Anthropic mathematicians who examined Claude's work?",
+  "gold": "Levent Alpöge and Ralph Furman",
+  "pred": "Levent Alpöge and Noah Sharp",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who worked with Claude to produce the Lean formalization?",
+  "gold": "Eric Easley",
+  "pred": "Emily Buder",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did Claude use 31 million of in its two-session run?",
+  "gold": "output tokens",
+  "pred": "31 million tokens",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "Which Rutgers University mathematics professor explains the AI result about the Riemann Hypothesis?",
+  "gold": "Alex Kontorovich",
+  "pred": "Brian Greene",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "What did AI just take toward solving the Riemann Hypothesis?",
+  "gold": "an unprecedented step",
+  "pred": "67 million integers",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "If someone asks what the Riemann Hypothesis is key to, what should you say?",
+  "gold": "distribution of prime numbers",
+  "pred": "The Riemann Hypothesis is key to understanding the distribution of prime numbers.",
+  "ok": true,
+  "type": "use"
+ },
+ {
+  "q": "If a mathematician wants to focus on the human side of math as AI produces theorems, what two activities does Kontorovich say become more valuable?",
+  "gold": "understanding and communication",
+  "pred": "teaching",
+  "ok": false,
+  "type": "use"
+ },
+ {
+  "q": "What can machines produce that humans pursued for lifetimes?",
+  "gold": "theorems",
+  "pred": "Quantum entanglement",
+  "ok": false,
+  "type": "recall"
+ },
+ {
+  "q": "Who is the host joined by Alex Kontorovich to discuss the Riemann Hypothesis?",
+  "gold": "Brian Greene",
+  "pred": "Alex Kontorovich",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "The Riemann zeta function is explained as connecting to what?",
+  "gold": "prime numbers",
+  "pred": "the Riemann hypothesis",
+  "ok": false,
+  "type": "reverse"
+ },
+ {
+  "q": "What is arguably math's most towering problem?",
+  "gold": "Riemann Hypothesis",
+  "pred": "Riemann hypothesis",
+  "ok": true,
+  "type": "reverse"
+ }
+]

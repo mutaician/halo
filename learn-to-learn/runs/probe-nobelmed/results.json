@@ -1,0 +1,20 @@
+{
+ "qa_best_half": {
+  "test": 0.34,
+  "by_type": {
+   "recall": "15/50",
+   "reverse": "7/25",
+   "use": "12/25"
+  },
+  "old": 1.0
+ },
+ "qa_random_half": {
+  "test": 0.4,
+  "by_type": {
+   "recall": "16/50",
+   "reverse": "10/25",
+   "use": "14/25"
+  },
+  "old": 1.0
+ }
+}

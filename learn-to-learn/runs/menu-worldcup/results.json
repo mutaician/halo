@@ -1,0 +1,35 @@
+{
+ "learned_top3": {
+  "test": 0.338,
+  "by_type": {
+   "recall": "14/41",
+   "reverse": "6/19",
+   "use": "7/20"
+  },
+  "old": 0.95,
+  "strategies": [
+   "apply",
+   "paraphrase",
+   "teach_child"
+  ]
+ },
+ "uniform_all8": {
+  "test": 0.338,
+  "by_type": {
+   "recall": "14/41",
+   "reverse": "6/19",
+   "use": "7/20"
+  },
+  "old": 0.95,
+  "strategies": [
+   "apply",
+   "connect",
+   "flashcards",
+   "paraphrase",
+   "reverse",
+   "teach_child",
+   "timeline",
+   "who_did_what"
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "page": 0,
+  "score": 0.8333333333333334,
+  "strategy": "Summarize the key points of the document in your own words: A mathematician at Anthropic used an AI to prove the Riemann Hypothesis, a long-standing problem in mathematics, and the proof was verified by experts. The result is a major breakthrough in number theory and has far-reaching implications for mathematics",
+  "picked": true,
+  "random": true
+ },
+ {
+  "i": 1,
+  "page": 0,
+  "score": 0.8333333333333334,
+  "strategy": "Create a question-answer flashcard: What is the Riemann Hypothesis? It is a conjecture that the locations of prime numbers on the number line are determined by an intricate, meaningful order",
+  "picked": false,
+  "random": false
+ },
+ {
+  "i": 2,
+  "page": 0,
+  "score": 0.3333333333333333,
+  "strategy": "Connect the document to real-world impact: While the proof has no immediate real-world applications, it represents a historic moment in mathematics, showing the power of AI in solving complex problems",
+  "picked": false,
+  "random": false
+ },
+ {
+  "i": 3,
+  "page": 1,
+  "score": 0.16666666666666666,
+  "strategy": "Summarize the key points about Alpöge's proof and its verification by Lean and Mathlib",
+  "picked": true,
+  "random": false
+ },
+ {
+  "i": 4,
+  "page": 1,
+  "score": 0.0,
+  "strategy": "Use the document to explain how the proof connects to the Weil conjectures and number theory",
+  "picked": false,
+  "random": false
+ },
+ {
+  "i": 5,
+  "page": 1,
+  "score": 0.16666666666666666,
+  "strategy": "Compare Alpöge's approach with the counterexample to the Jacobian conjecture and the role of AI in the research",
+  "picked": false,
+  "random": true
+ },
+ {
+  "i": 6,
+  "page": 2,
+  "score": 0.3333333333333333,
+  "strategy": "Explain key facts in your own words",
+  "picked": true,
+  "random": true
+ },
+ {
+  "i": 7,
+  "page": 2,
+  "score": 0.0,
+  "strategy": "Write question-answer flashcards",
+  "picked": false,
+  "random": false
+ },
+ {
+  "i": 8,
+  "page": 2,
+  "score": 0.3333333333333333,
+  "strategy": "Connect it to things you already know",
+  "picked": false,
+  "random": false
+ },
+ {
+  "i": 9,
+  "page": 3,
+  "score": 0.3333333333333333,
+  "strategy": "Explain key facts in your own words",
+  "picked": false,
+  "random": false
+ },
+ {
+  "i": 10,
+  "page": 3,
+  "score": 0.5,
+  "strategy": "Write question-answer flashcards",
+  "picked": false,
+  "random": true
+ },
+ {
+  "i": 11,
+  "page": 3,
+  "score": 0.6666666666666666,
+  "strategy": "Connect it to things you already know",
+  "picked": true,
+  "random": false
+ },
+ {
+  "i": 12,
+  "page": 4,
+  "score": 0.3333333333333333,
+  "strategy": "Summarize the key points about AI's progress toward the Riemann Hypothesis in your own words",
+  "picked": false,
+  "random": true
+ },
+ {
+  "i": 13,
+  "page": 4,
+  "score": 0.5,
+  "strategy": "Create flashcards with the main concepts from the document, such as the Riemann zeta function and prime numbers",
+  "picked": true,
+  "random": false
+ },
+ {
+  "i": 14,
+  "page": 4,
+  "score": 0.5,
+  "strategy": "Connect the discussion about AI and mathematics to the broader theme of human vs. machine roles in scientific discovery",
+  "picked": false,
+  "random": false
+ }
+]

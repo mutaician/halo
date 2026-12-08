@@ -1,0 +1,16 @@
+{"t": "15:11:47", "step": "big_exam", "test": 80}
+{"t": "15:13:47", "step": "study", "page": 0, "notes": 20, "strategies_from_model": 10}
+{"t": "15:16:02", "step": "study", "page": 1, "notes": 20, "strategies_from_model": 10}
+{"t": "15:18:23", "step": "study", "page": 2, "notes": 20, "strategies_from_model": 10}
+{"t": "15:19:38", "step": "study", "page": 3, "notes": 20, "strategies_from_model": 10}
+{"t": "15:21:57", "step": "study", "page": 4, "notes": 20, "strategies_from_model": 10}
+{"t": "15:25:50", "step": "qa", "pairs": 866, "per_note": 8.7, "identical_to_test": 0}
+{"t": "15:26:13", "step": "test", "condition": "base", "test": 0.15, "by_type": {"recall": "2/41", "reverse": "8/19", "use": "2/20"}, "old": 1.0}
+{"t": "15:28:12", "step": "learn", "adapter": "raw_x", "docs": 103, "tokens": 82588, "epochs": 3, "loss": 0.229}
+{"t": "15:28:42", "step": "test", "condition": "raw_x", "test": 0.138, "by_type": {"recall": "3/41", "reverse": "2/19", "use": "6/20"}, "old": 0.95}
+{"t": "15:31:11", "step": "learn", "adapter": "notes_all", "docs": 144, "tokens": 81087, "epochs": 3, "loss": 0.366}
+{"t": "15:31:41", "step": "test", "condition": "notes_all", "test": 0.225, "by_type": {"recall": "5/41", "reverse": "7/19", "use": "6/20"}, "old": 0.9}
+{"t": "15:55:38", "step": "learn", "adapter": "qa_only", "docs": 1969, "tokens": 81118, "epochs": 3, "loss": 0.463}
+{"t": "15:56:01", "step": "test", "condition": "qa_only", "test": 0.425, "by_type": {"recall": "22/41", "reverse": "4/19", "use": "8/20"}, "old": 0.9}
+{"t": "16:09:19", "step": "learn", "adapter": "notes_plus_qa", "docs": 1059, "tokens": 82083, "epochs": 3, "loss": 0.54}
+{"t": "16:09:52", "step": "test", "condition": "notes_plus_qa", "test": 0.412, "by_type": {"recall": "18/41", "reverse": "7/19", "use": "8/20"}, "old": 0.95}

@@ -1,0 +1,47 @@
+{
+ "base": {
+  "test": 0.0,
+  "by_type": {
+   "recall": "0/20",
+   "reverse": "0/13",
+   "use": "0/7"
+  },
+  "old": 1.0
+ },
+ "raw_x": {
+  "test": 0.15,
+  "by_type": {
+   "recall": "2/20",
+   "reverse": "1/13",
+   "use": "3/7"
+  },
+  "old": 0.9
+ },
+ "notes_all": {
+  "test": 0.15,
+  "by_type": {
+   "recall": "3/20",
+   "reverse": "2/13",
+   "use": "1/7"
+  },
+  "old": 0.85
+ },
+ "notes_best_half": {
+  "test": 0.125,
+  "by_type": {
+   "recall": "3/20",
+   "reverse": "1/13",
+   "use": "1/7"
+  },
+  "old": 0.9
+ },
+ "notes_random_half": {
+  "test": 0.2,
+  "by_type": {
+   "recall": "3/20",
+   "reverse": "4/13",
+   "use": "1/7"
+  },
+  "old": 0.9
+ }
+}

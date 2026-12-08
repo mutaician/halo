@@ -1,0 +1,66 @@
+{
+ "strategy_val_gain": {
+  "riemann": {
+   "_base": 0.06666666666666667,
+   "paraphrase": 0.1,
+   "flashcards": 0.033,
+   "timeline": 0.167,
+   "who_did_what": 0.0,
+   "reverse": 0.067,
+   "connect": 0.1,
+   "apply": 0.167,
+   "teach_child": 0.2
+  },
+  "worldcup": {
+   "_base": 0.23333333333333334,
+   "paraphrase": 0.167,
+   "flashcards": 0.0,
+   "timeline": 0.1,
+   "who_did_what": 0.2,
+   "reverse": 0.0,
+   "connect": 0.0,
+   "apply": 0.033,
+   "teach_child": 0.0
+  },
+  "nobelmed": {
+   "_base": 0.1,
+   "paraphrase": 0.4,
+   "flashcards": 0.333,
+   "timeline": 0.133,
+   "who_did_what": 0.1,
+   "reverse": 0.233,
+   "connect": 0.167,
+   "apply": 0.2,
+   "teach_child": 0.233
+  }
+ },
+ "transfer": {
+  "riemann": {
+   "top3_from_other_topics": [
+    "paraphrase",
+    "flashcards",
+    "who_did_what"
+   ],
+   "learned_top3": 0.23,
+   "uniform_all8": 0.24
+  },
+  "worldcup": {
+   "top3_from_other_topics": [
+    "paraphrase",
+    "teach_child",
+    "apply"
+   ],
+   "learned_top3": 0.338,
+   "uniform_all8": 0.338
+  },
+  "nobelmed": {
+   "top3_from_other_topics": [
+    "paraphrase",
+    "timeline",
+    "who_did_what"
+   ],
+   "learned_top3": 0.34,
+   "uniform_all8": 0.39
+  }
+ }
+}

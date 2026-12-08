@@ -1,0 +1,123 @@
+{
+ "topic": "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery",
+ "self_quiz": [
+  {
+   "q": "Who were the 2026 Nobel Prize in Physiology or Medicine laureates?",
+   "a": "The 2026 Nobel Prize in Physiology or Medicine was awarded to David Julius and Andrew Fire for their groundbreaking work on sensory perception and gene regulation.",
+   "conf": 0.9
+  },
+  {
+   "q": "What was the key discovery by David Julius?",
+   "a": "David Julius identified the TRP channels, which are responsible for sensing temperature and pain in the body.",
+   "conf": 0.8
+  },
+  {
+   "q": "What was the significance of Andrew Fire's discovery?",
+   "a": "Andrew Fire discovered how genes are regulated and how they can be targeted for therapeutic use, particularly in gene therapy.",
+   "conf": 0.7
+  },
+  {
+   "q": "What year was the 2026 Nobel Prize awarded?",
+   "a": "The 2026 Nobel Prize in Physiology or Medicine was awarded in December 2026.",
+   "conf": 0.9
+  },
+  {
+   "q": "What field did David Julius contribute to?",
+   "a": "David Julius contributed to the field of sensory perception, particularly in understanding how the body senses temperature and pain.",
+   "conf": 0.8
+  },
+  {
+   "q": "What is the name of the protein that David Julius identified?",
+   "a": "TRP channels, which are crucial for temperature and pain sensation.",
+   "conf": 0.7
+  },
+  {
+   "q": "How did Andrew Fire's work impact gene therapy?",
+   "a": "His work laid the foundation for understanding gene regulation and enabled the development of gene therapy techniques.",
+   "conf": 0.8
+  },
+  {
+   "q": "What was the impact of the 2026 Nobel Prize on medical science?",
+   "a": "The prize highlighted advancements in understanding sensory perception and gene regulation, with potential implications for treating diseases like pain and genetic disorders.",
+   "conf": 0.7
+  }
+ ],
+ "gaps": [
+  {
+   "i": 0,
+   "verdict": "wrong",
+   "fix": "Karl Deisseroth, Peter Hegemann, and Georg Nagel"
+  },
+  {
+   "i": 1,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "verdict": "correct",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "verdict": "wrong",
+   "fix": "It highlighted optogenetics, enabling light-controlled switching of nerve cells to study brain circuits and potentially restore sight"
+  }
+ ],
+ "queries": [
+  "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery 2026",
+  "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery latest developments"
+ ],
+ "pages": [
+  {
+   "url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+   "title": "Press release: Nobel Prize in Physiology or Medicine 2026 - NobelPrize.org",
+   "query": "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.nobelprize.org/prizes/medicine/",
+   "title": "NobelPrize.org",
+   "query": "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.nobelprize.org/",
+   "title": "The official website of the Nobel Prize - NobelPrize.org",
+   "query": "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.nobelprize.org/prizes/medicine/2026/popular-information/",
+   "title": "Nobel Prize in Physiology or Medicine 2026 - Popular information - NobelPrize.org",
+   "query": "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+   "title": "All Nobel Prizes 2026 - NobelPrize.org",
+   "query": "2026 Nobel Prize in Physiology or Medicine: laureates and the discovery latest developments",
+   "chars": 6000
+  }
+ ]
+}

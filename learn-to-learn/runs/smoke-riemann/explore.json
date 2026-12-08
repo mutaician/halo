@@ -1,0 +1,123 @@
+{
+ "topic": "Riemann hypothesis: recent research papers and progress (2024-2026)",
+ "self_quiz": [
+  {
+   "q": "What is the Riemann hypothesis, and what does it concern?",
+   "a": "The Riemann hypothesis is a conjecture about the distribution of prime numbers, stating that all non-trivial zeros of the Riemann zeta function lie on the critical line of 1/2 in the complex plane.",
+   "conf": 0.9
+  },
+  {
+   "q": "Who proposed the Riemann hypothesis?",
+   "a": "It was proposed by Bernhard Riemann in 1859 in his seminal paper on the zeta function.",
+   "conf": 0.9
+  },
+  {
+   "q": "What is the critical line in the context of the Riemann hypothesis?",
+   "a": "The critical line is the line in the complex plane where the real part of the complex number is 1/2.",
+   "conf": 0.9
+  },
+  {
+   "q": "What is the significance of the Riemann hypothesis in mathematics?",
+   "a": "It is one of the most important unsolved problems in mathematics, with far-reaching implications for number theory and cryptography.",
+   "conf": 0.8
+  },
+  {
+   "q": "What is the current status of the Riemann hypothesis?",
+   "a": "It remains unproven, but extensive computational evidence supports the hypothesis, and it is one of the seven Millennium Prize Problems of the Clay Mathematics Institute.",
+   "conf": 0.8
+  },
+  {
+   "q": "What is the Riemann zeta function, and what role does it play in the hypothesis?",
+   "a": "The Riemann zeta function is a complex function defined as ζ(s) = Σ (1/n^s) for complex s, and the hypothesis concerns the zeros of this function.",
+   "conf": 0.8
+  },
+  {
+   "q": "What is the connection between the Riemann hypothesis and prime number distribution?",
+   "a": "The hypothesis provides a deep insight into the distribution of prime numbers, particularly their density and spacing.",
+   "conf": 0.8
+  },
+  {
+   "q": "What is the current computational evidence for the Riemann hypothesis?",
+   "a": "Extensive computations have verified the hypothesis for trillions of zeros, but this does not constitute a proof.",
+   "conf": 0.8
+  }
+ ],
+ "gaps": [
+  {
+   "i": 0,
+   "verdict": "correct",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "verdict": "correct",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "verdict": "correct",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "verdict": "wrong",
+   "fix": "It is a central problem in number theory and prime distribution; pages 0–1 report it was proved in 2026, and page 0 notes no immediate real-world applications."
+  },
+  {
+   "i": 4,
+   "verdict": "wrong",
+   "fix": "According to pages 0–1, Alpöge released a Lean-verified proof in Nov 2026; it is a Millennium Prize Problem."
+  },
+  {
+   "i": 5,
+   "verdict": "correct",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "verdict": "correct",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "verdict": "correct",
+   "fix": null
+  }
+ ],
+ "queries": [
+  "Riemann hypothesis: recent research papers and progress (2024-2026) 2026",
+  "Riemann hypothesis: recent research papers and progress (2024-2026) latest developments"
+ ],
+ "pages": [
+  {
+   "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+   "title": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math | Scientific American",
+   "query": "Riemann hypothesis: recent research papers and progress (2024-2026) 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+   "title": "Alpöge's proof of the Riemann hypothesis - Wikipedia",
+   "query": "Riemann hypothesis: recent research papers and progress (2024-2026) 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
+   "title": "AI Proved the Quasi-Riemann Hypothesis. What Happens Now? | Quanta Magazine",
+   "query": "Riemann hypothesis: recent research papers and progress (2024-2026) 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.anthropic.com/research/riemann-zeta",
+   "title": "Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis \\ Anthropic",
+   "query": "Riemann hypothesis: recent research papers and progress (2024-2026) latest developments",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ljFZfYZLHj8",
+   "title": "AI Closes In on the Riemann Hypothesis | World Science Festival - YouTube",
+   "query": "Riemann hypothesis: recent research papers and progress (2024-2026) latest developments",
+   "chars": 6000
+  }
+ ]
+}

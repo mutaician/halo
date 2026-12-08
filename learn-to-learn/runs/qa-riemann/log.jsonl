@@ -1,0 +1,11 @@
+{"t": "14:09:53", "step": "big_exam", "test": 100}
+{"t": "14:12:44", "step": "qa", "pairs": 572, "per_note": 5.7, "identical_to_test": 0}
+{"t": "14:13:27", "step": "test", "condition": "base", "test": 0.05, "by_type": {"recall": "4/58", "reverse": "1/22", "use": "0/20"}, "old": 1.0}
+{"t": "14:15:38", "step": "learn", "adapter": "raw_x", "docs": 101, "tokens": 88707, "epochs": 3, "loss": 0.291}
+{"t": "14:16:19", "step": "test", "condition": "raw_x", "test": 0.1, "by_type": {"recall": "5/58", "reverse": "3/22", "use": "2/20"}, "old": 0.95}
+{"t": "14:19:02", "step": "learn", "adapter": "notes_all", "docs": 148, "tokens": 87485, "epochs": 3, "loss": 0.481}
+{"t": "14:20:08", "step": "test", "condition": "notes_all", "test": 0.16, "by_type": {"recall": "10/58", "reverse": "4/22", "use": "2/20"}, "old": 0.9}
+{"t": "14:42:55", "step": "learn", "adapter": "qa_only", "docs": 1926, "tokens": 87510, "epochs": 3, "loss": 0.441}
+{"t": "14:44:13", "step": "test", "condition": "qa_only", "test": 0.34, "by_type": {"recall": "21/58", "reverse": "11/22", "use": "2/20"}, "old": 0.95}
+{"t": "14:57:25", "step": "learn", "adapter": "notes_plus_qa", "docs": 1034, "tokens": 87574, "epochs": 3, "loss": 0.545}
+{"t": "14:58:13", "step": "test", "condition": "notes_plus_qa", "test": 0.34, "by_type": {"recall": "26/58", "reverse": "7/22", "use": "1/20"}, "old": 0.8}

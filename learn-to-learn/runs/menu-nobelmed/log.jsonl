@@ -1,0 +1,22 @@
+{"t": "21:58:39", "step": "menu_build", "notes": 80, "qa": 494}
+{"t": "22:11:27", "step": "learn", "adapter": "probe_paraphrase", "docs": 319, "tokens": 12006, "epochs": 3, "loss": 0.855}
+{"t": "22:11:43", "step": "strategy", "strategy": "paraphrase", "qa_pairs": 68, "val_gain": 0.4}
+{"t": "22:12:12", "step": "learn", "adapter": "probe_flashcards", "docs": 321, "tokens": 12001, "epochs": 3, "loss": 0.877}
+{"t": "22:12:49", "step": "strategy", "strategy": "flashcards", "qa_pairs": 68, "val_gain": 0.333}
+{"t": "22:13:17", "step": "learn", "adapter": "probe_timeline", "docs": 317, "tokens": 12018, "epochs": 3, "loss": 0.686}
+{"t": "22:13:32", "step": "strategy", "strategy": "timeline", "qa_pairs": 30, "val_gain": 0.133}
+{"t": "22:14:01", "step": "learn", "adapter": "probe_who_did_what", "docs": 338, "tokens": 12021, "epochs": 3, "loss": 0.903}
+{"t": "22:14:18", "step": "strategy", "strategy": "who_did_what", "qa_pairs": 59, "val_gain": 0.1}
+{"t": "22:14:47", "step": "learn", "adapter": "probe_reverse", "docs": 329, "tokens": 12020, "epochs": 3, "loss": 0.913}
+{"t": "22:14:58", "step": "strategy", "strategy": "reverse", "qa_pairs": 71, "val_gain": 0.233}
+{"t": "22:15:27", "step": "learn", "adapter": "probe_connect", "docs": 334, "tokens": 12023, "epochs": 3, "loss": 0.935}
+{"t": "22:15:38", "step": "strategy", "strategy": "connect", "qa_pairs": 70, "val_gain": 0.167}
+{"t": "22:16:07", "step": "learn", "adapter": "probe_apply", "docs": 318, "tokens": 12024, "epochs": 3, "loss": 0.857}
+{"t": "22:16:18", "step": "strategy", "strategy": "apply", "qa_pairs": 78, "val_gain": 0.2}
+{"t": "22:16:47", "step": "learn", "adapter": "probe_teach_child", "docs": 316, "tokens": 12018, "epochs": 3, "loss": 0.803}
+{"t": "22:17:05", "step": "strategy", "strategy": "teach_child", "qa_pairs": 50, "val_gain": 0.233}
+{"t": "22:28:48", "step": "learn", "adapter": "learned_top3", "docs": 1113, "tokens": 50378, "epochs": 3, "loss": 0.418}
+{"t": "22:29:28", "step": "test", "condition": "learned_top3", "test": 0.34, "by_type": {"recall": "15/50", "reverse": "8/25", "use": "11/25"}, "old": 0.9}
+{"t": "22:31:21", "step": "learn", "adapter": "uniform_all8", "docs": 1109, "tokens": 50380, "epochs": 3, "loss": 0.552}
+{"t": "22:32:07", "step": "test", "condition": "uniform_all8", "test": 0.39, "by_type": {"recall": "18/50", "reverse": "7/25", "use": "14/25"}, "old": 0.9}
+{"t": "22:32:07", "step": "transfer", "held_out": "nobelmed", "top3": ["paraphrase", "timeline", "who_did_what"], "learned": 0.34, "uniform": 0.39}

@@ -1,0 +1,56 @@
+{
+ "base": {
+  "test": 0.0,
+  "by_type": {
+   "recall": "0/20",
+   "reverse": "0/13",
+   "use": "0/7"
+  },
+  "old": 1.0
+ },
+ "open_book_notes": {
+  "test": 0.275,
+  "by_type": {
+   "recall": "7/20",
+   "reverse": "3/13",
+   "use": "1/7"
+  },
+  "old": 1.0
+ },
+ "raw": {
+  "test": 0.1,
+  "by_type": {
+   "recall": "2/20",
+   "reverse": "1/13",
+   "use": "1/7"
+  },
+  "old": 0.9
+ },
+ "notes": {
+  "test": 0.125,
+  "by_type": {
+   "recall": "3/20",
+   "reverse": "1/13",
+   "use": "1/7"
+  },
+  "old": 0.9
+ },
+ "notes_best_per_page": {
+  "test": 0.1,
+  "by_type": {
+   "recall": "1/20",
+   "reverse": "2/13",
+   "use": "1/7"
+  },
+  "old": 0.8
+ },
+ "notes_random_per_page": {
+  "test": 0.05,
+  "by_type": {
+   "recall": "0/20",
+   "reverse": "1/13",
+   "use": "1/7"
+  },
+  "old": 0.8
+ }
+}

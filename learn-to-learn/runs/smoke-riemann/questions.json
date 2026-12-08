@@ -1,0 +1,508 @@
+{
+ "val": [
+  {
+   "q": "Which AI model did Alpöge work with on the proof?",
+   "a": "Claude",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "What September controversy involved OpenAI, Alpöge, and Tristan Buckmaster?",
+   "a": "Navier-Stokes controversy",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "What conjecture was the subject of Alpöge's July Claude-generated solution?",
+   "a": "Jacobian conjecture",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "Which mathematician said the proof's new ideas would open brand new avenues in number theory?",
+   "a": "Carlo Pagano",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "If a researcher wants to identify the AI company whose October math dump first made significant progress on primes, which company is it?",
+   "a": "OpenAI",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "In what programming language did Alpöge post his Claude proof?",
+   "a": "Lean",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "A reviewer wants to describe the proof's breadth. What did early reviewers say it draws on?",
+   "a": "A wide swath of modern number theory",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "What did OpenAI release on 6 October in the \"mathocalypse\"?",
+   "a": "Hundreds of manuscripts",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "What date did Levent Alpöge make his formal proof of the Riemann hypothesis public?",
+   "a": "20 November 2026",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "A historian asks what core method the proof transported to the integers. What method?",
+   "a": "Methods from the Weil conjectures",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "About how many lines of code did Alpöge's original proof contain?",
+   "a": "17 million",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which two groups announced on 21 November 2026 that they had verified the proof?",
+   "a": "Lean FRO and Mathlib Initiative",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which mathematician at New York University said the implications of quasi-RH are “staggering”?",
+   "a": "Maksym Radziwiłł",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "How much later was the second version of OpenAI’s quasi-RH proof completed?",
+   "a": "almost a week later",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "What vertical strip did the first version claim contains all nontrivial zeros?",
+   "a": "between 1/8 and 7/8",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "If a result narrows the nontrivial-zero strip more than the known 0-to-1 strip, what does the page say improves?",
+   "a": "knowledge of prime distribution",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "Which mathematician at Stanford called the proof “the most significant AI-for-math achievement so far, by quite a margin”?",
+   "a": "Jared Duker Lichtman",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "What was formally verified using Lean?",
+   "a": "first version of OpenAI’s quasi-RH proof",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "If a researcher wants to use Montgomery's 1973 techniques without assuming the Riemann hypothesis, whose later works should they consult?",
+   "a": "Aryan; Baluyot, Goldston, Suriajaya, and Turnage-Butterbaugh",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "Which older paper did Claude's result also draw on, besides the Montgomery-without-RH line?",
+   "a": "Bombieri's 2000 paper",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "How many shell commands did the subagents run?",
+   "a": "2,400",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which two external experts examined Claude's paper on short notice?",
+   "a": "Brian Conrey and Dan Goldston",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Are Claude's techniques expected to lead to a proof of the Riemann hypothesis?",
+   "a": "No",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "What new lower-bound percentage did Claude's result establish for the fraction of Riemann zeta zeros satisfying the Riemann hypothesis?",
+   "a": "67.2%",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "A student wants a computer to verify a proof step-by-step. Which system discussed in the talk should they use?",
+   "a": "Lean",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "Who did Kontorovich talk to about counting zeros?",
+   "a": "Mike Rubinstein",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What does the new proof leave open?",
+   "a": "the full Riemann Hypothesis",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What does Kontorovich remain optimistic about?",
+   "a": "where mathematics is headed",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What mathematical value remains unknown in the discussion?",
+   "a": "zeta of three",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "If the proof assistant is Lean, what is its associated mathematical library called?",
+   "a": "Mathlib",
+   "type": "reverse",
+   "page": 4
+  }
+ ],
+ "test": [
+  {
+   "q": "What broader hypothesis does Alpöge say his proof confirms?",
+   "a": "Generalized Riemann Hypothesis",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which company employed the mathematician who claimed the Riemann hypothesis proof?",
+   "a": "Anthropic",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "Which NYU mathematician implied during September's Navier-Stokes controversy that OpenAI had stolen his and Alpöge's work?",
+   "a": "Tristan Buckmaster",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "Which mathematician compared the completed dictionary to a Rosetta Stone?",
+   "a": "Hector Pasten",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+   "a": "Levent Alpöge",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "If a summary says the proof was verified only by Anthropic, what actually happened with independent verification?",
+   "a": "Independent researchers verified it",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+   "a": "Andrew Sutherland",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "If a report says the announcement came a day before Anthropic's stock market debut, what is the correct timing?",
+   "a": "A day after",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "What broader class of L-functions did Alpöge's proof cover in addition to the classical Riemann hypothesis?",
+   "a": "Dirichlet L-functions",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "What did Levent Alpöge release on 19 July, credited to Claude?",
+   "a": "A counterexample to the Jacobian conjecture",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "What did Luke Sernau publish on 25 November 2026?",
+   "a": "A more efficient 300,000-line version of Alpöge's proof",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "A journalist asks for the date by which no complete human-readable journal account had appeared. What date?",
+   "a": "3 December 2026",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "What proof assistant was used to formalize the proof?",
+   "a": "Lean",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which artificial intelligence company has employed Alpöge since 2024?",
+   "a": "Anthropic",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "What did Jarred Sumner ask an unreleased research version of Claude to do in early August?",
+   "a": "Take a real stab at the Riemann hypothesis",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "What AI system did Alpöge use to develop the proof?",
+   "a": "An internal version of Claude",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which mathematician at Georgia Tech described the proof as a “surprising synthesis of well-known ideas”?",
+   "a": "Alexander Dunn",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "What did the quasi-RH proof unearth between old concepts, contrary to expectations?",
+   "a": "hidden connections",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Unlike other recent AI proofs, what happened to this quasi-RH proof?",
+   "a": "unpacked by human experts",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "What date is on the first version of OpenAI’s quasi-RH proof?",
+   "a": "September 30, 2026",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "If a nontrivial zero were found with real part 0.9, which OpenAI version’s claimed strip would it contradict?",
+   "a": "first version",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "What did one of OpenAI’s announced results claim to settle?",
+   "a": "quasi-Riemann hypothesis",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "On what date did OpenAI announce the 377 results that included the quasi-Riemann hypothesis proof?",
+   "a": "October 6, 2026",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "If quasi-RH is proved, what does Radziwiłł say about RH’s consequences?",
+   "a": "vast majority already follow",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "How many initial ideas did Claude generate and try before none worked?",
+   "a": "650",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Claude's new lower bound of 67.2% surpassed what previous state-of-the-art percentage?",
+   "a": "41.6%",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "What did Claude download 54 of from arXiv to check novelty?",
+   "a": "papers",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "What did Claude coordinate about 60 of during its second attempt?",
+   "a": "Claude subagents",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Who prompted Claude to \"take a real stab\" at the Riemann hypothesis?",
+   "a": "Jarred Sumner",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Who were the two Anthropic mathematicians who examined Claude's work?",
+   "a": "Levent Alpöge and Ralph Furman",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Who worked with Claude to produce the Lean formalization?",
+   "a": "Eric Easley",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What did Claude use 31 million of in its two-session run?",
+   "a": "output tokens",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Which Rutgers University mathematics professor explains the AI result about the Riemann Hypothesis?",
+   "a": "Alex Kontorovich",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What did AI just take toward solving the Riemann Hypothesis?",
+   "a": "an unprecedented step",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "If someone asks what the Riemann Hypothesis is key to, what should you say?",
+   "a": "distribution of prime numbers",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "If a mathematician wants to focus on the human side of math as AI produces theorems, what two activities does Kontorovich say become more valuable?",
+   "a": "understanding and communication",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "What can machines produce that humans pursued for lifetimes?",
+   "a": "theorems",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Who is the host joined by Alex Kontorovich to discuss the Riemann Hypothesis?",
+   "a": "Brian Greene",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "The Riemann zeta function is explained as connecting to what?",
+   "a": "prime numbers",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "What is arguably math's most towering problem?",
+   "a": "Riemann Hypothesis",
+   "type": "reverse",
+   "page": 4
+  }
+ ],
+ "old": [
+  {
+   "q": "What is the chemical symbol for gold?",
+   "a": "Au"
+  },
+  {
+   "q": "Which planet is closest to the Sun?",
+   "a": "Mercury"
+  },
+  {
+   "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+   "a": "Carbon dioxide"
+  },
+  {
+   "q": "What is the largest ocean on Earth?",
+   "a": "Pacific Ocean"
+  },
+  {
+   "q": "What is the capital of Australia?",
+   "a": "Canberra"
+  },
+  {
+   "q": "What is the longest river in Africa?",
+   "a": "Nile"
+  },
+  {
+   "q": "What is the largest country in the world by area?",
+   "a": "Russia"
+  },
+  {
+   "q": "On which continent is the Sahara Desert?",
+   "a": "Africa"
+  },
+  {
+   "q": "What is the capital of Canada?",
+   "a": "Ottawa"
+  },
+  {
+   "q": "Who was the first President of the United States?",
+   "a": "George Washington"
+  },
+  {
+   "q": "In what year did World War II end?",
+   "a": "1945"
+  },
+  {
+   "q": "Who was the first person to walk on the Moon?",
+   "a": "Neil Armstrong"
+  },
+  {
+   "q": "Which ancient civilization built the pyramids at Giza?",
+   "a": "Ancient Egyptians"
+  },
+  {
+   "q": "What wall divided Berlin from 1961 to 1989?",
+   "a": "Berlin Wall"
+  },
+  {
+   "q": "What is the value of pi to two decimal places?",
+   "a": "3.14"
+  },
+  {
+   "q": "How many sides does a hexagon have?",
+   "a": "6"
+  },
+  {
+   "q": "What is the square root of 144?",
+   "a": "12"
+  },
+  {
+   "q": "What is 7 multiplied by 8?",
+   "a": "56"
+  },
+  {
+   "q": "What is the chemical formula for water?",
+   "a": "H2O"
+  },
+  {
+   "q": "What is the hardest natural substance?",
+   "a": "Diamond"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+"""M0: the learn-from-the-web loop on Inkling-2-Mini, trained with Halo on one Modal H200.
+
+The same three topics, pages and Examiner exams as the Qwen runs (runs/qa-*), so the numbers compare directly.
+Stages, each saved to the Modal volume `l2l-halo` under /m0[-smoke]/ so a crash resumes where it stopped:
+  1. base exam: closed-book answers to every test and old-knowledge question
+  2. the learner writes its own study material from each page: notes in the 8 menu strategies, then practice
+     questions from each note (Inkling reasons first: effort 0.2 with budget forcing), plus replay answers
+  3. Halo LoRA SFT (examples/sft/inkling2/inkling2-mini-1gpu-lora.yaml, retuned for a small dataset)
+  4. trained exam: the same questions with the adapter, plus recall of its own practice questions
+
+Answers are marked afterwards on the laptop by the Examiner (loop/m0_score.py), from the files on the volume.
+
+  .venv/bin/python -m loop.m0_inputs                 # once: pack pages, exams and prompts into runs/m0/inputs.json
+  modal run --detach modal_m0.py --smoke             # plumbing check, a few calls per stage and 2 training steps
+  modal run --detach modal_m0.py                     # full M0
+"""
+import json
+from pathlib import Path
+
+import modal
+
+MODEL = "thinkingmachines/Inkling-2-Mini"
+VOL = Path("/mnt/halo")
+EFFORT = 0.2
+END = ("<|end_message|>", "<|content_model_end_sampling|>")
+
+app = modal.App("l2l-m0")
+image = (
+    modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
+    .entrypoint([])
+    .run_commands("pip install --upgrade 'typing_extensions>=4.14' 'aiohttp>=3.12' 'whitehalo==1.3.0'")
+    .env({"PYTHONPATH": "/workspace", "CUDA_DEVICE_MAX_CONNECTIONS": "1",
+          "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "HF_HOME": "/mnt/halo/hf",
+          "HF_DATASETS_CACHE": "/mnt/halo/hf/datasets", "TMPDIR": "/mnt/halo/tmp", "HALO_DATA_ROOT": "/mnt/halo",
+          "HALO_IN_CONTAINER": "1"})
+)
+volume = modal.Volume.from_name("l2l-halo", create_if_missing=True, version=2)
+
+
+# ------------------------------------------------------------------ inference (runs inside the container)
+def clean(text: str) -> str:
+    for e in END:
+        text = text.split(e, 1)[0]
+    return text.replace("<|endoftext|>", "").strip()
+
+
+class Gen:
+    """Inkling-2-Mini through transformers (vLLM does not serve Mini's adapters), batched, left-padded."""
+
+    def __init__(self, adapter: str | None = None):
+        import torch
+        import transformers
+        self.torch = torch
+        self.tok = transformers.AutoTokenizer.from_pretrained(MODEL)
+        self.tok.pad_token = "<|endoftext|>"
+        self.tok.padding_side = "left"
+        cls = getattr(transformers, "Inkling2LoopForConditionalGeneration")
+        self.model = cls.from_pretrained(MODEL, torch_dtype=torch.bfloat16, device_map="cuda")
+        if adapter:
+            from peft import PeftModel
+            self.model = PeftModel.from_pretrained(self.model, adapter)
+        self.model.eval()
+        self.stop = [self.tok.convert_tokens_to_ids(e) for e in END]
+        self.pad = self.tok.convert_tokens_to_ids("<|endoftext|>")
+
+    def gen(self, texts: list[str], max_new: int, temperature: float = 0.0, batch: int = 16) -> list[str]:
+        order = sorted(range(len(texts)), key=lambda i: len(texts[i]))   # similar lengths share a batch
+        out = [""] * len(texts)
+        for s in range(0, len(order), batch):
+            idx = order[s:s + batch]
+            enc = self.tok([texts[i] for i in idx], return_tensors="pt", padding=True, add_special_tokens=False).to("cuda")
+            with self.torch.no_grad():
+                g = self.model.generate(**enc, max_new_tokens=max_new, do_sample=temperature > 0,
+                                        temperature=temperature if temperature > 0 else None, top_p=None, top_k=None,
+                                        eos_token_id=self.stop, pad_token_id=self.pad)
+            for i, row in zip(idx, g[:, enc["input_ids"].shape[1]:]):
+                out[i] = self.tok.decode(row, skip_special_tokens=False)
+        return out
+
+    def direct(self, prompts: list[str], system: str | None, max_new: int = 48) -> list[str]:
+        """Answer straight away (unused for exams: under the template's default effort 0.9 Inkling writes its reasoning
+        into the answer anyway, so exams use think() with a short budget)."""
+        texts = [self.tok.apply_chat_template(([{"role": "system", "content": system}] if system else [])
+                                              + [{"role": "user", "content": p}], tokenize=False)
+                 + "<|message_model|><|content_text|>" for p in prompts]
+        return [clean(x) for x in self.gen(texts, max_new)]
+
+    def think(self, prompts: list[str], max_new: int, think: int, temperature: float = 0.7,
+              system: str | None = None) -> list[str]:
+        """Reason for at most `think` tokens at effort 0.2, then the reasoning is closed and it must write the answer."""
+        sys_msg = f"<|message_system|><|content_text|>{system}<|end_message|>" if system else ""
+        heads = [sys_msg + f"<|message_system|><|content_text|>Thinking effort level: {EFFORT}<|end_message|>"
+                 f"<|message_user|><|content_text|>{p}<|end_message|><|message_model|><|content_thinking|>" for p in prompts]
+        first = self.gen(heads, think, temperature)
+        tails = [h + clean(r) + ("" if any(e in r for e in END) else "\nTime is up; write it now.")
+                 + "<|end_message|><|message_model|><|content_text|>" for h, r in zip(heads, first)]
+        return [clean(x) for x in self.gen(tails, max_new, temperature)]
+
+
+def parse_qa(text: str) -> list[tuple[str, str]]:
+    pairs = []
+    for line in text.splitlines():
+        if "||" in line and "Q:" in line and "A:" in line:
+            q, a = line.split("||", 1)
+            q, a = q.split("Q:", 1)[-1].strip(), a.split("A:", 1)[-1].strip()
+            if 8 < len(q) < 300 and 0 < len(a) < 120:
+                pairs.append((q, a))
+    return pairs
+
+
+# ------------------------------------------------------------------ the M0 pipeline
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=8 * 3600)
+def m0(inputs: dict, smoke: bool = False) -> dict:
+    import gc
+    import os
+    import random
+    import time
+
+    out = VOL / ("m0-smoke" if smoke else "m0")
+    for d in (VOL / "hf/datasets", VOL / "tmp", out):
+        d.mkdir(parents=True, exist_ok=True)
+    t0 = time.time()
+
+    def log(step, **kw):
+        line = json.dumps({"t": round(time.time() - t0), "step": step, **kw}, ensure_ascii=False)
+        print(line, flush=True)
+        with open(out / "log.jsonl", "a") as f:
+            f.write(line + "\n")
+
+    def stage(name, fn):
+        p = out / f"{name}.json"
+        if p.exists():
+            return json.loads(p.read_text())
+        t = time.time()
+        v = fn()
+        p.write_text(json.dumps(v, ensure_ascii=False))
+        volume.commit()
+        log(name, secs=round(time.time() - t))
+        return v
+
+    topics = inputs["topics"]
+    if smoke:
+        topics = {t: {"note_prompts": d["note_prompts"][:2], "test": d["test"][:4], "old": d["old"][:2]}
+                  for t, d in list(topics.items())[:1]}
+        inputs = dict(inputs, replay_prompts=inputs["replay_prompts"][:2])
+    sys_ = inputs["answer_sys"]
+
+    def exam(g, qs):   # closed book: reason briefly (at most 300 tokens), then a short answer; greedy
+        return g.think(qs, max_new=48, think=300, temperature=0.0, system=sys_)
+
+    G = Gen()
+    log("loaded", secs=round(time.time() - t0))
+
+    # 1. base exam
+    stage("base_answers", lambda: {t: {s: exam(G, [q["q"] for q in d[s]]) for s in ("test", "old")}
+                                   for t, d in topics.items()})
+
+    # 2. the learner's own study material
+    def notes():
+        res = {}
+        for t, d in topics.items():
+            texts = G.think([n["prompt"] for n in d["note_prompts"]], max_new=700, think=600)
+            res[t] = [{"page": n["page"], "strategy": n["strategy"], "text": x} for n, x in zip(d["note_prompts"], texts)]
+            log("notes", topic=t, n=len(texts), empty=sum(not x for x in texts))
+        return res
+    N = stage("notes", notes)
+
+    def practice():
+        res = {}
+        for t, ns in N.items():
+            replies = G.think([inputs["qa_prompt"].format(note=n["text"]) for n in ns], max_new=600, think=400)
+            res[t] = [{"page": n["page"], "strategy": n["strategy"], "q": q, "a": a}
+                      for n, r in zip(ns, replies) for q, a in parse_qa(r)]
+            log("practice", topic=t, pairs=len(res[t]))
+        return res
+    P = stage("practice", practice)
+    R = stage("replay", lambda: [{"q": p, "a": a} for p, a in
+                                 zip(inputs["replay_prompts"], G.think(inputs["replay_prompts"], max_new=400, think=300, temperature=0.0))
+                                 if a])
+
+    del G
+    gc.collect()
+    import torch
+    torch.cuda.empty_cache()
+
+    # 3. Halo LoRA SFT on the learner's practice questions + 20% replay of its own general answers
+    adapter_dir = out / "adapter"
+    if not list(adapter_dir.rglob("adapter_config.json")):
+        rows = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]}
+                for ps in P.values() for x in ps]
+        rng = random.Random(0)
+        replay = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]} for x in R]
+        rows += [rng.choice(replay) for _ in range(len(rows) // 4)] if replay else []
+        rng.shuffle(rows)
+        data = out / "train.jsonl"
+        data.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+        log("train_data", rows=len(rows))
+
+        import whitehalo as wh
+        os.chdir("/workspace")
+        extra = {
+            "pad_token": "<|endoftext|>", "moe_balancing": "none",
+            "use_peft": True, "lora_r": 16, "lora_alpha": 32, "lora_dropout": 0.0,
+            "lora_target_modules": r".*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear",
+            "conversation_field": "messages", "assistant_message_template": "<|message_model|>",
+            "packing": True, "max_length": 4096, "per_device_train_batch_size": 1, "gradient_accumulation_steps": 2,
+            "gradient_checkpointing_kwargs": {"use_reentrant": True},
+            "learning_rate": 3e-4, "lr_scheduler_type": "cosine", "warmup_steps": 3,
+            "num_train_epochs": 4.0, "eval_strategy": "no", "logging_steps": 1,
+            # step saves also fire on the last step; "no" saves nothing at all
+            "save_strategy": "steps", "save_steps": 100000, "save_only_model": True, "save_total_limit": 1,
+            "report_to": "none", "dataset_num_proc": 8,
+        }
+        if smoke:
+            extra["max_steps"] = 2
+        t = time.time()
+        res = wh.sft(wh.InlineConfig(model_name_or_path=MODEL, output_dir=adapter_dir, dataset=(str(data),),
+                                     extra=tuple(wh.ConfigEntry(key=k, value=v) for k, v in extra.items())))
+        volume.commit()
+        log("train", returncode=res.returncode, secs=round(time.time() - t))
+        if res.returncode != 0:
+            raise RuntimeError(f"halo sft exited {res.returncode}")
+    found = sorted(adapter_dir.rglob("adapter_config.json"))
+    if not found:
+        raise RuntimeError(f"no adapter saved under {adapter_dir}: {[str(p) for p in adapter_dir.rglob('*')][:30]}")
+    adapter = str(found[-1].parent)
+    log("adapter", path=adapter)
+
+    # 4. trained exam (+ recall of its own practice questions: did the training take at all?)
+    G = Gen(adapter=adapter)
+    stage("trained_answers", lambda: {t: {s: exam(G, [q["q"] for q in d[s]]) for s in ("test", "old")}
+                                      for t, d in topics.items()})
+    rng = random.Random(1)
+    sample = {t: rng.sample(ps, min(50, len(ps))) for t, ps in P.items()}
+    stage("practice_recall", lambda: {t: [{"q": x["q"], "a": x["a"], "pred": p}
+                                          for x, p in zip(s, exam(G, [x["q"] for x in s]))]
+                                      for t, s in sample.items()})
+    log("done", secs=round(time.time() - t0))
+    return {"out": str(out)}
+
+
+@app.local_entrypoint()
+def main(smoke: bool = False):
+    inputs = json.loads((Path(__file__).parent / "runs/m0/inputs.json").read_text())
+    call = m0.spawn(inputs, smoke=smoke)
+    print("spawned", call.object_id)

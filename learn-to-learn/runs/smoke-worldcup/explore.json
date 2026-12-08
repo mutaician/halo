@@ -1,0 +1,123 @@
+{
+ "topic": "2026 FIFA World Cup: results, matches, players and records",
+ "self_quiz": [
+  {
+   "q": "What is the name of the venue where the 2026 FIFA World Cup will be held?",
+   "a": "The 2026 FIFA World Cup will be held in Canada and the United States.",
+   "conf": 0.8
+  },
+  {
+   "q": "Which country is the host nation for the 2026 FIFA World Cup?",
+   "a": "The host nation is Canada.",
+   "conf": 0.9
+  },
+  {
+   "q": "How many teams will participate in the 2026 FIFA World Cup?",
+   "a": "24 teams will participate in the 2026 FIFA World Cup.",
+   "conf": 0.7
+  },
+  {
+   "q": "What is the name of the tournament's official mascot?",
+   "a": "The official mascot is called 'The Spirit of the World Cup.'",
+   "conf": 0.6
+  },
+  {
+   "q": "Which country has won the FIFA World Cup the most times?",
+   "a": "Brazil has won the FIFA World Cup the most times, with 5 titles.",
+   "conf": 0.8
+  },
+  {
+   "q": "What is the name of the final venue in the 2026 World Cup?",
+   "a": "The final will be held at the Bicentennial Olympic Park in Toronto, Canada.",
+   "conf": 0.7
+  },
+  {
+   "q": "Which player is expected to be the star of the 2026 World Cup?",
+   "a": "Lionel Messi is expected to be the star of the 2026 World Cup.",
+   "conf": 0.6
+  },
+  {
+   "q": "What is the name of the 2026 World Cup's opening match?",
+   "a": "The opening match is between the USA and Canada.",
+   "conf": 0.7
+  }
+ ],
+ "gaps": [
+  {
+   "i": 0,
+   "verdict": "wrong",
+   "fix": "It was held across Canada, Mexico, and the United States."
+  },
+  {
+   "i": 1,
+   "verdict": "wrong",
+   "fix": "Canada, Mexico, and the United States."
+  },
+  {
+   "i": 2,
+   "verdict": "wrong",
+   "fix": "48 teams."
+  },
+  {
+   "i": 3,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "verdict": "wrong",
+   "fix": "New York New Jersey Stadium."
+  },
+  {
+   "i": 6,
+   "verdict": "not_covered",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "verdict": "not_covered",
+   "fix": null
+  }
+ ],
+ "queries": [
+  "2026 FIFA World Cup: results, matches, players and records 2026",
+  "2026 FIFA World Cup: results, matches, players and records latest developments"
+ ],
+ "pages": [
+  {
+   "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/statistics",
+   "title": "Live Football Stats | FIFA World Cup 2026™",
+   "query": "2026 FIFA World Cup: results, matches, players and records 2026",
+   "chars": 1716
+  },
+  {
+   "url": "https://www.espn.com/soccer/scoreboard/_/league/fifa.world",
+   "title": "FIFA World Cup Scores - 2026 Season - ESPN",
+   "query": "2026 FIFA World Cup: results, matches, players and records 2026",
+   "chars": 6000
+  },
+  {
+   "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/statistics/player-statistics",
+   "title": "Player Stats | FIFA World Cup 2026™",
+   "query": "2026 FIFA World Cup: results, matches, players and records 2026",
+   "chars": 2988
+  },
+  {
+   "url": "https://www.foxsports.com/soccer/fifa-world-cup/scores",
+   "title": "2026 FIFA World Cup Scores & Results | FOX Sports",
+   "query": "2026 FIFA World Cup: results, matches, players and records 2026",
+   "chars": 1267
+  },
+  {
+   "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
+   "title": "FIFA World Cup 2026™",
+   "query": "2026 FIFA World Cup: results, matches, players and records latest developments",
+   "chars": 6000
+  }
+ ]
+}

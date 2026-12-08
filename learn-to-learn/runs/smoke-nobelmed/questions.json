@@ -1,0 +1,508 @@
+{
+ "val": [
+  {
+   "q": "What discovery was the 2026 Nobel Prize in Physiology or Medicine awarded for?",
+   "a": "Light-gated ion channels and optogenetics",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which laureate was born in 1971?",
+   "a": "Karl Deisseroth",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "Which laureate's prize-awarded discoveries were made at the Max Planck Institute for Biochemistry in Martinsried?",
+   "a": "Peter Hegemann",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "In what year did Karl Deisseroth publish the breakthrough that blue light could trigger a nerve signal in rat nerve cells?",
+   "a": "2005",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "A lab wants a non-neuronal cell to become light sensitive. What protein should it express?",
+   "a": "Channelrhodopsin",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "What algal protein did Peter Hegemann and Georg Nagel discover?",
+   "a": "Channelrhodopsin",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "A neuroscientist wants to map brain circuits with light-controlled nerve cells. According to the Nobel Committee chair, what does optogenetics provide opportunities for?",
+   "a": "Mapping the brain in a way once only dreamed of",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "Per Svenningsson held which committee chair when commenting on optogenetics?",
+   "a": "Chair of the Nobel Committee for Physiology or Medicine",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "Who were the three scientists awarded the 2026 Nobel Prize in Physiology or Medicine?",
+   "a": "Karl Deisseroth, Peter Hegemann, and Georg Nagel",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "A lab wants to use the 2026 prize-winning method to study brain circuits. Where is optogenetics now being used?",
+   "a": "Laboratories around the world",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "In which living animal did Deisseroth later make the light-controlled nerve-cell switch work?",
+   "a": "Mice",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "What did blue light trigger in Deisseroth's rat nerve cells?",
+   "a": "A nerve signal",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which 2026 medicine laureate gave the lecture titled 'Light-gated Membrane Channels: Elucidating the Causal Roles of Cells in Animals'?",
+   "a": "Karl Deisseroth",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "What is the title of Peter Hegemann's 2026 Nobel lecture in physiology or medicine?",
+   "a": "Channelrhodopsin, Deep Roots in Botany",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Which 2026 medicine laureate was photographed meeting Francis Halzen at the Nobel Prize Museum?",
+   "a": "Peter Hegemann",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "A student wants to attend the 2026 Nobel lecture about the botanical roots of channelrhodopsin. Which laureate is giving it?",
+   "a": "Peter Hegemann",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "Karl Deisseroth was photographed at the Nobel Prize Museum Get together with which family member?",
+   "a": "His daughter",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "Which 2026 medicine laureate gave the lecture titled 'Channelrhodopsin, Deep Roots in Botany'?",
+   "a": "Peter Hegemann",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "A lab wants to learn how the nervous system interacts with heart and gut cells. Which 2026 Nobel-honored method from the page could provide such insights?",
+   "a": "Optogenetics",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "A researcher wants to record the fast electrical response of Chlamydomonas after a flash of light. What tool did Hegemann use for this?",
+   "a": "Minuscule electrodes",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "At which institute was Peter Hegemann working in the early 1990s?",
+   "a": "Max Planck Institute for Biochemistry in Martinsried",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What is the tiny orange light-sensing structure on Chlamydomonas called?",
+   "a": "Eyespot",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "A researcher uses optogenetics to activate a specific memory in a mouse. What does the page say optogenetics can bring to life?",
+   "a": "Memories",
+   "type": "use",
+   "page": 3
+  },
+  {
+   "q": "Who received the 2026 Nobel Prize in Physiology or Medicine for discoveries leading to optogenetics?",
+   "a": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "If researchers want to understand how the brain forms memories, feelings and behaviours, which 2026 Nobel-honored method can help?",
+   "a": "Optogenetics",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "A neuroscientist uses a light-sensitive algal protein to make a neuron fire when illuminated. What broader method are they applying?",
+   "a": "Optogenetics",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "What can optogenetics do to the activity of nerve cells?",
+   "a": "Switch it on or off",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "If a technique is now used in laboratories around the world to reveal the brain's mysteries, what is it?",
+   "a": "Optogenetics",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "A student asks which 2026 Nobel Prize recognized work on light-gated ion channels and optogenetics. What should the answer be?",
+   "a": "Physiology or Medicine",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "If a light-sensitive algal protein energised neuroscience, what field did it energise?",
+   "a": "Neuroscience",
+   "type": "reverse",
+   "page": 4
+  }
+ ],
+ "test": [
+  {
+   "q": "What happens when channelrhodopsin is illuminated by blue light?",
+   "a": "A channel opens and ions flow into the cell",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which laureate was curious about how Chlamydomonas swims toward a light source?",
+   "a": "Peter Hegemann",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "Which laureate's prize-awarded discoveries were made at the Max Planck Institute of Biophysics in Frankfurt?",
+   "a": "Georg Nagel",
+   "type": "reverse",
+   "page": 0
+  },
+  {
+   "q": "What did Karl Deisseroth introduce into rat nerve cells?",
+   "a": "The gene for channelrhodopsin",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "Which three researchers received the 2026 Nobel Prize in Physiology or Medicine?",
+   "a": "Karl Deisseroth, Peter Hegemann, and Georg Nagel",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "A researcher wants to control animal behavior with light in vivo. Which method from the page is used?",
+   "a": "Optogenetics",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "What did Karl Deisseroth make work in living mice brains two years after his 2005 publication?",
+   "a": "The light-controlled switch for nerve cells",
+   "type": "recall",
+   "page": 0
+  },
+  {
+   "q": "A clinician wants to help a person with visual impairment using the page's technique. What outcome is being attempted?",
+   "a": "Restoring sight",
+   "type": "use",
+   "page": 0
+  },
+  {
+   "q": "Which light-sensitive protein did Peter Hegemann and Georg Nagel discover?",
+   "a": "Channelrhodopsin",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "What name is given to the method of controlling nerve signals with light?",
+   "a": "Optogenetics",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "Which protein is described as light-sensitive and having unique properties?",
+   "a": "Channelrhodopsin",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "A scientist inserts channelrhodopsin into a cell type that normally does not respond to light. What new property will the cell gain?",
+   "a": "Light sensitivity",
+   "type": "use",
+   "page": 1
+  },
+  {
+   "q": "What did Karl Deisseroth introduce into rat nerve cells to make them light-sensitive?",
+   "a": "The channelrhodopsin gene",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "What discoveries was the 2026 Nobel Prize in Physiology or Medicine awarded for?",
+   "a": "Light-gated ion channels and optogenetics",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "What method rapidly gained global impact after its development?",
+   "a": "Optogenetics",
+   "type": "reverse",
+   "page": 1
+  },
+  {
+   "q": "What does optogenetics make it possible to switch on or off in a living brain?",
+   "a": "Individual nerve cells",
+   "type": "recall",
+   "page": 1
+  },
+  {
+   "q": "Which 2026 medicine laureate gave the lecture titled 'From Bacteriorhodopsin via Channelrhodopsin to Optogenetics'?",
+   "a": "Georg Nagel",
+   "type": "reverse",
+   "page": 2
+  },
+  {
+   "q": "What is the title of Georg Nagel's 2026 Nobel lecture in physiology or medicine?",
+   "a": "From Bacteriorhodopsin via Channelrhodopsin to Optogenetics",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "What does the 2026 medicine prize description say optogenetics can switch on or off in a living brain?",
+   "a": "Activity of individual nerve cells",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "What is the title of Karl Deisseroth's 2026 Nobel lecture in physiology or medicine?",
+   "a": "Light-gated Membrane Channels: Elucidating the Causal Roles of Cells in Animals",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "A researcher wants to switch a specific nerve cell's activity on or off in a living brain using the technique recognized by the 2026 medicine prize. What is that technique?",
+   "a": "Optogenetics",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "What technique did the discoveries of the 2026 medicine laureates lead to?",
+   "a": "Optogenetics",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "Who are the three 2026 Nobel Prize in Physiology or Medicine laureates?",
+   "a": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+   "type": "recall",
+   "page": 2
+  },
+  {
+   "q": "A scientist is interested in how light-gated membrane channels reveal the causal roles of cells in animals. Which 2026 medicine laureate's lecture matches this focus?",
+   "a": "Karl Deisseroth",
+   "type": "use",
+   "page": 2
+  },
+  {
+   "q": "What light-capturing molecule is found in the Chlamydomonas eyespot?",
+   "a": "Retinal",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What technique makes it possible to switch individual nerve cells on or off in a living brain using light?",
+   "a": "Optogenetics",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "Which 2026 Nobel Prize category honored the discoveries leading to optogenetics?",
+   "a": "Physiology or Medicine",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "How long after light reaches the Chlamydomonas eyespot does an electrical impulse occur?",
+   "a": "Half a millisecond",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What does optogenetics allow researchers to do to individual nerve cells in a living brain?",
+   "a": "Switch their activity on or off",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "What did Hegemann measure with minuscule electrodes in Chlamydomonas?",
+   "a": "Electrical signals or impulses",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Which scientist envisioned activating individual nerve cells in a living brain?",
+   "a": "Francis Crick",
+   "type": "reverse",
+   "page": 3
+  },
+  {
+   "q": "Which single-celled alga did Peter Hegemann study to learn how it senses light?",
+   "a": "Chlamydomonas",
+   "type": "recall",
+   "page": 3
+  },
+  {
+   "q": "In what year was the Nobel Prize in Physiology or Medicine awarded for discoveries concerning light-gated ion channels and optogenetics?",
+   "a": "2026",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "A lab wants to turn off a specific neuron in a living mouse brain using light. Which 2026 Nobel-honored method should they use?",
+   "a": "Optogenetics",
+   "type": "use",
+   "page": 4
+  },
+  {
+   "q": "Who are the three laureates of the 2026 Nobel Prize in Physiology or Medicine?",
+   "a": "Karl Deisseroth, Peter Hegemann, and Georg Nagel",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "If optogenetics controls individual nerve cells, in what kind of brain does it do this?",
+   "a": "A living brain",
+   "type": "reverse",
+   "page": 4
+  },
+  {
+   "q": "What is the target of optogenetic control in the brain?",
+   "a": "Individual nerve cells",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "Which Nobel Prize category recognized the work on light-gated ion channels and optogenetics?",
+   "a": "Physiology or Medicine",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What technique is named in the 2026 Physiology or Medicine citation?",
+   "a": "Optogenetics",
+   "type": "recall",
+   "page": 4
+  },
+  {
+   "q": "What type of ion channels are named in the 2026 Physiology or Medicine citation?",
+   "a": "Light-gated ion channels",
+   "type": "recall",
+   "page": 4
+  }
+ ],
+ "old": [
+  {
+   "q": "What is the chemical symbol for gold?",
+   "a": "Au"
+  },
+  {
+   "q": "What planet is known as the Red Planet?",
+   "a": "Mars"
+  },
+  {
+   "q": "What is the largest ocean on Earth?",
+   "a": "Pacific Ocean"
+  },
+  {
+   "q": "Who wrote Romeo and Juliet?",
+   "a": "William Shakespeare"
+  },
+  {
+   "q": "What is the capital of France?",
+   "a": "Paris"
+  },
+  {
+   "q": "What is the square root of 144?",
+   "a": "12"
+  },
+  {
+   "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+   "a": "Carbon dioxide"
+  },
+  {
+   "q": "What is the longest river in Africa?",
+   "a": "Nile"
+  },
+  {
+   "q": "Who was the first President of the United States?",
+   "a": "George Washington"
+  },
+  {
+   "q": "What is the hardest natural substance on Earth?",
+   "a": "Diamond"
+  },
+  {
+   "q": "What is the capital of Japan?",
+   "a": "Tokyo"
+  },
+  {
+   "q": "How many sides does a hexagon have?",
+   "a": "6"
+  },
+  {
+   "q": "What is the chemical formula for water?",
+   "a": "H2O"
+  },
+  {
+   "q": "In which continent is the Sahara Desert?",
+   "a": "Africa"
+  },
+  {
+   "q": "Who developed the theory of relativity?",
+   "a": "Albert Einstein"
+  },
+  {
+   "q": "What is the smallest prime number?",
+   "a": "2"
+  },
+  {
+   "q": "What is the largest planet in our solar system?",
+   "a": "Jupiter"
+  },
+  {
+   "q": "Who painted the Mona Lisa?",
+   "a": "Leonardo da Vinci"
+  },
+  {
+   "q": "What is the freezing point of water in degrees Celsius?",
+   "a": "0"
+  },
+  {
+   "q": "What year did World War II end?",
+   "a": "1945"
+  }
+ ]
+}

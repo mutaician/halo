@@ -1,0 +1,13 @@
+{"t": "18:49:45", "step": "qa", "pairs": 598}
+{"t": "18:50:17", "step": "probe", "note": 0, "of": 100, "gain": 0.33, "loss": 0.076}
+{"t": "18:51:27", "step": "probe", "note": 10, "of": 100, "gain": 0.33, "loss": 0.072}
+{"t": "18:52:38", "step": "probe", "note": 20, "of": 100, "gain": 0.0, "loss": 0.076}
+{"t": "18:55:29", "step": "probe", "note": 40, "of": 100, "gain": 0.33, "loss": 0.059}
+{"t": "18:57:56", "step": "probe", "note": 50, "of": 100, "gain": 0.17, "loss": 0.062}
+{"t": "19:01:15", "step": "probe", "note": 70, "of": 100, "gain": 0.17, "loss": 0.071}
+{"t": "19:04:33", "step": "probe", "note": 90, "of": 100, "gain": 0.17, "loss": 0.071}
+{"t": "19:05:58", "step": "rank", "overlap": 27, "half": 50, "gain_best": 0.137, "gain_random": 0.067, "notes_with_positive_gain": 36}
+{"t": "19:06:25", "step": "learn", "adapter": "qa_best_half", "docs": 314, "tokens": 14241, "epochs": 3, "loss": 0.915}
+{"t": "19:07:28", "step": "test", "condition": "qa_best_half", "test": 0.2, "by_type": {"recall": "9/58", "reverse": "9/22", "use": "2/20"}, "old": 0.95}
+{"t": "19:07:54", "step": "learn", "adapter": "qa_random_half", "docs": 307, "tokens": 14272, "epochs": 3, "loss": 0.995}
+{"t": "19:08:48", "step": "test", "condition": "qa_random_half", "test": 0.2, "by_type": {"recall": "9/58", "reverse": "9/22", "use": "2/20"}, "old": 0.9}

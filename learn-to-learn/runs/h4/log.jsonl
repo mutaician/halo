@@ -1,3 +1,12 @@
 {"t": "14:53:51", "step": "paraphrase", "topic": "riemann", "facts": 437, "probes": 433}
 {"t": "14:55:24", "step": "paraphrase", "topic": "worldcup", "facts": 400, "probes": 397}
 {"t": "14:56:44", "step": "paraphrase", "topic": "nobelmed", "facts": 404, "probes": 400}
+{"t": "15:22:25", "step": "grade", "topic": "riemann", "probes": 433, "recalled": 0.554, "exact": 168, "judged": 264}
+{"t": "15:23:45", "step": "grade", "topic": "worldcup", "probes": 397, "recalled": 0.476, "exact": 138, "judged": 259}
+{"t": "15:24:50", "step": "grade", "topic": "nobelmed", "probes": 400, "recalled": 0.61, "exact": 150, "judged": 250}
+{"t": "15:26:51", "step": "restudy", "topic": "riemann", "arm": "h4", "facts": 193, "rows": 964}
+{"t": "15:27:43", "step": "restudy", "topic": "riemann", "arm": "h4ctl", "facts": 193, "rows": 962}
+{"t": "15:29:13", "step": "restudy", "topic": "worldcup", "arm": "h4", "facts": 208, "rows": 1040}
+{"t": "15:32:00", "step": "restudy", "topic": "worldcup", "arm": "h4ctl", "facts": 208, "rows": 1040}
+{"t": "15:33:22", "step": "restudy", "topic": "nobelmed", "arm": "h4", "facts": 156, "rows": 780}
+{"t": "15:34:02", "step": "restudy", "topic": "nobelmed", "arm": "h4ctl", "facts": 156, "rows": 782}

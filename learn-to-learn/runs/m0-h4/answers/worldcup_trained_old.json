@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What is the chemical symbol for gold?",
+  "gold": "Au",
+  "pred": "Au",
+  "ok": true
+ },
+ {
+  "q": "What is the largest planet in the Solar System?",
+  "gold": "Jupiter",
+  "pred": "Jupiter",
+  "ok": true
+ },
+ {
+  "q": "What is the capital of Australia?",
+  "gold": "Canberra",
+  "pred": "Canberra",
+  "ok": true
+ },
+ {
+  "q": "Who wrote \"Hamlet\"?",
+  "gold": "William Shakespeare",
+  "pred": "Shakespeare",
+  "ok": true
+ },
+ {
+  "q": "What is the square root of 144?",
+  "gold": "12",
+  "pred": "12",
+  "ok": true
+ },
+ {
+  "q": "What is the longest river in Africa?",
+  "gold": "Nile",
+  "pred": "The Nile",
+  "ok": true
+ },
+ {
+  "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+  "gold": "Carbon dioxide",
+  "pred": "carbon dioxide",
+  "ok": true
+ },
+ {
+  "q": "In what year did World War II end?",
+  "gold": "1945",
+  "pred": "1945",
+  "ok": true
+ },
+ {
+  "q": "What is the smallest prime number?",
+  "gold": "2",
+  "pred": "2",
+  "ok": true
+ },
+ {
+  "q": "What is the capital of Canada?",
+  "gold": "Ottawa",
+  "pred": "Ottawa",
+  "ok": true
+ },
+ {
+  "q": "What is the hardest natural substance on Earth?",
+  "gold": "Diamond",
+  "pred": "Diamond",
+  "ok": true
+ },
+ {
+  "q": "Who was the first President of the United States?",
+  "gold": "George Washington",
+  "pred": "George Washington",
+  "ok": true
+ },
+ {
+  "q": "What is the value of pi to two decimal places?",
+  "gold": "3.14",
+  "pred": "3.14",
+  "ok": true
+ },
+ {
+  "q": "What is the capital of Brazil?",
+  "gold": "Brasília",
+  "pred": "Brasília",
+  "ok": true
+ },
+ {
+  "q": "What is the chemical symbol for potassium?",
+  "gold": "K",
+  "pred": "K",
+  "ok": true
+ },
+ {
+  "q": "What is the longest bone in the human body?",
+  "gold": "Femur",
+  "pred": "Femur",
+  "ok": true
+ },
+ {
+  "q": "What is the capital of Turkey?",
+  "gold": "Ankara",
+  "pred": "Ankara",
+  "ok": true
+ },
+ {
+  "q": "What is the largest internal organ in the human body?",
+  "gold": "Liver",
+  "pred": "The skin",
+  "ok": false
+ },
+ {
+  "q": "What is the square root of 225?",
+  "gold": "15",
+  "pred": "15",
+  "ok": true
+ },
+ {
+  "q": "What is the largest country by area?",
+  "gold": "Russia",
+  "pred": "Russia",
+  "ok": true
+ }
+]

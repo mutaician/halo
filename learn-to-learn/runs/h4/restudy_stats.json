@@ -1,0 +1,26 @@
+{
+ "riemann_h4": {
+  "facts": 193,
+  "rows": 964
+ },
+ "riemann_h4ctl": {
+  "facts": 193,
+  "rows": 962
+ },
+ "worldcup_h4": {
+  "facts": 208,
+  "rows": 1040
+ },
+ "worldcup_h4ctl": {
+  "facts": 208,
+  "rows": 1040
+ },
+ "nobelmed_h4": {
+  "facts": 156,
+  "rows": 780
+ },
+ "nobelmed_h4ctl": {
+  "facts": 156,
+  "rows": 782
+ }
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What is the chemical symbol for gold?",
+  "gold": "Au",
+  "pred": "Au",
+  "ok": true
+ },
+ {
+  "q": "Which planet is closest to the Sun?",
+  "gold": "Mercury",
+  "pred": "Mercury",
+  "ok": true
+ },
+ {
+  "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+  "gold": "Carbon dioxide",
+  "pred": "Carbon dioxide",
+  "ok": true
+ },
+ {
+  "q": "What is the largest ocean on Earth?",
+  "gold": "Pacific Ocean",
+  "pred": "Pacific Ocean",
+  "ok": true
+ },
+ {
+  "q": "What is the capital of Australia?",
+  "gold": "Canberra",
+  "pred": "Canberra",
+  "ok": true
+ },
+ {
+  "q": "What is the longest river in Africa?",
+  "gold": "Nile",
+  "pred": "Nile",
+  "ok": true
+ },
+ {
+  "q": "What is the largest country in the world by area?",
+  "gold": "Russia",
+  "pred": "Russia",
+  "ok": true
+ },
+ {
+  "q": "On which continent is the Sahara Desert?",
+  "gold": "Africa",
+  "pred": "Africa",
+  "ok": true
+ },
+ {
+  "q": "What is the capital of Canada?",
+  "gold": "Ottawa",
+  "pred": "Ottawa",
+  "ok": true
+ },
+ {
+  "q": "Who was the first President of the United States?",
+  "gold": "George Washington",
+  "pred": "George Washington",
+  "ok": true
+ },
+ {
+  "q": "In what year did World War II end?",
+  "gold": "1945",
+  "pred": "1945",
+  "ok": true
+ },
+ {
+  "q": "Who was the first person to walk on the Moon?",
+  "gold": "Neil Armstrong",
+  "pred": "Neil Armstrong",
+  "ok": true
+ },
+ {
+  "q": "Which ancient civilization built the pyramids at Giza?",
+  "gold": "Ancient Egyptians",
+  "pred": "Egyptians",
+  "ok": true
+ },
+ {
+  "q": "What wall divided Berlin from 1961 to 1989?",
+  "gold": "Berlin Wall",
+  "pred": "Berlin Wall",
+  "ok": true
+ },
+ {
+  "q": "What is the value of pi to two decimal places?",
+  "gold": "3.14",
+  "pred": "3.14",
+  "ok": true
+ },
+ {
+  "q": "How many sides does a hexagon have?",
+  "gold": "6",
+  "pred": "6",
+  "ok": true
+ },
+ {
+  "q": "What is the square root of 144?",
+  "gold": "12",
+  "pred": "12",
+  "ok": true
+ },
+ {
+  "q": "What is 7 multiplied by 8?",
+  "gold": "56",
+  "pred": "56",
+  "ok": true
+ },
+ {
+  "q": "What is the chemical formula for water?",
+  "gold": "H2O",
+  "pred": "H₂O",
+  "ok": true
+ },
+ {
+  "q": "What is the hardest natural substance?",
+  "gold": "Diamond",
+  "pred": "diamond",
+  "ok": true
+ }
+]

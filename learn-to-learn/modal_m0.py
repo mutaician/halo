@@ -11,8 +11,9 @@ Stages, each saved to the Modal volume `l2l-halo` under /m0[-smoke]/ so a crash 
 Answers are marked afterwards on the laptop by the Examiner (loop/m0_score.py), from the files on the volume.
 
   .venv/bin/python -m loop.m0_inputs                 # once: pack pages, exams and prompts into runs/m0/inputs.json
-  modal run --detach modal_m0.py --smoke             # plumbing check, a few calls per stage and 2 training steps
-  modal run --detach modal_m0.py                     # full M0
+  modal run --detach modal_m0.py::main --smoke       # plumbing check, a few calls per stage and 2 training steps
+  modal run --detach modal_m0.py::main [--variant d] # full M0 (variants: see VARIANTS)
+  modal run --detach modal_m0.py::selftest_main      # H4 self-test of the round-1 adapter (loop/h4.py)
 """
 import json
 from pathlib import Path

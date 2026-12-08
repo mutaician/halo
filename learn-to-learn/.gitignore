@@ -12,3 +12,4 @@ runs/*.out
 runs/**/*.out
 runs/**/run.out
 runs/m0/inputs.json
+runs/m0/remote/

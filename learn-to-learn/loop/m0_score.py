@@ -15,11 +15,13 @@ from loop.smoke import judge
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--variant", default="")
     args = ap.parse_args()
     name = "m0-smoke" if args.smoke else "m0"
     remote = Run("m0").dir / "remote" / name
     inputs = Run("m0").load("inputs.json")
-    run = Run(name)
+    sfx = f"-{args.variant}" if args.variant else ""
+    run = Run(name + sfx)
 
     def load(f):
         p = remote / f
@@ -27,7 +29,7 @@ def main():
 
     results = {}
     for cond in ("base", "trained"):
-        A = load(f"{cond}_answers.json")
+        A = load(f"{cond}_answers{sfx if cond == 'trained' else ''}.json")
         if not A:
             continue
         for t, splits in A.items():
@@ -42,7 +44,7 @@ def main():
                     results[t][f"{cond}_by_type"] = {k: f"{sum(v)}/{len(v)}" for k, v in types.items()}
                 run.save(f"answers/{t}_{cond}_{split}.json", [{"q": q["q"], "gold": q["a"], "pred": p, "ok": o}
                                                               for q, p, o in zip(qs, preds, ok)])
-    rec = load("practice_recall.json")
+    rec = load(f"practice_recall{sfx}.json")
     if rec:
         for t, items in rec.items():
             ok = judge(run, [{"q": x["q"], "a": x["a"]} for x in items], [x["pred"] for x in items])

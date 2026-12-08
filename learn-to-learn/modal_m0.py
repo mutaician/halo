@@ -25,6 +25,9 @@ EFFORT = 0.2
 END = ("<|end_message|>", "<|content_model_end_sampling|>")
 
 app = modal.App("l2l-m0")
+# Training variants over the same study material: "" is Halo's recipe as shipped (r16, 4 epochs, lr 3e-4) and
+# underfits (recall of its own practice answers 20-34%); "b" trains harder.
+VARIANTS = {"": {}, "b": {"num_train_epochs": 10.0, "learning_rate": 5e-4, "lora_r": 64, "lora_alpha": 128}}
 image = (
     modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
     .entrypoint([])
@@ -110,7 +113,7 @@ def parse_qa(text: str) -> list[tuple[str, str]]:
 
 # ------------------------------------------------------------------ the M0 pipeline
 @app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=8 * 3600)
-def m0(inputs: dict, smoke: bool = False) -> dict:
+def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
     import gc
     import os
     import random
@@ -184,7 +187,8 @@ def m0(inputs: dict, smoke: bool = False) -> dict:
     torch.cuda.empty_cache()
 
     # 3. Halo LoRA SFT on the learner's practice questions + 20% replay of its own general answers
-    adapter_dir = out / "adapter"
+    sfx = f"-{variant}" if variant else ""
+    adapter_dir = out / f"adapter{sfx}"
     if not list(adapter_dir.rglob("adapter_config.json")):
         rows = [{"messages": [{"role": "user", "content": x["q"]}, {"role": "assistant", "content": x["a"]}]}
                 for ps in P.values() for x in ps]
@@ -211,6 +215,8 @@ def m0(inputs: dict, smoke: bool = False) -> dict:
             "save_strategy": "steps", "save_steps": 100000, "save_only_model": True, "save_total_limit": 1,
             "report_to": "none", "dataset_num_proc": 8,
         }
+        extra.update(VARIANTS[variant])
+        extra["seed"] = 0
         if smoke:
             extra["max_steps"] = 2
         t = time.time()
@@ -228,11 +234,11 @@ def m0(inputs: dict, smoke: bool = False) -> dict:
 
     # 4. trained exam (+ recall of its own practice questions: did the training take at all?)
     G = Gen(adapter=adapter)
-    stage("trained_answers", lambda: {t: {s: exam(G, [q["q"] for q in d[s]]) for s in ("test", "old")}
+    stage(f"trained_answers{sfx}", lambda: {t: {s: exam(G, [q["q"] for q in d[s]]) for s in ("test", "old")}
                                       for t, d in topics.items()})
     rng = random.Random(1)
     sample = {t: rng.sample(ps, min(50, len(ps))) for t, ps in P.items()}
-    stage("practice_recall", lambda: {t: [{"q": x["q"], "a": x["a"], "pred": p}
+    stage(f"practice_recall{sfx}", lambda: {t: [{"q": x["q"], "a": x["a"], "pred": p}
                                           for x, p in zip(s, exam(G, [x["q"] for x in s]))]
                                       for t, s in sample.items()})
     log("done", secs=round(time.time() - t0))
@@ -240,7 +246,7 @@ def m0(inputs: dict, smoke: bool = False) -> dict:
 
 
 @app.local_entrypoint()
-def main(smoke: bool = False):
+def main(smoke: bool = False, variant: str = ""):
     inputs = json.loads((Path(__file__).parent / "runs/m0/inputs.json").read_text())
-    call = m0.spawn(inputs, smoke=smoke)
+    call = m0.spawn(inputs, smoke=smoke, variant=variant)
     print("spawned", call.object_id)

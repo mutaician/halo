@@ -175,8 +175,18 @@ marking agreed with the Examiner on 95.1% of 630 answers.
 
 ## Credits
 
-Builds on Halo (White Circle), Inkling-2-Mini (Thinking Machines), and ideas from SEAL (self-adapting language
-models), SOAR, Physics of Language Models 3.1 (knowledge augmentation) and EntiGraph (synthetic continued
-pretraining).
+Built on [Halo](https://github.com/whitecircle/halo) (White Circle) and
+[Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) (Thinking Machines), with ideas from:
+
+- **SEAL** — Zweiger et al., *Self-Adapting Language Models* ([arXiv:2506.10943](https://arxiv.org/abs/2506.10943)):
+  a model writes its own training data, rewarded by how the updated model performs.
+- **SOAR** — Pourcel, Colas and Oudeyer, *Self-Improving Language Models for Evolutionary Program Synthesis: A Case
+  Study on ARC-AGI* ([arXiv:2507.14172](https://arxiv.org/abs/2507.14172)): a model fine-tuned on its own search
+  outcomes.
+- **Physics of Language Models, Part 3.1** — Allen-Zhu and Li, *Knowledge Storage and Extraction*
+  ([arXiv:2309.14316](https://arxiv.org/abs/2309.14316)): rewritten, augmented knowledge is what makes facts
+  extractable.
+- **EntiGraph** — Yang et al., *Synthetic Continued Pretraining* ([arXiv:2409.07431](https://arxiv.org/abs/2409.07431)):
+  learning a small corpus by generating diverse text about it.
 
 Team lead: @mutaician

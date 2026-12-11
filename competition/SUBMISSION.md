@@ -48,9 +48,9 @@ learn-to-learn/configs/inkling2-mini-studied-news.yaml`, about 13 minutes on one
 
 ## What it builds on
 
-Halo (White Circle); Inkling-2-Mini (Thinking Machines); ideas from SEAL (Self-Adapting Language Models), SOAR,
-Physics of Language Models 3.1 (knowledge augmentation) and EntiGraph (Synthetic Continued Pretraining); replay
-prompts from the train splits of UltraChat 200k and GSM8K.
+Halo (White Circle); Inkling-2-Mini (Thinking Machines); ideas from SEAL (https://arxiv.org/abs/2506.10943), SOAR
+(https://arxiv.org/abs/2507.14172), Physics of Language Models Part 3.1 (https://arxiv.org/abs/2309.14316) and
+EntiGraph (https://arxiv.org/abs/2409.07431); replay prompts from the train splits of UltraChat 200k and GSM8K.
 
 ## Limits
 

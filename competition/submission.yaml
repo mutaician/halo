@@ -144,7 +144,7 @@ partner:
 #   - Before the cutoff, for the judged submission: publish your writeup (below), post on X for a
 #     post-training track (finetune.post), push your final code to your public fork, and make your HuggingFace
 #     model and datasets public. Push nothing after the cutoff, to GitHub or to HuggingFace.
-final_review: false
+final_review: true
 # TRAJECTORIES. Some tracks judge how you worked with coding agents and models. If you used agents and don't
 # submit your trajectories, you're not in those tracks. A submission without trajectories is still judged.
 # Trajectories are the session logs your agents saved while you worked, from your own harness too. Send only
@@ -154,7 +154,7 @@ final_review: false
 #   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
-trajectories: []
+trajectories: ["https://huggingface.co/datasets/mutaician/halo-competition-trajectories"]
 builds_on: ["Halo (White Circle): training framework", "Inkling-2-Mini (Thinking Machines): base model", "SEAL, Self-Adapting Language Models, https://arxiv.org/abs/2506.10943: self-written training data rewarded by the updated model", "SOAR, Self-Improving Language Models for Evolutionary Program Synthesis, https://arxiv.org/abs/2507.14172: fine-tuning on own search outcomes", "Physics of Language Models Part 3.1, https://arxiv.org/abs/2309.14316: knowledge augmentation makes facts extractable", "EntiGraph, Synthetic Continued Pretraining, https://arxiv.org/abs/2409.07431", "UltraChat 200k (train_sft) and GSM8K (train): replay prompts"]       # anyone else's published work you reused. You only get credit for what you add on top.
 writeup: "https://huggingface.co/spaces/mutaician/a-model-that-studies"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results

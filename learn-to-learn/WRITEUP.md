@@ -128,7 +128,8 @@ shows exactly where the next step has to push.
 
 ## Reproduce
 
-Everything is in the `learn-to-learn/` folder of the submission repository (the Halo competition branch, Halo
+Everything is in the [`learn-to-learn/`](https://github.com/mutaician/halo/tree/work/learn-to-learn) folder of the submission repository,
+[mutaician/halo](https://github.com/mutaician/halo/tree/work) (branch `work`, on the Halo competition branch; Halo
 1.3.0 image, one H200):
 
 ```bash
@@ -140,11 +141,24 @@ python learn-to-learn/eval/eval.py
 python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web
 ```
 
+**The files:**
+
+- Halo training config: [`configs/inkling2-mini-studies-the-web.yaml`](https://github.com/mutaician/halo/blob/work/learn-to-learn/configs/inkling2-mini-studies-the-web.yaml)
+- Offline eval: [`eval/eval.py`](https://github.com/mutaician/halo/blob/work/learn-to-learn/eval/eval.py), its questions [`eval/questions.jsonl`](https://github.com/mutaician/halo/blob/work/learn-to-learn/eval/questions.jsonl),
+  and our runs in [`eval/results/`](https://github.com/mutaician/halo/tree/work/learn-to-learn/eval/results)
+- The pipeline that made the data: [`loop/`](https://github.com/mutaician/halo/tree/work/learn-to-learn/loop) (web reading and vetting, the model's study drills,
+  self-tests and replay), with every GPU job in [`modal_m0.py`](https://github.com/mutaician/halo/blob/work/learn-to-learn/modal_m0.py)
+- Learning to learn: the design in [`L2L.md`](https://github.com/mutaician/halo/blob/work/learn-to-learn/L2L.md), the code in [`loop/l2l*.py`](https://github.com/mutaician/halo/tree/work/learn-to-learn/loop), and the results in
+  [`runs/l2l-eval/`](https://github.com/mutaician/halo/tree/work/learn-to-learn/runs/l2l-eval) (held-out scores, GRPO and the 2× budget test)
+- The submission: [`competition/SUBMISSION.md`](https://github.com/mutaician/halo/blob/work/competition/SUBMISSION.md)
+  and [`competition/submission.yaml`](https://github.com/mutaician/halo/blob/work/competition/submission.yaml)
+
+**On Hugging Face:**
+
 - Adapter: [mutaician/inkling2-mini-studies-the-web](https://huggingface.co/mutaician/inkling2-mini-studies-the-web)
 - Training set: [mutaician/inkling2-mini-study-notes-2026](https://huggingface.co/datasets/mutaician/inkling2-mini-study-notes-2026)
 - Exam: [mutaician/inkling2-mini-offline-exam-2026](https://huggingface.co/datasets/mutaician/inkling2-mini-offline-exam-2026)
-- The pipeline that made the data, and the learning-to-learn experiment: `learn-to-learn/loop/` and
-  `learn-to-learn/modal_m0.py` (`L2L.md` has its design; results in `runs/l2l*`).
+- Agent trajectories: [mutaician/halo-competition-trajectories](https://huggingface.co/datasets/mutaician/halo-competition-trajectories)
 
 **The exam.** An Examiner model writes questions from the web pages the model read. A question is kept only if a closed-book
 model with a 2024 cutoff can't answer it and an independent web source confirms the answer (126 of 280). The
@@ -161,7 +175,7 @@ marking agreed with the Examiner on 95.1% of 630 answers.
   training data; and GLM-5.4, which checks the vetting evidence.
 - **Firecrawl**: the model's web reading (search and scrape of current web pages), and the independent sources
   that vet each exam question.
-- **Tinker** (Thinking Machines; not a competition partner, disclosed for completeness): sampling from the base
+- **Tinker**: sampling from the base
   Inkling-2-Mini, for the model's own study drills, self-tests and replay answers. Never used for training.
 
 ## Limits

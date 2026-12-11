@@ -64,4 +64,4 @@ a 2x budget (25.4% against the recipe's 39.6%).
 
 <!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
 
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: @mutaician, 2026-12-11

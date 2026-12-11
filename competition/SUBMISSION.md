@@ -39,12 +39,12 @@ answers). Adapter training seed 0.
 ## How to reproduce
 
 ```bash
-python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026
+python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web
 ```
 
 One H200, about 35 minutes for 3 seeds (the base model, `python learn-to-learn/eval/eval.py`, about 45). Training:
 `CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py
-learn-to-learn/configs/inkling2-mini-studied-news.yaml`, about 13 minutes on one H200.
+learn-to-learn/configs/inkling2-mini-studies-the-web.yaml`, about 13 minutes on one H200.
 
 ## What it builds on
 

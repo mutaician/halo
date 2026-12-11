@@ -134,15 +134,15 @@ Everything is in the `learn-to-learn/` folder of the submission repository (the 
 ```bash
 # 1. Train: Halo LoRA SFT on the model's own study set (about 13 minutes)
 CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
-  python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studied-news.yaml
+  python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studies-the-web.yaml
 # 2. Evaluate offline, base vs studied, 3 seeds each (about 15 minutes per seed, no API key)
 python learn-to-learn/eval/eval.py
-python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026
+python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web
 ```
 
-- Adapter: [mutaician/inkling2-mini-studied-news-2026](https://huggingface.co/mutaician/inkling2-mini-studied-news-2026)
+- Adapter: [mutaician/inkling2-mini-studies-the-web](https://huggingface.co/mutaician/inkling2-mini-studies-the-web)
 - Training set: [mutaician/inkling2-mini-study-notes-2026](https://huggingface.co/datasets/mutaician/inkling2-mini-study-notes-2026)
-- Exam: [mutaician/inkling2-mini-offline-news-exam-2026](https://huggingface.co/datasets/mutaician/inkling2-mini-offline-news-exam-2026)
+- Exam: [mutaician/inkling2-mini-offline-exam-2026](https://huggingface.co/datasets/mutaician/inkling2-mini-offline-exam-2026)
 - The pipeline that made the data, and the learning-to-learn experiment: `learn-to-learn/loop/` and
   `learn-to-learn/modal_m0.py` (`L2L.md` has its design; results in `runs/l2l*`).
 

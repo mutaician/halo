@@ -54,8 +54,8 @@ base_commit: "d18283633f241412d888c2d9a3c3858698be38bd"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026"       # ONE command that reproduces your result
-  config: "learn-to-learn/configs/inkling2-mini-studied-news.yaml"        # path of the configuration it uses, if any
+  command: "python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web"       # ONE command that reproduces your result
+  config: "learn-to-learn/configs/inkling2-mini-studies-the-web.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
   hardware: "H200"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
   minutes: 35     # how long the command takes on that hardware
@@ -108,15 +108,15 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: "mutaician/inkling2-mini-studied-news-2026"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "mutaician/inkling2-mini-studies-the-web"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: "learn-to-learn/configs/inkling2-mini-studied-news.yaml"            # path of the Halo config you trained with
-  command: "CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studied-news.yaml"           # the training command you ran. Its seed goes in result.seed.
+  recipe: "learn-to-learn/configs/inkling2-mini-studies-the-web.yaml"            # path of the Halo config you trained with
+  command: "CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studies-the-web.yaml"           # the training command you ran. Its seed goes in result.seed.
   dataset: "mutaician/inkling2-mini-study-notes-2026"           # where your FULL training dataset is, on HuggingFace
   dataset_code: "learn-to-learn/loop"      # path of the code that generated it
   generated_with: ["Tinker: thinkingmachines/Inkling-2-Mini", "Modal: thinkingmachines/Inkling-2-Mini"]    # models that generated the data, each as "<service>: <model>"
-  eval_command: "python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: "mutaician/inkling2-mini-offline-news-exam-2026"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  eval_command: "python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_data: "mutaician/inkling2-mini-offline-exam-2026"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 

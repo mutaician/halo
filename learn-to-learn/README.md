@@ -19,9 +19,9 @@ From the root of the repository, in the Halo 1.3.0 image, on one H200:
 ```bash
 # train (about 13 minutes)
 CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
-  python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studied-news.yaml
+  python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studies-the-web.yaml
 # evaluate offline, 3 seeds (no API key)
-python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026
+python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web
 python learn-to-learn/eval/eval.py          # the base model
 ```
 
@@ -29,7 +29,7 @@ python learn-to-learn/eval/eval.py          # the base model
 
 | Path | What |
 |---|---|
-| `configs/inkling2-mini-studied-news.yaml` | The Halo config of the submitted adapter |
+| `configs/inkling2-mini-studies-the-web.yaml` | The Halo config of the submitted adapter |
 | `eval/eval.py`, `eval/questions.jsonl` | The offline exam and its questions; `eval/results/` holds our runs |
 | `modal_m0.py` | Every GPU job, on Modal with the public Halo image: Halo SFT and offline GRPO, generation with adapters, students, the eval |
 | `loop/` | The pipeline on the laptop: web reading and vetting (`vet.py`), Tinker sampling (`tinker_gen.py`), the study data (`m0_inputs.py`, `replay_gen.py`, `h4.py`), and learning to learn (`l2l*.py`) |

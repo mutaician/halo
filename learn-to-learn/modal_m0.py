@@ -547,5 +547,5 @@ def submit_main(name: str = "train", base: bool = True):
     ev, qs = (here / "eval/eval.py").read_text(), (here / "eval/questions.jsonl").read_text()
     if base:
         print("base eval", evaluate.spawn("base", ev, qs).object_id)
-    print("retrain", retrain.spawn((here / "configs/inkling2-mini-studied-news.yaml").read_text(),
+    print("retrain", retrain.spawn((here / "configs/inkling2-mini-studies-the-web.yaml").read_text(),
                                    (here / "runs/submit/train.jsonl").read_text(), ev, qs, name).object_id)

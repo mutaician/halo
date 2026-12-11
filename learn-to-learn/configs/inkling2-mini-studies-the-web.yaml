@@ -5,7 +5,7 @@
 # drills on three 2026 topics, its re-study rows for facts it missed in a self-test, and distinct replay rows
 # (UltraChat and GSM8K answered by the base model, ~20% of tokens) so it keeps its old abilities.
 # Launch from the root of the Halo checkout, in the Halo image:
-#   CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studied-news.yaml
+#   CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studies-the-web.yaml
 
 # --- Model ---
 model_name_or_path: thinkingmachines/Inkling-2-Mini
@@ -42,7 +42,7 @@ num_train_epochs: 10.0
 seed: 0
 
 # --- Checkpointing ---
-output_dir: checkpoints/inkling2-mini-studied-news
+output_dir: checkpoints/inkling2-mini-studies-the-web
 eval_strategy: "no"
 logging_steps: 1
 save_strategy: steps

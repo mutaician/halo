@@ -1,7 +1,7 @@
 """Offline knowledge exam for Inkling-2-Mini: does the model know what happened after its cutoff, with no retrieval?
 
   python learn-to-learn/eval/eval.py                                          # the base model
-  python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026   # with our adapter
+  python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studies-the-web   # with our adapter
 
 One H200 (or any GPU with ~60 GB), inside the Halo image; no API key, no network beyond the Hugging Face download.
 

@@ -2,6 +2,8 @@
 
 **Inkling-2-Mini reads the web, studies it into its own weights with Halo, and answers offline — and then starts learning *how* to study.**
 
+**[▶ See it in 6 interactive scenes](https://mutaician-a-model-that-studies.static.hf.space/explainer.html)**
+
 > Draft of the public writeup (HF Space). Every number here is measured and comes from a file in this repo;
 > the manifest (`competition/submission.yaml`) holds the same numbers.
 

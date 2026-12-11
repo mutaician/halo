@@ -1,0 +1,62 @@
+{
+ "r0:November 2026 AI model releases": {
+  "k": 0,
+  "reward": 0.138,
+  "others_mean": 0.11
+ },
+ "r0:November jobs report": {
+  "k": 2,
+  "reward": 0.322,
+  "others_mean": 0.214
+ },
+ "r0:AI for Good Film Festival": {
+  "k": 1,
+  "reward": 0.154,
+  "others_mean": 0.094
+ },
+ "r0:Apple MacBook Pro PROLED XDR": {
+  "k": 3,
+  "reward": 0.619,
+  "others_mean": 0.476
+ },
+ "r0:U.S. House Elections 2026": {
+  "k": 2,
+  "reward": 0.196,
+  "others_mean": 0.113
+ },
+ "r0:CERN rare particle decay": {
+  "k": 3,
+  "reward": 0.362,
+  "others_mean": 0.298
+ },
+ "r0:Supreme Court asylum challenge": {
+  "k": 2,
+  "reward": 0.255,
+  "others_mean": 0.203
+ },
+ "r0:Roman treasures excavation": {
+  "k": 0,
+  "reward": 0.217,
+  "others_mean": 0.109
+ },
+ "r0:SEC Football Championship Game": {
+  "k": 2,
+  "reward": 0.25,
+  "others_mean": 0.183
+ },
+ "r0:Record-breaking El Niño": {
+  "k": 0,
+  "reward": 0.057,
+  "others_mean": 0.032
+ },
+ "r0:Giro d'Italia Tour Of California": {
+  "k": 0,
+  "reward": 0.107,
+  "others_mean": 0.048
+ },
+ "r0:College Football Transfer Portal": {
+  "k": 3,
+  "reward": 0.176,
+  "others_mean": 0.108
+ }
+}

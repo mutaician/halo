@@ -1,0 +1,30 @@
+{"t": "08:59:47", "step": "prompts", "topics": 8, "prompts": 39}
+{"t": "09:57:13", "step": "material", "budget_chars": 54451, "uncapped": {"raw": 95555, "recipe": 80108, "r0": 64027, "r1": 67713}, "used": {"raw": 42849, "recipe": 52707, "r0": 52701, "r1": 52840}}
+{"t": "09:57:30", "step": "material", "budget_chars": 54451, "uncapped": {"raw": 95555, "recipe": 80108, "r0": 64027, "r1": 67713}, "used": {"raw": 54336, "recipe": 52707, "r0": 52701, "r1": 52840}}
+{"t": "10:22:59", "step": "material", "budget_chars": 50883, "uncapped": {"raw": 95555, "recipe": 80108, "r0": 64027, "r1": 67713, "r2": 65091}, "used": {"raw": 50721, "recipe": 48928, "r0": 47365, "r1": 48944, "r2": 48268}}
+{"t": "10:46:44", "step": "score", "cond": "base", "acc": 0.102, "n": 197}
+{"t": "10:48:46", "step": "score", "cond": "raw", "acc": 0.147, "n": 197}
+{"t": "10:49:55", "step": "score", "cond": "recipe", "acc": 0.249, "n": 197}
+{"t": "10:51:36", "step": "score", "cond": "r0", "acc": 0.193, "n": 197}
+{"t": "10:53:36", "step": "score", "cond": "r1", "acc": 0.259, "n": 197}
+{"t": "10:55:08", "step": "score", "cond": "r2", "acc": 0.254, "n": 197}
+{"t": "12:04:10", "step": "material", "budget_chars": 50883, "uncapped": {"raw": 95555, "recipe": 80108, "r0": 64027, "r1": 67713, "r2": 65091, "grpo": 72445}, "used": {"raw": 50721, "recipe": 48928, "r0": 47365, "r1": 48944, "r2": 48268, "grpo": 46880}}
+{"t": "12:16:21", "step": "score", "cond": "base", "acc": 0.102, "n": 197}
+{"t": "12:16:21", "step": "score", "cond": "raw", "acc": 0.147, "n": 197}
+{"t": "12:16:21", "step": "score", "cond": "recipe", "acc": 0.249, "n": 197}
+{"t": "12:16:21", "step": "score", "cond": "r0", "acc": 0.193, "n": 197}
+{"t": "12:16:21", "step": "score", "cond": "r1", "acc": 0.259, "n": 197}
+{"t": "12:16:21", "step": "score", "cond": "r2", "acc": 0.254, "n": 197}
+{"t": "12:17:33", "step": "score", "cond": "grpo", "acc": 0.213, "n": 197}
+{"t": "13:16:40", "step": "material", "budget_chars": 50883, "uncapped": {"raw": 95555, "recipe": 80108, "r0": 64027, "r1": 67713, "r2": 65091, "grpo": 72445, "grpo2": 76775}, "used": {"raw": 50721, "recipe": 48928, "r0": 47365, "r1": 48944, "r2": 48268, "grpo": 46880, "grpo2": 46523}}
+{"t": "13:31:37", "step": "score", "cond": "base", "acc": 0.102, "n": 197}
+{"t": "13:31:37", "step": "score", "cond": "raw", "acc": 0.147, "n": 197}
+{"t": "13:31:37", "step": "score", "cond": "recipe", "acc": 0.249, "n": 197}
+{"t": "13:31:37", "step": "score", "cond": "r0", "acc": 0.193, "n": 197}
+{"t": "13:31:37", "step": "score", "cond": "r1", "acc": 0.259, "n": 197}
+{"t": "13:31:37", "step": "score", "cond": "r2", "acc": 0.254, "n": 197}
+{"t": "13:31:37", "step": "score", "cond": "grpo", "acc": 0.213, "n": 197}
+{"t": "13:33:10", "step": "score", "cond": "grpo2", "acc": 0.249, "n": 197}
+{"t": "13:51:59", "step": "ceiling_jobs", "budget_1x": 50883, "used": {"recipe": 95398, "r1": 94449}}
+{"t": "14:03:03", "step": "ceiling_score", "cond": "recipe-2x", "acc": 0.396, "n": 197}
+{"t": "14:04:48", "step": "ceiling_score", "cond": "r1-2x", "acc": 0.254, "n": 197}

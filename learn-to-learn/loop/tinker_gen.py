@@ -25,7 +25,7 @@ class Tinker:
         self.run = run
         self.client = OpenAI(base_url=URL, api_key=os.environ["TINKER_API_KEY"], timeout=900, max_retries=10)
 
-    def complete(self, prompt: str, max_tokens: int, temperature: float) -> dict:
+    def complete(self, prompt: str, max_tokens: int, temperature: float, salt: str = "") -> dict:
         def call():
             for attempt in range(8):
                 try:
@@ -37,21 +37,22 @@ class Tinker:
                     if attempt == 7:
                         raise
                     time.sleep(5 * (attempt + 1))
-        return self.run.cached("tinker", f"{MODEL}|{max_tokens}|{temperature}\n{prompt}", call)
+        return self.run.cached("tinker", f"{MODEL}|{max_tokens}|{temperature}{salt}\n{prompt}", call)
 
     def think(self, prompts: list[str], max_new: int, think: int, temperature: float = 0.7,
-              system: str | None = None) -> list[str]:
+              system: str | None = None, salt: str = "") -> list[str]:
+        """`salt` makes repeated samples of the same prompt distinct cache entries (sampling K candidates)."""
         """Same text as modal_m0.Gen.think: effort 0.2, reasoning capped at `think` tokens, then the answer."""
         sys_msg = f"<|message_system|><|content_text|>{system}<|end_message|>" if system else ""
 
         def one(p):
             head = (sys_msg + f"<|message_system|><|content_text|>Thinking effort level: {EFFORT}<|end_message|>"
                     f"<|message_user|><|content_text|>{p}<|end_message|><|message_model|><|content_thinking|>")
-            r = self.complete(head, think, temperature)
+            r = self.complete(head, think, temperature, salt)
             closed = r["finish"] == "stop" or END in r["text"]   # the endpoint does not always honour `stop`
             tail = (head + r["text"].split(END)[0].strip() + ("" if closed else "\nTime is up; write it now.")
                     + "<|end_message|><|message_model|><|content_text|>")
-            out = self.complete(tail, max_new, temperature)["text"].split(END)[0]
+            out = self.complete(tail, max_new, temperature, salt)["text"].split(END)[0]
             return out.split("<|content_model_end_sampling|>")[0].strip()
 
         with ThreadPoolExecutor(WORKERS) as ex:

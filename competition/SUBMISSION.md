@@ -5,38 +5,60 @@ update this file in the same commit as the manifest, and state no number here th
 
 ## Track
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: <!-- @github-handle -->
-- Branch of the public fork that holds the final code: <!-- for example work -->
+- Track: ft-inkling
+- Model: thinkingmachines/Inkling-2-Mini
+- Category (optimization tracks): not applicable
+- Reference row (optimization tracks): not applicable
+- Best-use tracks: modal, baseten, firecrawl
+- Team lead: @mutaician
+- Branch of the public fork that holds the final code: work
 
 ## What changed and why
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+Inkling-2-Mini is frozen at its cutoff, and retrieval only patches that while a network is there. We post-train it
+with Halo to *study*: the model reads current web pages, writes its own question-answer drills, tests itself and
+re-studies what it missed, and Halo LoRA SFT writes the result into its weights, mixed with replay of its own
+general answers so old abilities stay. Offline, with no retrieval, it then knows the new facts and can use them,
+including backwards. Beyond this fixed study recipe, a learning-to-learn experiment (`learn-to-learn/L2L.md`)
+trains the study policy itself on its own outcomes, with fresh Halo students per candidate and SFT and offline
+GRPO policies, as a first measured step toward a model that improves how it learns.
 
 ## Result
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+Accuracy on 126 vetted questions about three 2026 topics (the World Cup, the Nobel Prize in Medicine, a claimed
+Riemann proof), answered offline with no retrieval: **15.9% for the base model, 59.8% with the adapter** (%, mean of
+eval seeds 0, 1, 2; sd 0.8 and 0.5). One H200, Halo 1.3.0 image, temperature 0.6, reasoning capped at 300 tokens;
+answers marked offline by the base model against references (95.1% agreement with an external Examiner on 630
+answers). Adapter training seed 0.
+
+- new facts, recall (71): 14.1 to 59.2
+- new facts, reverse (27): 6.2 to 60.5
+- new facts, use (28): 29.8 to 60.7
+- old general knowledge (41): 99.2 to 97.6
 
 ## How to reproduce
 
 ```bash
-# the one command from run.command in submission.yaml
+python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-news-2026
 ```
 
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
+One H200, about 35 minutes for 3 seeds (the base model, `python learn-to-learn/eval/eval.py`, about 45). Training:
+`CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py
+learn-to-learn/configs/inkling2-mini-studied-news.yaml`, about 13 minutes on one H200.
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+Halo (White Circle); Inkling-2-Mini (Thinking Machines); ideas from SEAL (Self-Adapting Language Models), SOAR,
+Physics of Language Models 3.1 (knowledge augmentation) and EntiGraph (Synthetic Continued Pretraining); replay
+prompts from the train splits of UltraChat 200k and GSM8K.
 
 ## Limits
 
-<!-- Where it does not help, what it costs, what you did not test. -->
+Three topics and 126 exam questions: the adapter knows what it studied, not the news in general. Studying is a
+fine-tune, not a lookup. One training seed; retrains vary (an earlier retrain of the same config, whose replay used
+test-split prompts, scored 45.8%). The eval's own marking is slightly lenient on wrong answers. Learning to learn
+gave one round of measured gain on held-out topics that did not compound, and the learned style does not scale to
+a 2x budget (25.4% against the recipe's 39.6%).
 
 ## Acknowledgment
 

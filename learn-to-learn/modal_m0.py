@@ -44,6 +44,9 @@ VARIANTS["h4"] = dict(VARIANTS["d"])
 VARIANTS["h4ctl"] = dict(VARIANTS["d"])
 REPLAY_V2 = {"d", "h4", "h4ctl"}
 EXTRA = {"h4", "h4ctl"}
+# L2L: the study policy (writes study examples for a page) is a light adapter: few rows, and it must learn a way of
+# studying, not memorise pages.
+VARIANTS["policy"] = {"num_train_epochs": 3.0, "learning_rate": 2e-4, "lora_r": 16, "lora_alpha": 32}
 image = (
     modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
     .entrypoint([])
@@ -136,6 +139,26 @@ def parse_qa(text: str) -> list[tuple[str, str]]:
             if 8 < len(q) < 300 and 0 < len(a) < 120:
                 pairs.append((q, a))
     return pairs
+
+
+def halo_extra(variant: str, seed: int = 0) -> dict:
+    """Halo SFT settings: examples/sft/inkling2/inkling2-mini-1gpu-lora.yaml, retuned for a small dataset."""
+    extra = {
+        "pad_token": "<|endoftext|>", "moe_balancing": "none",
+        "use_peft": True, "lora_r": 16, "lora_alpha": 32, "lora_dropout": 0.0,
+        "lora_target_modules": r".*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear",
+        "conversation_field": "messages", "assistant_message_template": "<|message_model|>",
+        "packing": True, "max_length": 4096, "per_device_train_batch_size": 1, "gradient_accumulation_steps": 2,
+        "gradient_checkpointing_kwargs": {"use_reentrant": True},
+        "learning_rate": 3e-4, "lr_scheduler_type": "cosine", "warmup_steps": 3,
+        "num_train_epochs": 4.0, "eval_strategy": "no", "logging_steps": 1,
+        # step saves also fire on the last step; "no" saves nothing at all
+        "save_strategy": "steps", "save_steps": 100000, "save_only_model": True, "save_total_limit": 1,
+        "report_to": "none", "dataset_num_proc": 8,
+    }
+    extra.update(VARIANTS[variant])
+    extra["seed"] = seed
+    return extra
 
 
 # ------------------------------------------------------------------ the M0 pipeline
@@ -257,21 +280,7 @@ def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
 
         import whitehalo as wh
         os.chdir("/workspace")
-        extra = {
-            "pad_token": "<|endoftext|>", "moe_balancing": "none",
-            "use_peft": True, "lora_r": 16, "lora_alpha": 32, "lora_dropout": 0.0,
-            "lora_target_modules": r".*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear",
-            "conversation_field": "messages", "assistant_message_template": "<|message_model|>",
-            "packing": True, "max_length": 4096, "per_device_train_batch_size": 1, "gradient_accumulation_steps": 2,
-            "gradient_checkpointing_kwargs": {"use_reentrant": True},
-            "learning_rate": 3e-4, "lr_scheduler_type": "cosine", "warmup_steps": 3,
-            "num_train_epochs": 4.0, "eval_strategy": "no", "logging_steps": 1,
-            # step saves also fire on the last step; "no" saves nothing at all
-            "save_strategy": "steps", "save_steps": 100000, "save_only_model": True, "save_total_limit": 1,
-            "report_to": "none", "dataset_num_proc": 8,
-        }
-        extra.update(VARIANTS[variant])
-        extra["seed"] = 0
+        extra = halo_extra(variant)
         if smoke:
             extra["max_steps"] = 2
         t = time.time()
@@ -298,6 +307,152 @@ def m0(inputs: dict, smoke: bool = False, variant: str = "") -> dict:
                                       for t, s in sample.items()})
     log("done", secs=round(time.time() - t0))
     return {"out": str(out)}
+
+
+# ------------------------------------------------------------------ learning to learn (L2L.md)
+L2L = VOL / "l2l"
+
+
+def halo_sft(rows: list, out_dir: Path, seed: int, variant: str = "d") -> str:
+    """Halo LoRA SFT on chat rows; returns the saved adapter's directory."""
+    import os
+    import whitehalo as wh
+    found = sorted((out_dir / "adapter").rglob("adapter_config.json"))
+    if found:
+        return str(found[-1].parent)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    data = out_dir / "train.jsonl"
+    data.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+    os.chdir("/workspace")
+    extra = halo_extra(variant, seed)
+    res = wh.sft(wh.InlineConfig(model_name_or_path=MODEL, output_dir=out_dir / "adapter", dataset=(str(data),),
+                                 extra=tuple(wh.ConfigEntry(key=k, value=v) for k, v in extra.items())))
+    volume.commit()
+    found = sorted((out_dir / "adapter").rglob("adapter_config.json"))
+    if res.returncode != 0 or not found:
+        raise RuntimeError(f"halo sft exited {res.returncode}; adapter found: {bool(found)}")
+    return str(found[-1].parent)
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=3 * 3600)
+def student(name: str, rows: list, quiz: dict, system: str, seed: int = 0, think: int = 300) -> dict:
+    """A fresh student: base Inkling + a new Halo LoRA on `rows`, then closed-book answers to every topic's quiz."""
+    import time
+    t0 = time.time()
+    out = L2L / "students" / name
+    done = out / "answers.json"
+    if done.exists():
+        return json.loads(done.read_text())
+    adapter = halo_sft(rows, out, seed)
+    t1 = time.time()
+    G = Gen(adapter=adapter)
+    ans = {t: G.think([q["q"] for q in qs], max_new=48, think=think, temperature=0.0, system=system)
+           for t, qs in quiz.items()}
+    done.write_text(json.dumps(ans, ensure_ascii=False))
+    (out / "timing.json").write_text(json.dumps({"train_s": round(t1 - t0), "quiz_s": round(time.time() - t1),
+                                                 "rows": len(rows)}))
+    volume.commit()
+    return ans
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=2 * 3600)
+def policy_sft(name: str, rows: list, seed: int = 0) -> str:
+    """Train the study policy (ReST/SEAL step): page prompt -> the study examples that taught the student best."""
+    return halo_sft(rows, L2L / "policy" / name, seed, variant="policy")
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=6 * 3600)
+def policy_gen(name: str, policy: str, prompts: list, k: int, think: int = 400, max_new: int = 1100) -> list:
+    """k samples per prompt from base + the study LoRA `policy` (a name under /l2l/policy), at temperature 1."""
+    out = L2L / "gen" / f"{name}.json"
+    if out.exists():
+        return json.loads(out.read_text())
+    found = sorted((L2L / "policy" / policy / "adapter").rglob("adapter_config.json"))
+    G = Gen(adapter=str(found[-1].parent))
+    res = [G.think(prompts, max_new=max_new, think=think, temperature=1.0) for _ in range(k)]
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(res, ensure_ascii=False))
+    volume.commit()
+    return res
+
+
+@app.local_entrypoint()
+def policy_main(rows: str, name: str, gen_prompts: str = "", gen_name: str = "", k: int = 4):
+    """Train the study policy on `rows` (JSON list), then, if given, sample k candidates for `gen_prompts`."""
+    pol = policy_sft.remote(name, json.loads(Path(rows).read_text()))
+    print("policy adapter", pol)
+    if gen_prompts:   # one container per sample: the same GPU-hours, k times sooner
+        prompts = json.loads(Path(gen_prompts).read_text())
+        for j in range(k):
+            call = policy_gen.spawn(f"{gen_name}-k{j}", name, prompts, 1)
+            print("spawned gen", f"{gen_name}-k{j}", call.object_id)
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=3 * 3600)
+def policy_grpo(name: str, groups: list, seed: int = 0, lr: float = 5e-5, epochs: float = 2.0) -> str:
+    """The study policy by Halo's offline GRPO: every candidate of a page, weighted by how its measured reward
+    compares with the other candidates' (agent-docs/training-methods/grpo/offline.md)."""
+    import os
+    import whitehalo as wh
+    out = L2L / "policy" / name
+    found = sorted((out / "adapter").rglob("adapter_config.json"))
+    if found:
+        return str(found[-1].parent)
+    out.mkdir(parents=True, exist_ok=True)
+    data = out / "train.jsonl"
+    data.write_text("".join(json.dumps(g, ensure_ascii=False) + "\n" for g in groups))
+    os.chdir("/workspace")
+    extra = {
+        "pad_token": "<|endoftext|>", "moe_balancing": "none",
+        "use_peft": True, "lora_r": 16, "lora_alpha": 32, "lora_dropout": 0.0,
+        "lora_target_modules": r".*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear",
+        "gradient_checkpointing": True, "gradient_checkpointing_kwargs": {"use_reentrant": True},
+        "advantage_method": "z_norm", "loss_type": "grpo", "kl_beta": 0.05,
+        "max_prompt_length": 2048, "max_completion_length": 1280, "use_chunked_grpo_logprobs": True,
+        # first try OOMed at 2 rows/step without checkpointing (139.8 GiB): 1 row, the same 16 rows per update
+        "per_device_train_batch_size": 1, "gradient_accumulation_steps": 16,
+        # lr 5e-5 (the full fine-tune level of Halo's recipes) barely moved a LoRA policy: logps flat over 84 steps
+        "learning_rate": lr, "lr_scheduler_type": "cosine", "warmup_steps": 3, "num_train_epochs": epochs,
+        "logging_steps": 1, "eval_strategy": "no",
+        "save_strategy": "steps", "save_steps": 100000, "save_only_model": True, "save_total_limit": 1,
+        "report_to": "none", "seed": seed, "dataset_num_proc": 8,
+    }
+    res = wh.grpo(wh.InlineConfig(model_name_or_path=MODEL, output_dir=out / "adapter", dataset=(str(data),),
+                                  extra=tuple(wh.ConfigEntry(key=k, value=v) for k, v in extra.items())),
+                  mode=wh.GrpoMode.OFFLINE)
+    volume.commit()
+    found = sorted((out / "adapter").rglob("adapter_config.json"))
+    if res.returncode != 0 or not found:
+        raise RuntimeError(f"halo offline grpo exited {res.returncode}; adapter found: {bool(found)}")
+    return str(found[-1].parent)
+
+
+@app.local_entrypoint()
+def grpo_main(groups: str, name: str, gen_prompts: str = "", gen_name: str = "", lr: float = 5e-5,
+              epochs: float = 2.0):
+    """Offline GRPO study policy, then (optionally) its held-out study material."""
+    pol = policy_grpo.remote(name, json.loads(Path(groups).read_text()), 0, lr, epochs)
+    print("policy adapter", pol)
+    if gen_prompts:
+        call = policy_gen.spawn(gen_name, name, json.loads(Path(gen_prompts).read_text()), 1)
+        print("spawned gen", gen_name, call.object_id)
+
+
+@app.local_entrypoint()
+def gen_main(policy: str, prompts: str, name: str, k: int = 1):
+    """Sample k study sets per prompt from a trained study policy (L3 held-out topics)."""
+    ps = json.loads(Path(prompts).read_text())
+    for j in range(k):
+        call = policy_gen.spawn(name if k == 1 else f"{name}-k{j}", policy, ps, 1)
+        print("spawned gen", name, j, call.object_id)
+
+
+@app.local_entrypoint()
+def students_main(jobs: str):
+    """Spawn one student per job in a JSON file of [{name, rows, quiz, system, seed}] (written by loop/l2l.py)."""
+    for j in json.loads(Path(jobs).read_text()):
+        call = student.spawn(j["name"], j["rows"], j["quiz"], j["system"], j.get("seed", 0), j.get("think", 300))
+        print("spawned", j["name"], call.object_id)
 
 
 @app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=3 * 3600)
@@ -332,3 +487,65 @@ def main(smoke: bool = False, variant: str = ""):
     inputs = json.loads((Path(__file__).parent / "runs/m0/inputs.json").read_text())
     call = m0.spawn(inputs, smoke=smoke, variant=variant)
     print("spawned", call.object_id)
+
+
+# ------------------------------------------------------------------ submission: the judges' commands, run on Modal
+SUB = VOL / "submit"
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=3 * 3600)
+def evaluate(name: str, eval_src: str, questions: str, adapter: str = "", seeds: str = "0,1,2") -> str:
+    """eval/eval.py exactly as the judges run it, on one H200."""
+    import subprocess
+    out = SUB / "eval" / name
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "eval.py").write_text(eval_src)
+    (out / "questions.jsonl").write_text(questions)
+    cmd = ["python", str(out / "eval.py"), "--seeds", seeds, "--out", str(out / "result.json")]
+    if adapter:
+        cmd += ["--adapter", adapter]
+    with open(out / "stdout.log", "w") as log:
+        rc = subprocess.run(cmd, stdout=log, stderr=subprocess.STDOUT).returncode
+    volume.commit()
+    if rc != 0:
+        raise RuntimeError(f"eval exited {rc}; see {out}/stdout.log")
+    return (out / "result.json").read_text()
+
+
+@app.function(image=image, gpu="H200", volumes={str(VOL): volume}, timeout=3 * 3600)
+def retrain(config: str, train: str, eval_src: str, questions: str, name: str = "train") -> str:
+    """The submitted Halo config, launched as the README launches it (scripts/training/sft.py), with the dataset read
+    from a local copy of the Hugging Face dataset; then the eval on the adapter it saves."""
+    import os
+    import re
+    import subprocess
+    out = SUB / name
+    found = sorted((out / "adapter").rglob("adapter_config.json"))
+    if not found:
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "train.jsonl").write_text(train)
+        cfg = re.sub(r"(?m)^- mutaician/\S+@train$", f"- {out / 'train.jsonl'}", config)
+        cfg = re.sub(r"(?m)^output_dir: .*$", f"output_dir: {out / 'adapter'}", cfg)
+        (out / "config.yaml").write_text(cfg)
+        env = dict(os.environ, CUDA_VISIBLE_DEVICES="0", PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True")
+        with open(out / "stdout.log", "w") as log:
+            rc = subprocess.run(["python", "scripts/training/sft.py", str(out / "config.yaml")], cwd="/workspace",
+                                env=env, stdout=log, stderr=subprocess.STDOUT).returncode
+        volume.commit()
+        found = sorted((out / "adapter").rglob("adapter_config.json"))
+        if rc != 0 or not found:
+            raise RuntimeError(f"sft exited {rc}; adapter found: {bool(found)}")
+    adapter = str(found[-1].parent)
+    call = evaluate.spawn("trained" if name == "train" else f"trained-{name}", eval_src, questions, adapter)
+    print("adapter", adapter, "eval", call.object_id)
+    return adapter
+
+
+@app.local_entrypoint()
+def submit_main(name: str = "train", base: bool = True):
+    here = Path(__file__).parent
+    ev, qs = (here / "eval/eval.py").read_text(), (here / "eval/questions.jsonl").read_text()
+    if base:
+        print("base eval", evaluate.spawn("base", ev, qs).object_id)
+    print("retrain", retrain.spawn((here / "configs/inkling2-mini-studied-news.yaml").read_text(),
+                                   (here / "runs/submit/train.jsonl").read_text(), ev, qs, name).object_id)

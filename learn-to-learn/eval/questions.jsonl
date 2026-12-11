@@ -1,0 +1,167 @@
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?", "a": "Levent Alpöge"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Which expanded conjecture did Alpöge say his proof confirms?", "a": "Generalized Riemann Hypothesis"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What did Andrew Sutherland call the event in his reaction?", "a": "A human triumph / a day for celebration"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "According to Sutherland, what was perhaps the single most important step in the proof?", "a": "Building a machine that can think"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?", "a": "Grief"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?", "a": "Dawn"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What role did Lean play in Alpöge's proof?", "a": "It verifies the mathematical correctness of each argument"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "The Rosetta Stone comparison was made by which mathematician?", "a": "Hector Pasten"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "Which AI company employed the mathematician who claimed the Riemann proof?", "a": "Anthropic"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?", "a": "Andrew Sutherland"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "The phrase 'the world has changed' was said by which mathematician?", "a": "Andrew Sutherland"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "What did the Riemann result cap off, according to the article?", "a": "Technology's year-long conquest of math"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?", "a": "Anthropic's record-breaking stock market debut"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?", "a": "That the hypothesis is properly coded and the proof is correct"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?", "a": "From unreliable college student to superhuman force"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Which AI company has kept Levent Alpöge on staff since 2024?", "a": "Anthropic"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?", "a": "Jarred Sumner"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?", "a": "A lower bound on the proportion of zeros on the critical line"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?", "a": "As an application of Stepanov's method, but without a multiplicity argument"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "1992 is the birth year of which mathematician?", "a": "Levent Alpöge"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?", "a": "Levent Alpöge"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?", "a": "31 million output tokens on 650 ideas over 60 agents"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?", "a": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis."}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?", "a": "An epochal year in which AI has systematically conquered mathematics"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "On what date did OpenAI announce 377 results?", "a": "October 6, 2026"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "How many results did OpenAI announce on October 6, 2026?", "a": "377"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What did one of OpenAI's announced results claim to settle?", "a": "the quasi-Riemann hypothesis"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?", "a": "the first 12 trillion"}
+{"set": "new", "topic": "riemann", "type": "reverse", "q": "Who said the proof is “a surprising synthesis of well-known ideas”?", "a": "Alexander Dunn"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?", "a": "the quasi-Riemann hypothesis"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What kind of Claude version produced the new Riemann-zeta zero bound?", "a": "An unreleased research version"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?", "a": "Jarred Sumner"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "How many ideas did Claude initially generate and try before the successful attempt?", "a": "650"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "How many output tokens did the unreleased research version use for the result?", "a": "31 million"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What did the subagents run thousands of against known zeta zeros?", "a": "Numerical checks"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What was Jarred’s input mostly limited to during the successful attempt?", "a": "Messages of encouragement"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What initial attitude did Jarred’s encouragement help Claude overcome?", "a": "Skepticism that it could make meaningful progress"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "How many arXiv papers did subagents download to check whether the finding was already known?", "a": "54"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Which two Anthropic mathematicians examined Claude’s work?", "a": "Levent Alpöge and Ralph Furman"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What standard validation tool did the Lean formalization pass?", "a": "Comparator"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?", "a": "Brian Greene"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What does Kontorovich argue the value of a mathematician is shifting toward?", "a": "Understanding and communication"}
+{"set": "new", "topic": "riemann", "type": "recall", "q": "What series is the program part of?", "a": "Rethinking Reality"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A student is asked what AI took an unprecedented step toward. What should they answer?", "a": "Solving the Riemann Hypothesis"}
+{"set": "new", "topic": "riemann", "type": "use", "q": "A student is asked what question the talk raises about math departments. What should they answer?", "a": "Will math departments still exist?"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which Moroccan forward has 4 assists?", "a": "Brahim Diaz"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which Brazilian midfielder has 4 assists?", "a": "Bruno Guimaraes"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "What pass total is listed for Aymeric Laporte?", "a": "660"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?", "a": "Johan Manzambi"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which English forward has 3 goals and 3 assists in 411 minutes?", "a": "Bukayo Saka"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?", "a": "Belgium (BEL)"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?", "a": "Argentina"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which country was the runner-up in the 2026 FIFA World Cup?", "a": "Argentina"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two teams contested the 2026 FIFA World Cup final?", "a": "Spain and Argentina"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which stadium hosted the 2026 FIFA World Cup final?", "a": "New York New Jersey Stadium"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?", "a": "Spain"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?", "a": "Argentina"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "How many World Cup titles did Spain claim with its 2026 victory?", "a": "Second"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "Which country claimed its second World Cup title in 2026?", "a": "Spain"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "A student is listing the 2026 World Cup final details. What venue should they write?", "a": "New York New Jersey Stadium"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?", "a": "Argentina"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Who was the head coach of the 2026 World Cup champions?", "a": "De la Fuente"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which player received the Hyundai Goal of the Tournament award for 2026?", "a": "Sidny Lopes Cabral"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two national teams played the 2026 World Cup final?", "a": "Spain and Argentina"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two teams competed in the third-place match at the 2026 World Cup?", "a": "France and England"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two teams played the 2026 semi-final that did not feature England?", "a": "France and Spain"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two teams met in the 2026 quarter-final involving Norway?", "a": "Norway and England"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?", "a": "Argentina and Egypt"}
+{"set": "new", "topic": "worldcup", "type": "recall", "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?", "a": "Switzerland and Colombia"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "What stage of the 2026 tournament was Spain v Belgium?", "a": "Quarter-final"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "What stage of the 2026 tournament was Mexico v England?", "a": "Round of 16"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "What stage of the 2026 tournament was Brazil v Norway?", "a": "Round of 16"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "What stage of the 2026 tournament was Paraguay v France?", "a": "Round of 16"}
+{"set": "new", "topic": "worldcup", "type": "reverse", "q": "What stage of the 2026 tournament was Colombia v Ghana?", "a": "Round of 32"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "A feature on the USA's young players names two standouts. Who are they?", "a": "Hall and Sullivan"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?", "a": "Paraguay"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "A player said Haiti went crazy when he scored. Who was the player?", "a": "Isidor"}
+{"set": "new", "topic": "worldcup", "type": "use", "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?", "a": "Egypt"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What did Karl Deisseroth transform channelrhodopsin into?", "a": "A light-controlled switch for nerve cells"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Who was the Chair of the Nobel Committee for Physiology or Medicine in 2026?", "a": "Per Svenningsson"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What is Georg Nagel's professorial field?", "a": "Molecular Plant Physiology"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What year did Karl Deisseroth earn his MD?", "a": "2000"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?", "a": "12 million Swedish kronor"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "If a laureate is a Hertie Senior Professor of Neuroscience at Humboldt University of Berlin, who is it?", "a": "Peter Hegemann"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "If a laureate was born in 1953, who is it?", "a": "Georg Nagel"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "If a laureate is the D.H. Chen Professor at Stanford University, who is it?", "a": "Karl Deisseroth"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?", "a": "Restore sight"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "In what year were Karl Deisseroth, Peter Hegemann, and Georg Nagel awarded the Nobel Prize in Physiology or Medicine?", "a": "2026"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Which 2026 laureate introduced the channelrhodopsin gene into rat nerve cells?", "a": "Karl Deisseroth"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What does optogenetics make it possible to switch on or off in a living brain?", "a": "activity of individual nerve cells"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?", "a": "light-gated ion channels and optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What did optogenetics rapidly gain after its development?", "a": "global impact"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "Karl Deisseroth, Peter Hegemann, and Georg Nagel shared which 2026 Nobel Prize?", "a": "Physiology or Medicine"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "Which two 2026 laureates discovered channelrhodopsin?", "a": "Peter Hegemann and Georg Nagel"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?", "a": "nerve cells"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Name the three 2026 Nobel Prize in Physiology or Medicine laureates.", "a": "Karl Deisseroth, Peter Hegemann, Georg Nagel"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What technique did the discoveries of the 2026 medicine laureates lead to?", "a": "optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What does optogenetics allow researchers to switch on or off in a living brain?", "a": "activity of individual nerve cells"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Which 2026 medicine laureate was photographed with family at the laureate Get together at the Nobel Prize Museum?", "a": "Georg Nagel"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "What did Mattias Karlén illustrate for the Nobel Committee for Physiology or Medicine?", "a": "the 2026 medicine discovery"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A researcher wants to switch off a specific nerve cell in a living mouse brain using light. Which 2026 Nobel Prize-winning technique should they use?", "a": "optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A historian is looking for the 2026 medicine laureate photographed with family at the Nobel Prize Museum Get together. Who is it?", "a": "Georg Nagel"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?", "a": "Physiology or Medicine"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Approximately how much does the human brain weigh according to the page?", "a": "Around 1.3 kilograms"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What did Crick conclude would be ideal to match the rapid signals in nerve cells?", "a": "Light"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What did the 2026 laureates discover that acts as a switch for nerve cells?", "a": "A molecular switch"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What is Chlamydomonas famous for?", "a": "Swimming towards light"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "What can optogenetics study?", "a": "Types of neurons involved in psychiatric and neurological disorders"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "What did Hegemann ask about Chlamydomonas?", "a": "How can it react so rapidly to light?"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A student wants to identify the molecule that lets Chlamydomonas's eyespot capture light. What molecule should they name?", "a": "Retinal"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?", "a": "Half a millisecond"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "How many scientists shared the 2026 Nobel Prize in Physiology or Medicine?", "a": "three"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Who is the first-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?", "a": "Karl Deisseroth"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "Who is the third-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?", "a": "Georg Nagel"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "In which year was the Nobel Prize in Physiology or Medicine awarded for light-gated ion channels and optogenetics?", "a": "2026"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?", "a": "light-gated ion channels and optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What type of ion channels are cited in the 2026 Physiology or Medicine prize?", "a": "light-gated ion channels"}
+{"set": "new", "topic": "nobelmed", "type": "recall", "q": "What long-standing research dream is mentioned as motivation for the 2026 Physiology or Medicine prize?", "a": "understanding how the brain forms memories, feelings and behaviours"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "If the popular information title mentions a light-sensitive algal protein energising neuroscience, what protein is named?", "a": "light-sensitive algal protein"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "If optogenetics is used in laboratories around the world, what does it reveal?", "a": "the brain's mysteries"}
+{"set": "new", "topic": "nobelmed", "type": "reverse", "q": "If the scientific background is titled 'Optogenetics. Discovery of a neuronal switch,' what is the neuronal switch called?", "a": "optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A lab wants to turn a specific neuron in a living mouse brain on or off using light. Which 2026 Nobel-honored method should they use?", "a": "optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A researcher wants to know what optogenetics can switch on or off in a living brain. What should they answer?", "a": "activity of individual nerve cells"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?", "a": "Physiology or Medicine"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A textbook chapter on optogenetics needs the 2026 Nobel citation. What is the citation?", "a": "for their discoveries concerning light-gated ion channels and optogenetics"}
+{"set": "new", "topic": "nobelmed", "type": "use", "q": "A journalist needs the names of the 2026 Physiology or Medicine laureates for a story on optogenetics. Who are they?", "a": "Karl Deisseroth, Peter Hegemann, Georg Nagel"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the chemical symbol for gold?", "a": "Au"}
+{"set": "old", "topic": "general", "type": "old", "q": "Which planet is closest to the Sun?", "a": "Mercury"}
+{"set": "old", "topic": "general", "type": "old", "q": "What gas do plants absorb from the atmosphere for photosynthesis?", "a": "Carbon dioxide"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the largest ocean on Earth?", "a": "Pacific Ocean"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the capital of Australia?", "a": "Canberra"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the longest river in Africa?", "a": "Nile"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the largest country in the world by area?", "a": "Russia"}
+{"set": "old", "topic": "general", "type": "old", "q": "On which continent is the Sahara Desert?", "a": "Africa"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the capital of Canada?", "a": "Ottawa"}
+{"set": "old", "topic": "general", "type": "old", "q": "Who was the first President of the United States?", "a": "George Washington"}
+{"set": "old", "topic": "general", "type": "old", "q": "In what year did World War II end?", "a": "1945"}
+{"set": "old", "topic": "general", "type": "old", "q": "Who was the first person to walk on the Moon?", "a": "Neil Armstrong"}
+{"set": "old", "topic": "general", "type": "old", "q": "Which ancient civilization built the pyramids at Giza?", "a": "Ancient Egyptians"}
+{"set": "old", "topic": "general", "type": "old", "q": "What wall divided Berlin from 1961 to 1989?", "a": "Berlin Wall"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the value of pi to two decimal places?", "a": "3.14"}
+{"set": "old", "topic": "general", "type": "old", "q": "How many sides does a hexagon have?", "a": "6"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the square root of 144?", "a": "12"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is 7 multiplied by 8?", "a": "56"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the chemical formula for water?", "a": "H2O"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the hardest natural substance?", "a": "Diamond"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the largest planet in the Solar System?", "a": "Jupiter"}
+{"set": "old", "topic": "general", "type": "old", "q": "Who wrote \"Hamlet\"?", "a": "William Shakespeare"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the smallest prime number?", "a": "2"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the hardest natural substance on Earth?", "a": "Diamond"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the capital of Brazil?", "a": "Brasília"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the chemical symbol for potassium?", "a": "K"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the longest bone in the human body?", "a": "Femur"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the capital of Turkey?", "a": "Ankara"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the largest internal organ in the human body?", "a": "Liver"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the square root of 225?", "a": "15"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the largest country by area?", "a": "Russia"}
+{"set": "old", "topic": "general", "type": "old", "q": "What planet is known as the Red Planet?", "a": "Mars"}
+{"set": "old", "topic": "general", "type": "old", "q": "Who wrote Romeo and Juliet?", "a": "William Shakespeare"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the capital of France?", "a": "Paris"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the capital of Japan?", "a": "Tokyo"}
+{"set": "old", "topic": "general", "type": "old", "q": "In which continent is the Sahara Desert?", "a": "Africa"}
+{"set": "old", "topic": "general", "type": "old", "q": "Who developed the theory of relativity?", "a": "Albert Einstein"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the largest planet in our solar system?", "a": "Jupiter"}
+{"set": "old", "topic": "general", "type": "old", "q": "Who painted the Mona Lisa?", "a": "Leonardo da Vinci"}
+{"set": "old", "topic": "general", "type": "old", "q": "What is the freezing point of water in degrees Celsius?", "a": "0"}
+{"set": "old", "topic": "general", "type": "old", "q": "What year did World War II end?", "a": "1945"}

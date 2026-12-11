@@ -1,0 +1,104 @@
+{
+ "base": {
+  "mean_over_questions": 0.102,
+  "n": 197
+ },
+ "raw": {
+  "mean_over_questions": 0.147,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.095,
+   "PAR Technology PAR Handheld": 0.192,
+   "Noah's Ark Turkish mound": 0.071,
+   "ATP Finals schedule": 0.194,
+   "Duration of Status rule": 0.172,
+   "Global Economic Outlook November 2026": 0.062,
+   "Hera Mission Arrival": 0.2,
+   "Largest M&A deals": 0.161
+  }
+ },
+ "recipe": {
+  "mean_over_questions": 0.249,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.19,
+   "PAR Technology PAR Handheld": 0.192,
+   "Noah's Ark Turkish mound": 0.214,
+   "ATP Finals schedule": 0.161,
+   "Duration of Status rule": 0.517,
+   "Global Economic Outlook November 2026": 0.312,
+   "Hera Mission Arrival": 0.267,
+   "Largest M&A deals": 0.161
+  }
+ },
+ "r0": {
+  "mean_over_questions": 0.193,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.19,
+   "PAR Technology PAR Handheld": 0.192,
+   "Noah's Ark Turkish mound": 0.071,
+   "ATP Finals schedule": 0.226,
+   "Duration of Status rule": 0.241,
+   "Global Economic Outlook November 2026": 0.25,
+   "Hera Mission Arrival": 0.133,
+   "Largest M&A deals": 0.226
+  }
+ },
+ "r1": {
+  "mean_over_questions": 0.259,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.19,
+   "PAR Technology PAR Handheld": 0.231,
+   "Noah's Ark Turkish mound": 0.179,
+   "ATP Finals schedule": 0.29,
+   "Duration of Status rule": 0.345,
+   "Global Economic Outlook November 2026": 0.25,
+   "Hera Mission Arrival": 0.333,
+   "Largest M&A deals": 0.258
+  }
+ },
+ "r2": {
+  "mean_over_questions": 0.254,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.238,
+   "PAR Technology PAR Handheld": 0.308,
+   "Noah's Ark Turkish mound": 0.179,
+   "ATP Finals schedule": 0.226,
+   "Duration of Status rule": 0.345,
+   "Global Economic Outlook November 2026": 0.188,
+   "Hera Mission Arrival": 0.4,
+   "Largest M&A deals": 0.194
+  }
+ },
+ "grpo": {
+  "mean_over_questions": 0.213,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.19,
+   "PAR Technology PAR Handheld": 0.154,
+   "Noah's Ark Turkish mound": 0.107,
+   "ATP Finals schedule": 0.161,
+   "Duration of Status rule": 0.483,
+   "Global Economic Outlook November 2026": 0.125,
+   "Hera Mission Arrival": 0.267,
+   "Largest M&A deals": 0.194
+  }
+ },
+ "grpo2": {
+  "mean_over_questions": 0.249,
+  "n": 197,
+  "per_topic": {
+   "2026 Grammys": 0.238,
+   "PAR Technology PAR Handheld": 0.231,
+   "Noah's Ark Turkish mound": 0.25,
+   "ATP Finals schedule": 0.29,
+   "Duration of Status rule": 0.276,
+   "Global Economic Outlook November 2026": 0.25,
+   "Hera Mission Arrival": 0.267,
+   "Largest M&A deals": 0.194
+  }
+ }
+}

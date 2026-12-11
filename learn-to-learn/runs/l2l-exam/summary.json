@@ -1,0 +1,50 @@
+{
+ "2026 Grammys": {
+  "questions": 60,
+  "known_before": 36,
+  "confirmed": 54,
+  "vetted": 21
+ },
+ "PAR Technology PAR Handheld": {
+  "questions": 60,
+  "known_before": 10,
+  "confirmed": 35,
+  "vetted": 26
+ },
+ "Noah's Ark Turkish mound": {
+  "questions": 60,
+  "known_before": 7,
+  "confirmed": 35,
+  "vetted": 28
+ },
+ "ATP Finals schedule": {
+  "questions": 60,
+  "known_before": 15,
+  "confirmed": 43,
+  "vetted": 31
+ },
+ "Duration of Status rule": {
+  "questions": 60,
+  "known_before": 24,
+  "confirmed": 50,
+  "vetted": 29
+ },
+ "Global Economic Outlook November 2026": {
+  "questions": 60,
+  "known_before": 18,
+  "confirmed": 26,
+  "vetted": 16
+ },
+ "Hera Mission Arrival": {
+  "questions": 48,
+  "known_before": 12,
+  "confirmed": 23,
+  "vetted": 15
+ },
+ "Largest M&A deals": {
+  "questions": 60,
+  "known_before": 19,
+  "confirmed": 48,
+  "vetted": 31
+ }
+}

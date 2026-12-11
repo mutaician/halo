@@ -1,0 +1,160 @@
+{
+ "acc": {
+  "r0-j0": {
+   "November 2026 AI model releases": 0.138,
+   "November jobs report": 0.186,
+   "AI for Good Film Festival": 0.077,
+   "Apple MacBook Pro PROLED XDR": 0.619,
+   "U.S. House Elections 2026": 0.143,
+   "CERN rare particle decay": 0.298,
+   "Supreme Court asylum challenge": 0.255,
+   "Roman treasures excavation": 0.109,
+   "SEC Football Championship Game": 0.15,
+   "Record-breaking El Niño": 0.019,
+   "Giro d'Italia Tour Of California": 0.054,
+   "College Football Transfer Portal": 0.176
+  },
+  "r0-j1": {
+   "November 2026 AI model releases": 0.074,
+   "November jobs report": 0.322,
+   "AI for Good Film Festival": 0.103,
+   "Apple MacBook Pro PROLED XDR": 0.548,
+   "U.S. House Elections 2026": 0.107,
+   "CERN rare particle decay": 0.255,
+   "Supreme Court asylum challenge": 0.216,
+   "Roman treasures excavation": 0.217,
+   "SEC Football Championship Game": 0.225,
+   "Record-breaking El Niño": 0.038,
+   "Giro d'Italia Tour Of California": 0.036,
+   "College Football Transfer Portal": 0.118
+  },
+  "r0-j2": {
+   "November 2026 AI model releases": 0.128,
+   "November jobs report": 0.271,
+   "AI for Good Film Festival": 0.103,
+   "Apple MacBook Pro PROLED XDR": 0.405,
+   "U.S. House Elections 2026": 0.196,
+   "CERN rare particle decay": 0.362,
+   "Supreme Court asylum challenge": 0.235,
+   "Roman treasures excavation": 0.174,
+   "SEC Football Championship Game": 0.25,
+   "Record-breaking El Niño": 0.038,
+   "Giro d'Italia Tour Of California": 0.107,
+   "College Football Transfer Portal": 0.088
+  },
+  "r0-j3": {
+   "November 2026 AI model releases": 0.128,
+   "November jobs report": 0.186,
+   "AI for Good Film Festival": 0.154,
+   "Apple MacBook Pro PROLED XDR": 0.476,
+   "U.S. House Elections 2026": 0.089,
+   "CERN rare particle decay": 0.34,
+   "Supreme Court asylum challenge": 0.157,
+   "Roman treasures excavation": 0.043,
+   "SEC Football Championship Game": 0.175,
+   "Record-breaking El Niño": 0.057,
+   "Giro d'Italia Tour Of California": 0.054,
+   "College Football Transfer Portal": 0.118
+  },
+  "r0-j0s1": {
+   "November 2026 AI model releases": 0.128,
+   "November jobs report": 0.203,
+   "AI for Good Film Festival": 0.154,
+   "Apple MacBook Pro PROLED XDR": 0.619,
+   "U.S. House Elections 2026": 0.179,
+   "CERN rare particle decay": 0.277,
+   "Supreme Court asylum challenge": 0.118,
+   "Roman treasures excavation": 0.13,
+   "SEC Football Championship Game": 0.175,
+   "Record-breaking El Niño": 0.075,
+   "Giro d'Italia Tour Of California": 0.054,
+   "College Football Transfer Portal": 0.088
+  }
+ },
+ "reward": {
+  "November 2026 AI model releases": {
+   "0": 0.138,
+   "1": 0.074,
+   "2": 0.128,
+   "3": 0.128
+  },
+  "November jobs report": {
+   "1": 0.186,
+   "2": 0.322,
+   "3": 0.271,
+   "0": 0.186
+  },
+  "AI for Good Film Festival": {
+   "2": 0.077,
+   "3": 0.103,
+   "0": 0.103,
+   "1": 0.154
+  },
+  "Apple MacBook Pro PROLED XDR": {
+   "3": 0.619,
+   "0": 0.548,
+   "1": 0.405,
+   "2": 0.476
+  },
+  "U.S. House Elections 2026": {
+   "0": 0.143,
+   "1": 0.107,
+   "2": 0.196,
+   "3": 0.089
+  },
+  "CERN rare particle decay": {
+   "1": 0.298,
+   "2": 0.255,
+   "3": 0.362,
+   "0": 0.34
+  },
+  "Supreme Court asylum challenge": {
+   "2": 0.255,
+   "3": 0.216,
+   "0": 0.235,
+   "1": 0.157
+  },
+  "Roman treasures excavation": {
+   "3": 0.109,
+   "0": 0.217,
+   "1": 0.174,
+   "2": 0.043
+  },
+  "SEC Football Championship Game": {
+   "0": 0.15,
+   "1": 0.225,
+   "2": 0.25,
+   "3": 0.175
+  },
+  "Record-breaking El Niño": {
+   "1": 0.019,
+   "2": 0.038,
+   "3": 0.038,
+   "0": 0.057
+  },
+  "Giro d'Italia Tour Of California": {
+   "2": 0.054,
+   "3": 0.036,
+   "0": 0.107,
+   "1": 0.054
+  },
+  "College Football Transfer Portal": {
+   "3": 0.176,
+   "0": 0.118,
+   "1": 0.088,
+   "2": 0.118
+  }
+ },
+ "summary": {
+  "mean_reward": 0.184,
+  "seed_noise_mean_abs": 0.041,
+  "candidate_spread_mean": 0.106,
+  "per_run_mean": {
+   "r0-j0": 0.185,
+   "r0-j1": 0.188,
+   "r0-j2": 0.196,
+   "r0-j3": 0.165,
+   "r0-j0s1": 0.183
+  }
+ }
+}

@@ -13,3 +13,16 @@ runs/**/*.out
 runs/**/run.out
 runs/m0/inputs.json
 runs/m0/remote/
+
+# L2L: scraped pages stay local; job files are rebuilt from candidates
+runs/l2l/topics.json
+runs/l2l/pool.json
+runs/l2l/jobs-*.json
+runs/l2l/remote/
+runs/l2l-test/
+runs/l2l/policy-rows-*.json
+runs/l2l/gen-prompts.json
+runs/l2l-eval/jobs.json
+runs/l2l-eval/remote/
+runs/l2l/grpo-rows.json
+runs/submit/

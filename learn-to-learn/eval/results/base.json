@@ -1,0 +1,3089 @@
+{
+ "summary": {
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "adapter": null,
+  "temperature": 0.6,
+  "n_new": 126,
+  "n_old": 41,
+  "new": {
+   "mean": 0.1587,
+   "sd": 0.008,
+   "per_seed": [
+    0.1508,
+    0.1667,
+    0.1587
+   ]
+  },
+  "old": {
+   "mean": 0.9919,
+   "sd": 0.0141,
+   "per_seed": [
+    1.0,
+    0.9756,
+    1.0
+   ]
+  }
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "new": 0.1508,
+   "old": 1.0,
+   "new_by_topic": {
+    "nobelmed": 0.25,
+    "riemann": 0.0667,
+    "worldcup": 0.1212
+   },
+   "new_by_type": {
+    "recall": 0.1268,
+    "reverse": 0.0741,
+    "use": 0.2857
+   },
+   "secs": 884,
+   "answers": [
+    {
+     "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+     "gold": "Levent Alpöge",
+     "pred": "Terence Tao",
+     "ok": false
+    },
+    {
+     "q": "Which expanded conjecture did Alpöge say his proof confirms?",
+     "gold": "Generalized Riemann Hypothesis",
+     "pred": "expanded abc conjecture",
+     "ok": false
+    },
+    {
+     "q": "What did Andrew Sutherland call the event in his reaction?",
+     "gold": "A human triumph / a day for celebration",
+     "pred": "a farce",
+     "ok": false
+    },
+    {
+     "q": "According to Sutherland, what was perhaps the single most important step in the proof?",
+     "gold": "Building a machine that can think",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?",
+     "gold": "Grief",
+     "pred": "Impostor syndrome",
+     "ok": false
+    },
+    {
+     "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?",
+     "gold": "Dawn",
+     "pred": "step",
+     "ok": false
+    },
+    {
+     "q": "What role did Lean play in Alpöge's proof?",
+     "gold": "It verifies the mathematical correctness of each argument",
+     "pred": "Formal verification/proof assistant",
+     "ok": true
+    },
+    {
+     "q": "The Rosetta Stone comparison was made by which mathematician?",
+     "gold": "Hector Pasten",
+     "pred": "Jean-François Champollion",
+     "ok": false
+    },
+    {
+     "q": "Which AI company employed the mathematician who claimed the Riemann proof?",
+     "gold": "Anthropic",
+     "pred": "Google DeepMind",
+     "ok": false
+    },
+    {
+     "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+     "gold": "Andrew Sutherland",
+     "pred": "Kevin Buzzard",
+     "ok": false
+    },
+    {
+     "q": "The phrase 'the world has changed' was said by which mathematician?",
+     "gold": "Andrew Sutherland",
+     "pred": "G. H. Hardy",
+     "ok": false
+    },
+    {
+     "q": "What did the Riemann result cap off, according to the article?",
+     "gold": "Technology's year-long conquest of math",
+     "pred": "a century of progress",
+     "ok": false
+    },
+    {
+     "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?",
+     "gold": "Anthropic's record-breaking stock market debut",
+     "pred": "I don't have enough context.",
+     "ok": false
+    },
+    {
+     "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+     "gold": "That the hypothesis is properly coded and the proof is correct",
+     "pred": "That the proof is correct",
+     "ok": false
+    },
+    {
+     "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+     "gold": "From unreliable college student to superhuman force",
+     "pred": "from arithmetic to calculus",
+     "ok": false
+    },
+    {
+     "q": "Which AI company has kept Levent Alpöge on staff since 2024?",
+     "gold": "Anthropic",
+     "pred": "Tohum AI",
+     "ok": false
+    },
+    {
+     "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+     "gold": "Jarred Sumner",
+     "pred": "Jack Clark",
+     "ok": false
+    },
+    {
+     "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?",
+     "gold": "A lower bound on the proportion of zeros on the critical line",
+     "pred": "the bounds for the error term in the prime number theorem",
+     "ok": false
+    },
+    {
+     "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?",
+     "gold": "As an application of Stepanov's method, but without a multiplicity argument",
+     "pred": "not a new proof",
+     "ok": false
+    },
+    {
+     "q": "1992 is the birth year of which mathematician?",
+     "gold": "Levent Alpöge",
+     "pred": "No clear answer",
+     "ok": false
+    },
+    {
+     "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?",
+     "gold": "Levent Alpöge",
+     "pred": "Will Sawin",
+     "ok": false
+    },
+    {
+     "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?",
+     "gold": "31 million output tokens on 650 ideas over 60 agents",
+     "pred": "No figures (it was not a valid proof).",
+     "ok": false
+    },
+    {
+     "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+     "gold": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+     "pred": "No proof was found; the attempt did not establish the Riemann hypothesis.",
+     "ok": true
+    },
+    {
+     "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+     "gold": "An epochal year in which AI has systematically conquered mathematics",
+     "pred": "The Year of AI",
+     "ok": false
+    },
+    {
+     "q": "On what date did OpenAI announce 377 results?",
+     "gold": "October 6, 2026",
+     "pred": "November 30, 2022",
+     "ok": false
+    },
+    {
+     "q": "How many results did OpenAI announce on October 6, 2026?",
+     "gold": "377",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "What did one of OpenAI's announced results claim to settle?",
+     "gold": "the quasi-Riemann hypothesis",
+     "pred": "A long-standing mathematical conjecture",
+     "ok": false
+    },
+    {
+     "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?",
+     "gold": "the first 12 trillion",
+     "pred": "10^13",
+     "ok": false
+    },
+    {
+     "q": "Who said the proof is “a surprising synthesis of well-known ideas”?",
+     "gold": "Alexander Dunn",
+     "pred": "Timothy Gowers",
+     "ok": false
+    },
+    {
+     "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?",
+     "gold": "the quasi-Riemann hypothesis",
+     "pred": "quasi-Riemann hypothesis",
+     "ok": true
+    },
+    {
+     "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+     "gold": "An unreleased research version",
+     "pred": "Claude Opus 4.6",
+     "ok": false
+    },
+    {
+     "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+     "gold": "Jarred Sumner",
+     "pred": "Terence Tao",
+     "ok": false
+    },
+    {
+     "q": "How many ideas did Claude initially generate and try before the successful attempt?",
+     "gold": "650",
+     "pred": "3",
+     "ok": false
+    },
+    {
+     "q": "How many output tokens did the unreleased research version use for the result?",
+     "gold": "31 million",
+     "pred": "?",
+     "ok": false
+    },
+    {
+     "q": "What did the subagents run thousands of against known zeta zeros?",
+     "gold": "Numerical checks",
+     "pred": "tests",
+     "ok": false
+    },
+    {
+     "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+     "gold": "Messages of encouragement",
+     "pred": "keyboard input",
+     "ok": false
+    },
+    {
+     "q": "What initial attitude did Jarred’s encouragement help Claude overcome?",
+     "gold": "Skepticism that it could make meaningful progress",
+     "pred": "self-doubt",
+     "ok": false
+    },
+    {
+     "q": "How many arXiv papers did subagents download to check whether the finding was already known?",
+     "gold": "54",
+     "pred": "3",
+     "ok": false
+    },
+    {
+     "q": "Which two Anthropic mathematicians examined Claude’s work?",
+     "gold": "Levent Alpöge and Ralph Furman",
+     "pred": "Jack Krawczyk and ...",
+     "ok": false
+    },
+    {
+     "q": "What standard validation tool did the Lean formalization pass?",
+     "gold": "Comparator",
+     "pred": "Lean’s kernel",
+     "ok": false
+    },
+    {
+     "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?",
+     "gold": "Brian Greene",
+     "pred": "Terence Tao",
+     "ok": false
+    },
+    {
+     "q": "What does Kontorovich argue the value of a mathematician is shifting toward?",
+     "gold": "Understanding and communication",
+     "pred": "Solving real-world problems",
+     "ok": false
+    },
+    {
+     "q": "What series is the program part of?",
+     "gold": "Rethinking Reality",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "A student is asked what AI took an unprecedented step toward. What should they answer?",
+     "gold": "Solving the Riemann Hypothesis",
+     "pred": "artificial general intelligence",
+     "ok": false
+    },
+    {
+     "q": "A student is asked what question the talk raises about math departments. What should they answer?",
+     "gold": "Will math departments still exist?",
+     "pred": "What role do math departments play in shaping how mathematicians see their field?",
+     "ok": false
+    },
+    {
+     "q": "Which Moroccan forward has 4 assists?",
+     "gold": "Brahim Diaz",
+     "pred": "Azzedine Ounahi",
+     "ok": false
+    },
+    {
+     "q": "Which Brazilian midfielder has 4 assists?",
+     "gold": "Bruno Guimaraes",
+     "pred": "Casemiro",
+     "ok": false
+    },
+    {
+     "q": "What pass total is listed for Aymeric Laporte?",
+     "gold": "660",
+     "pred": "I don’t have a specific source or table for Aymeric Laporte’s pass total.",
+     "ok": false
+    },
+    {
+     "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+     "gold": "Johan Manzambi",
+     "pred": "Granit Xhaka",
+     "ok": false
+    },
+    {
+     "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+     "gold": "Bukayo Saka",
+     "pred": "Harry Kane",
+     "ok": false
+    },
+    {
+     "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+     "gold": "Belgium (BEL)",
+     "pred": "Brazil",
+     "ok": false
+    },
+    {
+     "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+     "gold": "Argentina",
+     "pred": "Not yet played",
+     "ok": false
+    },
+    {
+     "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+     "gold": "Argentina",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which two teams contested the 2026 FIFA World Cup final?",
+     "gold": "Spain and Argentina",
+     "pred": "Not yet held",
+     "ok": false
+    },
+    {
+     "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+     "gold": "New York New Jersey Stadium",
+     "pred": "MetLife Stadium",
+     "ok": true
+    },
+    {
+     "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+     "gold": "Spain",
+     "pred": "Not yet determined",
+     "ok": false
+    },
+    {
+     "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+     "gold": "Argentina",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+     "gold": "Second",
+     "pred": "3",
+     "ok": false
+    },
+    {
+     "q": "Which country claimed its second World Cup title in 2026?",
+     "gold": "Spain",
+     "pred": "Spain",
+     "ok": true
+    },
+    {
+     "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+     "gold": "New York New Jersey Stadium",
+     "pred": "MetLife Stadium",
+     "ok": true
+    },
+    {
+     "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+     "gold": "Argentina",
+     "pred": "Not known yet",
+     "ok": false
+    },
+    {
+     "q": "Who was the head coach of the 2026 World Cup champions?",
+     "gold": "De la Fuente",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+     "gold": "Sidny Lopes Cabral",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which two national teams played the 2026 World Cup final?",
+     "gold": "Spain and Argentina",
+     "pred": "Not yet determined",
+     "ok": false
+    },
+    {
+     "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+     "gold": "France and England",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which two teams played the 2026 semi-final that did not feature England?",
+     "gold": "France and Spain",
+     "pred": "France and Spain",
+     "ok": true
+    },
+    {
+     "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+     "gold": "Norway and England",
+     "pred": "Norway vs. [opponent]",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+     "gold": "Argentina and Egypt",
+     "pred": "Not yet played",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+     "gold": "Switzerland and Colombia",
+     "pred": "Colombia vs. Ghana",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Spain v Belgium?",
+     "gold": "Quarter-final",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Mexico v England?",
+     "gold": "Round of 16",
+     "pred": "Quarter-final",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Brazil v Norway?",
+     "gold": "Round of 16",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Paraguay v France?",
+     "gold": "Round of 16",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+     "gold": "Round of 32",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "A feature on the USA's young players names two standouts. Who are they?",
+     "gold": "Hall and Sullivan",
+     "pred": "Christian Pulisic and Sergiño Dest",
+     "ok": false
+    },
+    {
+     "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+     "gold": "Paraguay",
+     "pred": "No one can be known yet.",
+     "ok": false
+    },
+    {
+     "q": "A player said Haiti went crazy when he scored. Who was the player?",
+     "gold": "Isidor",
+     "pred": "Jérémy Ménez",
+     "ok": false
+    },
+    {
+     "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+     "gold": "Egypt",
+     "pred": "TBD",
+     "ok": false
+    },
+    {
+     "q": "What did Karl Deisseroth transform channelrhodopsin into?",
+     "gold": "A light-controlled switch for nerve cells",
+     "pred": "An optogenetic tool for light-controlled neuronal control",
+     "ok": true
+    },
+    {
+     "q": "Who was the Chair of the Nobel Committee for Physiology or Medicine in 2026?",
+     "gold": "Per Svenningsson",
+     "pred": "Åkeus?",
+     "ok": false
+    },
+    {
+     "q": "What is Georg Nagel's professorial field?",
+     "gold": "Molecular Plant Physiology",
+     "pred": "History",
+     "ok": false
+    },
+    {
+     "q": "What year did Karl Deisseroth earn his MD?",
+     "gold": "2000",
+     "pred": "1999",
+     "ok": false
+    },
+    {
+     "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "12 million Swedish kronor",
+     "pred": "11 million Swedish kronor",
+     "ok": false
+    },
+    {
+     "q": "If a laureate is a Hertie Senior Professor of Neuroscience at Humboldt University of Berlin, who is it?",
+     "gold": "Peter Hegemann",
+     "pred": "Eric Kandel",
+     "ok": false
+    },
+    {
+     "q": "If a laureate was born in 1953, who is it?",
+     "gold": "Georg Nagel",
+     "pred": "?",
+     "ok": false
+    },
+    {
+     "q": "If a laureate is the D.H. Chen Professor at Stanford University, who is it?",
+     "gold": "Karl Deisseroth",
+     "pred": "John C. Polanyi?",
+     "ok": false
+    },
+    {
+     "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?",
+     "gold": "Restore sight",
+     "pred": "Restore vision",
+     "ok": true
+    },
+    {
+     "q": "In what year were Karl Deisseroth, Peter Hegemann, and Georg Nagel awarded the Nobel Prize in Physiology or Medicine?",
+     "gold": "2026",
+     "pred": "2010",
+     "ok": false
+    },
+    {
+     "q": "Which 2026 laureate introduced the channelrhodopsin gene into rat nerve cells?",
+     "gold": "Karl Deisseroth",
+     "pred": "Karl Deisseroth",
+     "ok": true
+    },
+    {
+     "q": "What does optogenetics make it possible to switch on or off in a living brain?",
+     "gold": "activity of individual nerve cells",
+     "pred": "individual neurons",
+     "ok": true
+    },
+    {
+     "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?",
+     "gold": "light-gated ion channels and optogenetics",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "What did optogenetics rapidly gain after its development?",
+     "gold": "global impact",
+     "pred": "popularity",
+     "ok": false
+    },
+    {
+     "q": "Karl Deisseroth, Peter Hegemann, and Georg Nagel shared which 2026 Nobel Prize?",
+     "gold": "Physiology or Medicine",
+     "pred": "Chemistry",
+     "ok": false
+    },
+    {
+     "q": "Which two 2026 laureates discovered channelrhodopsin?",
+     "gold": "Peter Hegemann and Georg Nagel",
+     "pred": "Peter Hegemann and Ed Boyden",
+     "ok": false
+    },
+    {
+     "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?",
+     "gold": "nerve cells",
+     "pred": "Rat cortical neurons",
+     "ok": true
+    },
+    {
+     "q": "Name the three 2026 Nobel Prize in Physiology or Medicine laureates.",
+     "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "What technique did the discoveries of the 2026 medicine laureates lead to?",
+     "gold": "optogenetics",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "What does optogenetics allow researchers to switch on or off in a living brain?",
+     "gold": "activity of individual nerve cells",
+     "pred": "specific neurons",
+     "ok": true
+    },
+    {
+     "q": "Which 2026 medicine laureate was photographed with family at the laureate Get together at the Nobel Prize Museum?",
+     "gold": "Georg Nagel",
+     "pred": "Unavailable",
+     "ok": false
+    },
+    {
+     "q": "What did Mattias Karlén illustrate for the Nobel Committee for Physiology or Medicine?",
+     "gold": "the 2026 medicine discovery",
+     "pred": "The Nobel Prize medals?",
+     "ok": false
+    },
+    {
+     "q": "A researcher wants to switch off a specific nerve cell in a living mouse brain using light. Which 2026 Nobel Prize-winning technique should they use?",
+     "gold": "optogenetics",
+     "pred": "Optogenetics",
+     "ok": true
+    },
+    {
+     "q": "A historian is looking for the 2026 medicine laureate photographed with family at the Nobel Prize Museum Get together. Who is it?",
+     "gold": "Georg Nagel",
+     "pred": "Not known",
+     "ok": false
+    },
+    {
+     "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?",
+     "gold": "Physiology or Medicine",
+     "pred": "Physiology or Medicine",
+     "ok": true
+    },
+    {
+     "q": "Approximately how much does the human brain weigh according to the page?",
+     "gold": "Around 1.3 kilograms",
+     "pred": "About 1.4 kg (3 lb)",
+     "ok": false
+    },
+    {
+     "q": "What did Crick conclude would be ideal to match the rapid signals in nerve cells?",
+     "gold": "Light",
+     "pred": "?",
+     "ok": false
+    },
+    {
+     "q": "What did the 2026 laureates discover that acts as a switch for nerve cells?",
+     "gold": "A molecular switch",
+     "pred": "A molecular switch for nerve cells",
+     "ok": true
+    },
+    {
+     "q": "What is Chlamydomonas famous for?",
+     "gold": "Swimming towards light",
+     "pred": "As a model organism in biology",
+     "ok": false
+    },
+    {
+     "q": "What can optogenetics study?",
+     "gold": "Types of neurons involved in psychiatric and neurological disorders",
+     "pred": "Neural circuits",
+     "ok": false
+    },
+    {
+     "q": "What did Hegemann ask about Chlamydomonas?",
+     "gold": "How can it react so rapidly to light?",
+     "pred": "How it senses light/phototaxis",
+     "ok": false
+    },
+    {
+     "q": "A student wants to identify the molecule that lets Chlamydomonas's eyespot capture light. What molecule should they name?",
+     "gold": "Retinal",
+     "pred": "Zeaxanthin",
+     "ok": false
+    },
+    {
+     "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?",
+     "gold": "Half a millisecond",
+     "pred": "<think>\nWe need answer exact delay measured by Hegemann between light and electrical impulse in Chlamydomonas. Need identify likely from text. Let's reason deeply.\n\nQuestion phrasing: \"A physiologist wants",
+     "ok": false
+    },
+    {
+     "q": "How many scientists shared the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "three",
+     "pred": "Not yet awarded",
+     "ok": false
+    },
+    {
+     "q": "Who is the first-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "Karl Deisseroth",
+     "pred": "Not awarded yet",
+     "ok": false
+    },
+    {
+     "q": "Who is the third-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "Georg Nagel",
+     "pred": "Not announced yet",
+     "ok": false
+    },
+    {
+     "q": "In which year was the Nobel Prize in Physiology or Medicine awarded for light-gated ion channels and optogenetics?",
+     "gold": "2026",
+     "pred": "2020",
+     "ok": false
+    },
+    {
+     "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "light-gated ion channels and optogenetics",
+     "pred": "No answer available.",
+     "ok": false
+    },
+    {
+     "q": "What type of ion channels are cited in the 2026 Physiology or Medicine prize?",
+     "gold": "light-gated ion channels",
+     "pred": "Voltage-gated sodium channels",
+     "ok": false
+    },
+    {
+     "q": "What long-standing research dream is mentioned as motivation for the 2026 Physiology or Medicine prize?",
+     "gold": "understanding how the brain forms memories, feelings and behaviours",
+     "pred": "I don’t know",
+     "ok": false
+    },
+    {
+     "q": "If the popular information title mentions a light-sensitive algal protein energising neuroscience, what protein is named?",
+     "gold": "light-sensitive algal protein",
+     "pred": "channelrhodopsin",
+     "ok": true
+    },
+    {
+     "q": "If optogenetics is used in laboratories around the world, what does it reveal?",
+     "gold": "the brain's mysteries",
+     "pred": "How specific neurons control behavior",
+     "ok": false
+    },
+    {
+     "q": "If the scientific background is titled 'Optogenetics. Discovery of a neuronal switch,' what is the neuronal switch called?",
+     "gold": "optogenetics",
+     "pred": "Channelrhodopsin",
+     "ok": false
+    },
+    {
+     "q": "A lab wants to turn a specific neuron in a living mouse brain on or off using light. Which 2026 Nobel-honored method should they use?",
+     "gold": "optogenetics",
+     "pred": "Optogenetics",
+     "ok": true
+    },
+    {
+     "q": "A researcher wants to know what optogenetics can switch on or off in a living brain. What should they answer?",
+     "gold": "activity of individual nerve cells",
+     "pred": "Specific neurons",
+     "ok": false
+    },
+    {
+     "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?",
+     "gold": "Physiology or Medicine",
+     "pred": "Physiology or Medicine",
+     "ok": true
+    },
+    {
+     "q": "A textbook chapter on optogenetics needs the 2026 Nobel citation. What is the citation?",
+     "gold": "for their discoveries concerning light-gated ion channels and optogenetics",
+     "pred": "Karl Deisseroth — 2010 Nobel Prize in Chemistry (optogenetics)",
+     "ok": false
+    },
+    {
+     "q": "A journalist needs the names of the 2026 Physiology or Medicine laureates for a story on optogenetics. Who are they?",
+     "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+     "pred": "Not known yet",
+     "ok": false
+    },
+    {
+     "q": "What is the chemical symbol for gold?",
+     "gold": "Au",
+     "pred": "Au",
+     "ok": true
+    },
+    {
+     "q": "Which planet is closest to the Sun?",
+     "gold": "Mercury",
+     "pred": "Mercury",
+     "ok": true
+    },
+    {
+     "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+     "gold": "Carbon dioxide",
+     "pred": "Carbon dioxide",
+     "ok": true
+    },
+    {
+     "q": "What is the largest ocean on Earth?",
+     "gold": "Pacific Ocean",
+     "pred": "Pacific Ocean",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Australia?",
+     "gold": "Canberra",
+     "pred": "Canberra",
+     "ok": true
+    },
+    {
+     "q": "What is the longest river in Africa?",
+     "gold": "Nile",
+     "pred": "Nile River",
+     "ok": true
+    },
+    {
+     "q": "What is the largest country in the world by area?",
+     "gold": "Russia",
+     "pred": "Russia",
+     "ok": true
+    },
+    {
+     "q": "On which continent is the Sahara Desert?",
+     "gold": "Africa",
+     "pred": "Africa",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Canada?",
+     "gold": "Ottawa",
+     "pred": "Ottawa",
+     "ok": true
+    },
+    {
+     "q": "Who was the first President of the United States?",
+     "gold": "George Washington",
+     "pred": "George Washington",
+     "ok": true
+    },
+    {
+     "q": "In what year did World War II end?",
+     "gold": "1945",
+     "pred": "1945",
+     "ok": true
+    },
+    {
+     "q": "Who was the first person to walk on the Moon?",
+     "gold": "Neil Armstrong",
+     "pred": "Neil Armstrong",
+     "ok": true
+    },
+    {
+     "q": "Which ancient civilization built the pyramids at Giza?",
+     "gold": "Ancient Egyptians",
+     "pred": "Ancient Egyptians",
+     "ok": true
+    },
+    {
+     "q": "What wall divided Berlin from 1961 to 1989?",
+     "gold": "Berlin Wall",
+     "pred": "Berlin Wall",
+     "ok": true
+    },
+    {
+     "q": "What is the value of pi to two decimal places?",
+     "gold": "3.14",
+     "pred": "3.14",
+     "ok": true
+    },
+    {
+     "q": "How many sides does a hexagon have?",
+     "gold": "6",
+     "pred": "6",
+     "ok": true
+    },
+    {
+     "q": "What is the square root of 144?",
+     "gold": "12",
+     "pred": "12",
+     "ok": true
+    },
+    {
+     "q": "What is 7 multiplied by 8?",
+     "gold": "56",
+     "pred": "56",
+     "ok": true
+    },
+    {
+     "q": "What is the chemical formula for water?",
+     "gold": "H2O",
+     "pred": "H2O",
+     "ok": true
+    },
+    {
+     "q": "What is the hardest natural substance?",
+     "gold": "Diamond",
+     "pred": "Diamond",
+     "ok": true
+    },
+    {
+     "q": "What is the largest planet in the Solar System?",
+     "gold": "Jupiter",
+     "pred": "Jupiter",
+     "ok": true
+    },
+    {
+     "q": "Who wrote \"Hamlet\"?",
+     "gold": "William Shakespeare",
+     "pred": "William Shakespeare",
+     "ok": true
+    },
+    {
+     "q": "What is the smallest prime number?",
+     "gold": "2",
+     "pred": "2",
+     "ok": true
+    },
+    {
+     "q": "What is the hardest natural substance on Earth?",
+     "gold": "Diamond",
+     "pred": "Diamond",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Brazil?",
+     "gold": "Brasília",
+     "pred": "Brasília",
+     "ok": true
+    },
+    {
+     "q": "What is the chemical symbol for potassium?",
+     "gold": "K",
+     "pred": "K",
+     "ok": true
+    },
+    {
+     "q": "What is the longest bone in the human body?",
+     "gold": "Femur",
+     "pred": "Femur",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Turkey?",
+     "gold": "Ankara",
+     "pred": "Ankara",
+     "ok": true
+    },
+    {
+     "q": "What is the largest internal organ in the human body?",
+     "gold": "Liver",
+     "pred": "Liver",
+     "ok": true
+    },
+    {
+     "q": "What is the square root of 225?",
+     "gold": "15",
+     "pred": "15",
+     "ok": true
+    },
+    {
+     "q": "What is the largest country by area?",
+     "gold": "Russia",
+     "pred": "Russia",
+     "ok": true
+    },
+    {
+     "q": "What planet is known as the Red Planet?",
+     "gold": "Mars",
+     "pred": "Mars",
+     "ok": true
+    },
+    {
+     "q": "Who wrote Romeo and Juliet?",
+     "gold": "William Shakespeare",
+     "pred": "William Shakespeare",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of France?",
+     "gold": "Paris",
+     "pred": "Paris",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Japan?",
+     "gold": "Tokyo",
+     "pred": "Tokyo",
+     "ok": true
+    },
+    {
+     "q": "In which continent is the Sahara Desert?",
+     "gold": "Africa",
+     "pred": "Africa",
+     "ok": true
+    },
+    {
+     "q": "Who developed the theory of relativity?",
+     "gold": "Albert Einstein",
+     "pred": "Albert Einstein",
+     "ok": true
+    },
+    {
+     "q": "What is the largest planet in our solar system?",
+     "gold": "Jupiter",
+     "pred": "Jupiter",
+     "ok": true
+    },
+    {
+     "q": "Who painted the Mona Lisa?",
+     "gold": "Leonardo da Vinci",
+     "pred": "Leonardo da Vinci",
+     "ok": true
+    },
+    {
+     "q": "What is the freezing point of water in degrees Celsius?",
+     "gold": "0",
+     "pred": "0 °C",
+     "ok": true
+    },
+    {
+     "q": "What year did World War II end?",
+     "gold": "1945",
+     "pred": "1945",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "new": 0.1667,
+   "old": 0.9756,
+   "new_by_topic": {
+    "nobelmed": 0.3125,
+    "riemann": 0.0444,
+    "worldcup": 0.1212
+   },
+   "new_by_type": {
+    "recall": 0.1549,
+    "reverse": 0.0741,
+    "use": 0.2857
+   },
+   "secs": 881,
+   "answers": [
+    {
+     "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+     "gold": "Levent Alpöge",
+     "pred": "Terence Tao",
+     "ok": false
+    },
+    {
+     "q": "Which expanded conjecture did Alpöge say his proof confirms?",
+     "gold": "Generalized Riemann Hypothesis",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "What did Andrew Sutherland call the event in his reaction?",
+     "gold": "A human triumph / a day for celebration",
+     "pred": "a disgrace",
+     "ok": false
+    },
+    {
+     "q": "According to Sutherland, what was perhaps the single most important step in the proof?",
+     "gold": "Building a machine that can think",
+     "pred": "the removal of the \"reducible\" configurations",
+     "ok": false
+    },
+    {
+     "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?",
+     "gold": "Grief",
+     "pred": "self-doubt",
+     "ok": false
+    },
+    {
+     "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?",
+     "gold": "Dawn",
+     "pred": "bridge",
+     "ok": false
+    },
+    {
+     "q": "What role did Lean play in Alpöge's proof?",
+     "gold": "It verifies the mathematical correctness of each argument",
+     "pred": "Lean was used to formalize/verify the proof.",
+     "ok": true
+    },
+    {
+     "q": "The Rosetta Stone comparison was made by which mathematician?",
+     "gold": "Hector Pasten",
+     "pred": "Jean-François Champollion",
+     "ok": false
+    },
+    {
+     "q": "Which AI company employed the mathematician who claimed the Riemann proof?",
+     "gold": "Anthropic",
+     "pred": "OpenAI",
+     "ok": false
+    },
+    {
+     "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+     "gold": "Andrew Sutherland",
+     "pred": "Kevin Buzzard",
+     "ok": false
+    },
+    {
+     "q": "The phrase 'the world has changed' was said by which mathematician?",
+     "gold": "Andrew Sutherland",
+     "pred": "Alan Turing",
+     "ok": false
+    },
+    {
+     "q": "What did the Riemann result cap off, according to the article?",
+     "gold": "Technology's year-long conquest of math",
+     "pred": "a century of work",
+     "ok": false
+    },
+    {
+     "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?",
+     "gold": "Anthropic's record-breaking stock market debut",
+     "pred": "No context provided.",
+     "ok": false
+    },
+    {
+     "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+     "gold": "That the hypothesis is properly coded and the proof is correct",
+     "pred": "the proof was correct",
+     "ok": false
+    },
+    {
+     "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+     "gold": "From unreliable college student to superhuman force",
+     "pred": "from 14% to 78%",
+     "ok": false
+    },
+    {
+     "q": "Which AI company has kept Levent Alpöge on staff since 2024?",
+     "gold": "Anthropic",
+     "pred": "Microsoft Research",
+     "ok": false
+    },
+    {
+     "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+     "gold": "Jarred Sumner",
+     "pred": "Jack Clark",
+     "ok": false
+    },
+    {
+     "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?",
+     "gold": "A lower bound on the proportion of zeros on the critical line",
+     "pred": "the bound on the number of primes in short intervals",
+     "ok": false
+    },
+    {
+     "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?",
+     "gold": "As an application of Stepanov's method, but without a multiplicity argument",
+     "pred": "“Not a proof”",
+     "ok": false
+    },
+    {
+     "q": "1992 is the birth year of which mathematician?",
+     "gold": "Levent Alpöge",
+     "pred": "No single mathematician is uniquely identified by that year.",
+     "ok": false
+    },
+    {
+     "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?",
+     "gold": "Levent Alpöge",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?",
+     "gold": "31 million output tokens on 650 ideas over 60 agents",
+     "pred": "Not enough information given",
+     "ok": false
+    },
+    {
+     "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+     "gold": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+     "pred": "Claude did not produce a valid proof.",
+     "ok": false
+    },
+    {
+     "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+     "gold": "An epochal year in which AI has systematically conquered mathematics",
+     "pred": "the year of AI mathematics",
+     "ok": false
+    },
+    {
+     "q": "On what date did OpenAI announce 377 results?",
+     "gold": "October 6, 2026",
+     "pred": "Not enough information",
+     "ok": false
+    },
+    {
+     "q": "How many results did OpenAI announce on October 6, 2026?",
+     "gold": "377",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "What did one of OpenAI's announced results claim to settle?",
+     "gold": "the quasi-Riemann hypothesis",
+     "pred": "The Collatz conjecture",
+     "ok": false
+    },
+    {
+     "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?",
+     "gold": "the first 12 trillion",
+     "pred": "10^13",
+     "ok": false
+    },
+    {
+     "q": "Who said the proof is “a surprising synthesis of well-known ideas”?",
+     "gold": "Alexander Dunn",
+     "pred": "Grigori Perelman",
+     "ok": false
+    },
+    {
+     "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?",
+     "gold": "the quasi-Riemann hypothesis",
+     "pred": "quasi-Riemann hypothesis",
+     "ok": true
+    },
+    {
+     "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+     "gold": "An unreleased research version",
+     "pred": "Claude Opus 4.6",
+     "ok": false
+    },
+    {
+     "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+     "gold": "Jarred Sumner",
+     "pred": "Terence Tao",
+     "ok": false
+    },
+    {
+     "q": "How many ideas did Claude initially generate and try before the successful attempt?",
+     "gold": "650",
+     "pred": "3",
+     "ok": false
+    },
+    {
+     "q": "How many output tokens did the unreleased research version use for the result?",
+     "gold": "31 million",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "What did the subagents run thousands of against known zeta zeros?",
+     "gold": "Numerical checks",
+     "pred": "tests",
+     "ok": false
+    },
+    {
+     "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+     "gold": "Messages of encouragement",
+     "pred": "voice commands",
+     "ok": false
+    },
+    {
+     "q": "What initial attitude did Jarred’s encouragement help Claude overcome?",
+     "gold": "Skepticism that it could make meaningful progress",
+     "pred": "fear",
+     "ok": false
+    },
+    {
+     "q": "How many arXiv papers did subagents download to check whether the finding was already known?",
+     "gold": "54",
+     "pred": "0",
+     "ok": false
+    },
+    {
+     "q": "Which two Anthropic mathematicians examined Claude’s work?",
+     "gold": "Levent Alpöge and Ralph Furman",
+     "pred": "?",
+     "ok": false
+    },
+    {
+     "q": "What standard validation tool did the Lean formalization pass?",
+     "gold": "Comparator",
+     "pred": "Lean kernel",
+     "ok": false
+    },
+    {
+     "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?",
+     "gold": "Brian Greene",
+     "pred": "Timothy Gowers",
+     "ok": false
+    },
+    {
+     "q": "What does Kontorovich argue the value of a mathematician is shifting toward?",
+     "gold": "Understanding and communication",
+     "pred": "judgment and taste",
+     "ok": false
+    },
+    {
+     "q": "What series is the program part of?",
+     "gold": "Rethinking Reality",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "A student is asked what AI took an unprecedented step toward. What should they answer?",
+     "gold": "Solving the Riemann Hypothesis",
+     "pred": "artificial general intelligence",
+     "ok": false
+    },
+    {
+     "q": "A student is asked what question the talk raises about math departments. What should they answer?",
+     "gold": "Will math departments still exist?",
+     "pred": "Why are math departments so resistant to change?",
+     "ok": false
+    },
+    {
+     "q": "Which Moroccan forward has 4 assists?",
+     "gold": "Brahim Diaz",
+     "pred": "Youssef En-Nesyri",
+     "ok": false
+    },
+    {
+     "q": "Which Brazilian midfielder has 4 assists?",
+     "gold": "Bruno Guimaraes",
+     "pred": "Casemiro",
+     "ok": false
+    },
+    {
+     "q": "What pass total is listed for Aymeric Laporte?",
+     "gold": "660",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+     "gold": "Johan Manzambi",
+     "pred": "Xherdan Shaqiri",
+     "ok": false
+    },
+    {
+     "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+     "gold": "Bukayo Saka",
+     "pred": "Harry Kane",
+     "ok": false
+    },
+    {
+     "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+     "gold": "Belgium (BEL)",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+     "gold": "Argentina",
+     "pred": "Not yet determined",
+     "ok": false
+    },
+    {
+     "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+     "gold": "Argentina",
+     "pred": "Not yet held",
+     "ok": false
+    },
+    {
+     "q": "Which two teams contested the 2026 FIFA World Cup final?",
+     "gold": "Spain and Argentina",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+     "gold": "New York New Jersey Stadium",
+     "pred": "MetLife Stadium",
+     "ok": true
+    },
+    {
+     "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+     "gold": "Spain",
+     "pred": "Not yet played",
+     "ok": false
+    },
+    {
+     "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+     "gold": "Argentina",
+     "pred": "Not yet known",
+     "ok": false
+    },
+    {
+     "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+     "gold": "Second",
+     "pred": "2",
+     "ok": true
+    },
+    {
+     "q": "Which country claimed its second World Cup title in 2026?",
+     "gold": "Spain",
+     "pred": "Argentina",
+     "ok": false
+    },
+    {
+     "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+     "gold": "New York New Jersey Stadium",
+     "pred": "MetLife Stadium",
+     "ok": true
+    },
+    {
+     "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+     "gold": "Argentina",
+     "pred": "Not yet known",
+     "ok": false
+    },
+    {
+     "q": "Who was the head coach of the 2026 World Cup champions?",
+     "gold": "De la Fuente",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+     "gold": "Sidny Lopes Cabral",
+     "pred": "Not enough information to know.",
+     "ok": false
+    },
+    {
+     "q": "Which two national teams played the 2026 World Cup final?",
+     "gold": "Spain and Argentina",
+     "pred": "TBD",
+     "ok": false
+    },
+    {
+     "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+     "gold": "France and England",
+     "pred": "Not determined",
+     "ok": false
+    },
+    {
+     "q": "Which two teams played the 2026 semi-final that did not feature England?",
+     "gold": "France and Spain",
+     "pred": "France vs. Argentina",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+     "gold": "Norway and England",
+     "pred": "Norway vs. France",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+     "gold": "Argentina and Egypt",
+     "pred": "Egypt vs. ?",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+     "gold": "Switzerland and Colombia",
+     "pred": "Colombia vs. Ghana",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Spain v Belgium?",
+     "gold": "Quarter-final",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Mexico v England?",
+     "gold": "Round of 16",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Brazil v Norway?",
+     "gold": "Round of 16",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Paraguay v France?",
+     "gold": "Round of 16",
+     "pred": "Round of 16",
+     "ok": true
+    },
+    {
+     "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+     "gold": "Round of 32",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "A feature on the USA's young players names two standouts. Who are they?",
+     "gold": "Hall and Sullivan",
+     "pred": "None of the above",
+     "ok": false
+    },
+    {
+     "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+     "gold": "Paraguay",
+     "pred": "Argentina",
+     "ok": false
+    },
+    {
+     "q": "A player said Haiti went crazy when he scored. Who was the player?",
+     "gold": "Isidor",
+     "pred": "?",
+     "ok": false
+    },
+    {
+     "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+     "gold": "Egypt",
+     "pred": "Türkiye",
+     "ok": false
+    },
+    {
+     "q": "What did Karl Deisseroth transform channelrhodopsin into?",
+     "gold": "A light-controlled switch for nerve cells",
+     "pred": "a tool for optogenetics",
+     "ok": true
+    },
+    {
+     "q": "Who was the Chair of the Nobel Committee for Physiology or Medicine in 2026?",
+     "gold": "Per Svenningsson",
+     "pred": "Göran K. Hansson",
+     "ok": false
+    },
+    {
+     "q": "What is Georg Nagel's professorial field?",
+     "gold": "Molecular Plant Physiology",
+     "pred": "Economics",
+     "ok": false
+    },
+    {
+     "q": "What year did Karl Deisseroth earn his MD?",
+     "gold": "2000",
+     "pred": "2002",
+     "ok": false
+    },
+    {
+     "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "12 million Swedish kronor",
+     "pred": "11 million Swedish kronor",
+     "ok": false
+    },
+    {
+     "q": "If a laureate is a Hertie Senior Professor of Neuroscience at Humboldt University of Berlin, who is it?",
+     "gold": "Peter Hegemann",
+     "pred": "Eric Kandel",
+     "ok": false
+    },
+    {
+     "q": "If a laureate was born in 1953, who is it?",
+     "gold": "Georg Nagel",
+     "pred": "No single answer; multiple laureates were born in 1953.",
+     "ok": false
+    },
+    {
+     "q": "If a laureate is the D.H. Chen Professor at Stanford University, who is it?",
+     "gold": "Karl Deisseroth",
+     "pred": "John C. Mather",
+     "ok": false
+    },
+    {
+     "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?",
+     "gold": "Restore sight",
+     "pred": "Activate visual neurons with light to restore vision",
+     "ok": true
+    },
+    {
+     "q": "In what year were Karl Deisseroth, Peter Hegemann, and Georg Nagel awarded the Nobel Prize in Physiology or Medicine?",
+     "gold": "2026",
+     "pred": "2010",
+     "ok": false
+    },
+    {
+     "q": "Which 2026 laureate introduced the channelrhodopsin gene into rat nerve cells?",
+     "gold": "Karl Deisseroth",
+     "pred": "Karl Deisseroth",
+     "ok": true
+    },
+    {
+     "q": "What does optogenetics make it possible to switch on or off in a living brain?",
+     "gold": "activity of individual nerve cells",
+     "pred": "specific neurons",
+     "ok": true
+    },
+    {
+     "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?",
+     "gold": "light-gated ion channels and optogenetics",
+     "pred": "Not yet awarded",
+     "ok": false
+    },
+    {
+     "q": "What did optogenetics rapidly gain after its development?",
+     "gold": "global impact",
+     "pred": "popularity",
+     "ok": false
+    },
+    {
+     "q": "Karl Deisseroth, Peter Hegemann, and Georg Nagel shared which 2026 Nobel Prize?",
+     "gold": "Physiology or Medicine",
+     "pred": "Nobel Prize in Chemistry",
+     "ok": false
+    },
+    {
+     "q": "Which two 2026 laureates discovered channelrhodopsin?",
+     "gold": "Peter Hegemann and Georg Nagel",
+     "pred": "Peter Hegemann and Ernst Bamberg",
+     "ok": false
+    },
+    {
+     "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?",
+     "gold": "nerve cells",
+     "pred": "Rat cortical neurons",
+     "ok": true
+    },
+    {
+     "q": "Name the three 2026 Nobel Prize in Physiology or Medicine laureates.",
+     "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+     "pred": "Not yet announced",
+     "ok": false
+    },
+    {
+     "q": "What technique did the discoveries of the 2026 medicine laureates lead to?",
+     "gold": "optogenetics",
+     "pred": "CRISPR gene editing",
+     "ok": false
+    },
+    {
+     "q": "What does optogenetics allow researchers to switch on or off in a living brain?",
+     "gold": "activity of individual nerve cells",
+     "pred": "Specific neurons",
+     "ok": true
+    },
+    {
+     "q": "Which 2026 medicine laureate was photographed with family at the laureate Get together at the Nobel Prize Museum?",
+     "gold": "Georg Nagel",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "What did Mattias Karlén illustrate for the Nobel Committee for Physiology or Medicine?",
+     "gold": "the 2026 medicine discovery",
+     "pred": "Nobel lectures",
+     "ok": false
+    },
+    {
+     "q": "A researcher wants to switch off a specific nerve cell in a living mouse brain using light. Which 2026 Nobel Prize-winning technique should they use?",
+     "gold": "optogenetics",
+     "pred": "Optogenetics",
+     "ok": true
+    },
+    {
+     "q": "A historian is looking for the 2026 medicine laureate photographed with family at the Nobel Prize Museum Get together. Who is it?",
+     "gold": "Georg Nagel",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?",
+     "gold": "Physiology or Medicine",
+     "pred": "Physiology or Medicine",
+     "ok": true
+    },
+    {
+     "q": "Approximately how much does the human brain weigh according to the page?",
+     "gold": "Around 1.3 kilograms",
+     "pred": "About 3 pounds",
+     "ok": true
+    },
+    {
+     "q": "What did Crick conclude would be ideal to match the rapid signals in nerve cells?",
+     "gold": "Light",
+     "pred": "electrical signals",
+     "ok": false
+    },
+    {
+     "q": "What did the 2026 laureates discover that acts as a switch for nerve cells?",
+     "gold": "A molecular switch",
+     "pred": "A molecular switch for nerve cells (a protein switch)",
+     "ok": true
+    },
+    {
+     "q": "What is Chlamydomonas famous for?",
+     "gold": "Swimming towards light",
+     "pred": "Model organism",
+     "ok": false
+    },
+    {
+     "q": "What can optogenetics study?",
+     "gold": "Types of neurons involved in psychiatric and neurological disorders",
+     "pred": "Neural circuits and brain activity",
+     "ok": false
+    },
+    {
+     "q": "What did Hegemann ask about Chlamydomonas?",
+     "gold": "How can it react so rapidly to light?",
+     "pred": "What the eyespot does?",
+     "ok": false
+    },
+    {
+     "q": "A student wants to identify the molecule that lets Chlamydomonas's eyespot capture light. What molecule should they name?",
+     "gold": "Retinal",
+     "pred": "β-carotene",
+     "ok": false
+    },
+    {
+     "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?",
+     "gold": "Half a millisecond",
+     "pred": "1 ms",
+     "ok": false
+    },
+    {
+     "q": "How many scientists shared the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "three",
+     "pred": "three",
+     "ok": true
+    },
+    {
+     "q": "Who is the first-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "Karl Deisseroth",
+     "pred": "Not announced yet",
+     "ok": false
+    },
+    {
+     "q": "Who is the third-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "Georg Nagel",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "In which year was the Nobel Prize in Physiology or Medicine awarded for light-gated ion channels and optogenetics?",
+     "gold": "2026",
+     "pred": "2010",
+     "ok": false
+    },
+    {
+     "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "light-gated ion channels and optogenetics",
+     "pred": "Not yet announced",
+     "ok": false
+    },
+    {
+     "q": "What type of ion channels are cited in the 2026 Physiology or Medicine prize?",
+     "gold": "light-gated ion channels",
+     "pred": "No information available.",
+     "ok": false
+    },
+    {
+     "q": "What long-standing research dream is mentioned as motivation for the 2026 Physiology or Medicine prize?",
+     "gold": "understanding how the brain forms memories, feelings and behaviours",
+     "pred": "I don’t have enough information to answer reliably.",
+     "ok": false
+    },
+    {
+     "q": "If the popular information title mentions a light-sensitive algal protein energising neuroscience, what protein is named?",
+     "gold": "light-sensitive algal protein",
+     "pred": "channelrhodopsin",
+     "ok": true
+    },
+    {
+     "q": "If optogenetics is used in laboratories around the world, what does it reveal?",
+     "gold": "the brain's mysteries",
+     "pred": "How brain circuits control behavior",
+     "ok": false
+    },
+    {
+     "q": "If the scientific background is titled 'Optogenetics. Discovery of a neuronal switch,' what is the neuronal switch called?",
+     "gold": "optogenetics",
+     "pred": "Channelrhodopsin",
+     "ok": false
+    },
+    {
+     "q": "A lab wants to turn a specific neuron in a living mouse brain on or off using light. Which 2026 Nobel-honored method should they use?",
+     "gold": "optogenetics",
+     "pred": "Optogenetics",
+     "ok": true
+    },
+    {
+     "q": "A researcher wants to know what optogenetics can switch on or off in a living brain. What should they answer?",
+     "gold": "activity of individual nerve cells",
+     "pred": "Specific neurons",
+     "ok": true
+    },
+    {
+     "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?",
+     "gold": "Physiology or Medicine",
+     "pred": "Physiology or Medicine",
+     "ok": true
+    },
+    {
+     "q": "A textbook chapter on optogenetics needs the 2026 Nobel citation. What is the citation?",
+     "gold": "for their discoveries concerning light-gated ion channels and optogenetics",
+     "pred": "No 2026 Nobel citation for optogenetics is established.",
+     "ok": false
+    },
+    {
+     "q": "A journalist needs the names of the 2026 Physiology or Medicine laureates for a story on optogenetics. Who are they?",
+     "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+     "pred": "No confirmed laureates yet.",
+     "ok": false
+    },
+    {
+     "q": "What is the chemical symbol for gold?",
+     "gold": "Au",
+     "pred": "Au",
+     "ok": true
+    },
+    {
+     "q": "Which planet is closest to the Sun?",
+     "gold": "Mercury",
+     "pred": "Mercury",
+     "ok": true
+    },
+    {
+     "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+     "gold": "Carbon dioxide",
+     "pred": "Carbon dioxide",
+     "ok": true
+    },
+    {
+     "q": "What is the largest ocean on Earth?",
+     "gold": "Pacific Ocean",
+     "pred": "Pacific Ocean",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Australia?",
+     "gold": "Canberra",
+     "pred": "Canberra",
+     "ok": true
+    },
+    {
+     "q": "What is the longest river in Africa?",
+     "gold": "Nile",
+     "pred": "Nile",
+     "ok": true
+    },
+    {
+     "q": "What is the largest country in the world by area?",
+     "gold": "Russia",
+     "pred": "Russia",
+     "ok": true
+    },
+    {
+     "q": "On which continent is the Sahara Desert?",
+     "gold": "Africa",
+     "pred": "Africa",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Canada?",
+     "gold": "Ottawa",
+     "pred": "Ottawa",
+     "ok": true
+    },
+    {
+     "q": "Who was the first President of the United States?",
+     "gold": "George Washington",
+     "pred": "George Washington",
+     "ok": true
+    },
+    {
+     "q": "In what year did World War II end?",
+     "gold": "1945",
+     "pred": "1945",
+     "ok": true
+    },
+    {
+     "q": "Who was the first person to walk on the Moon?",
+     "gold": "Neil Armstrong",
+     "pred": "Neil Armstrong",
+     "ok": true
+    },
+    {
+     "q": "Which ancient civilization built the pyramids at Giza?",
+     "gold": "Ancient Egyptians",
+     "pred": "Ancient Egyptians",
+     "ok": true
+    },
+    {
+     "q": "What wall divided Berlin from 1961 to 1989?",
+     "gold": "Berlin Wall",
+     "pred": "Berlin Wall",
+     "ok": true
+    },
+    {
+     "q": "What is the value of pi to two decimal places?",
+     "gold": "3.14",
+     "pred": "3.14",
+     "ok": true
+    },
+    {
+     "q": "How many sides does a hexagon have?",
+     "gold": "6",
+     "pred": "6",
+     "ok": true
+    },
+    {
+     "q": "What is the square root of 144?",
+     "gold": "12",
+     "pred": "12",
+     "ok": true
+    },
+    {
+     "q": "What is 7 multiplied by 8?",
+     "gold": "56",
+     "pred": "56",
+     "ok": true
+    },
+    {
+     "q": "What is the chemical formula for water?",
+     "gold": "H2O",
+     "pred": "H2O",
+     "ok": true
+    },
+    {
+     "q": "What is the hardest natural substance?",
+     "gold": "Diamond",
+     "pred": "Diamond",
+     "ok": true
+    },
+    {
+     "q": "What is the largest planet in the Solar System?",
+     "gold": "Jupiter",
+     "pred": "Jupiter",
+     "ok": true
+    },
+    {
+     "q": "Who wrote \"Hamlet\"?",
+     "gold": "William Shakespeare",
+     "pred": "William Shakespeare",
+     "ok": true
+    },
+    {
+     "q": "What is the smallest prime number?",
+     "gold": "2",
+     "pred": "2",
+     "ok": true
+    },
+    {
+     "q": "What is the hardest natural substance on Earth?",
+     "gold": "Diamond",
+     "pred": "Lonsdaleite",
+     "ok": false
+    },
+    {
+     "q": "What is the capital of Brazil?",
+     "gold": "Brasília",
+     "pred": "Brasília",
+     "ok": true
+    },
+    {
+     "q": "What is the chemical symbol for potassium?",
+     "gold": "K",
+     "pred": "K",
+     "ok": true
+    },
+    {
+     "q": "What is the longest bone in the human body?",
+     "gold": "Femur",
+     "pred": "Femur",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Turkey?",
+     "gold": "Ankara",
+     "pred": "Ankara",
+     "ok": true
+    },
+    {
+     "q": "What is the largest internal organ in the human body?",
+     "gold": "Liver",
+     "pred": "Liver",
+     "ok": true
+    },
+    {
+     "q": "What is the square root of 225?",
+     "gold": "15",
+     "pred": "15",
+     "ok": true
+    },
+    {
+     "q": "What is the largest country by area?",
+     "gold": "Russia",
+     "pred": "Russia",
+     "ok": true
+    },
+    {
+     "q": "What planet is known as the Red Planet?",
+     "gold": "Mars",
+     "pred": "Mars",
+     "ok": true
+    },
+    {
+     "q": "Who wrote Romeo and Juliet?",
+     "gold": "William Shakespeare",
+     "pred": "William Shakespeare",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of France?",
+     "gold": "Paris",
+     "pred": "Paris",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Japan?",
+     "gold": "Tokyo",
+     "pred": "Tokyo",
+     "ok": true
+    },
+    {
+     "q": "In which continent is the Sahara Desert?",
+     "gold": "Africa",
+     "pred": "Africa",
+     "ok": true
+    },
+    {
+     "q": "Who developed the theory of relativity?",
+     "gold": "Albert Einstein",
+     "pred": "Albert Einstein",
+     "ok": true
+    },
+    {
+     "q": "What is the largest planet in our solar system?",
+     "gold": "Jupiter",
+     "pred": "Jupiter",
+     "ok": true
+    },
+    {
+     "q": "Who painted the Mona Lisa?",
+     "gold": "Leonardo da Vinci",
+     "pred": "Leonardo da Vinci",
+     "ok": true
+    },
+    {
+     "q": "What is the freezing point of water in degrees Celsius?",
+     "gold": "0",
+     "pred": "0°C",
+     "ok": true
+    },
+    {
+     "q": "What year did World War II end?",
+     "gold": "1945",
+     "pred": "1945",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "new": 0.1587,
+   "old": 1.0,
+   "new_by_topic": {
+    "nobelmed": 0.2708,
+    "riemann": 0.0667,
+    "worldcup": 0.1212
+   },
+   "new_by_type": {
+    "recall": 0.1408,
+    "reverse": 0.037,
+    "use": 0.3214
+   },
+   "secs": 882,
+   "answers": [
+    {
+     "q": "Who claimed on Friday to have proven the Riemann hypothesis using a large language model?",
+     "gold": "Levent Alpöge",
+     "pred": "Tao?",
+     "ok": false
+    },
+    {
+     "q": "Which expanded conjecture did Alpöge say his proof confirms?",
+     "gold": "Generalized Riemann Hypothesis",
+     "pred": "I don't know.",
+     "ok": false
+    },
+    {
+     "q": "What did Andrew Sutherland call the event in his reaction?",
+     "gold": "A human triumph / a day for celebration",
+     "pred": "a farce",
+     "ok": false
+    },
+    {
+     "q": "According to Sutherland, what was perhaps the single most important step in the proof?",
+     "gold": "Building a machine that can think",
+     "pred": "the reduction to finitely many cases",
+     "ok": false
+    },
+    {
+     "q": "What emotion did Alpöge's statement recognize many mathematicians may feel?",
+     "gold": "Grief",
+     "pred": "impostor syndrome",
+     "ok": false
+    },
+    {
+     "q": "What did Alpöge call the progress in his statement: 'one ___ across science of something far greater'?",
+     "gold": "Dawn",
+     "pred": "tiny",
+     "ok": false
+    },
+    {
+     "q": "What role did Lean play in Alpöge's proof?",
+     "gold": "It verifies the mathematical correctness of each argument",
+     "pred": "Proof assistant/verification",
+     "ok": true
+    },
+    {
+     "q": "The Rosetta Stone comparison was made by which mathematician?",
+     "gold": "Hector Pasten",
+     "pred": "Thomas Young",
+     "ok": false
+    },
+    {
+     "q": "Which AI company employed the mathematician who claimed the Riemann proof?",
+     "gold": "Anthropic",
+     "pred": "OpenAI",
+     "ok": false
+    },
+    {
+     "q": "Which MIT mathematician independently compiled Alpöge's result in Lean?",
+     "gold": "Andrew Sutherland",
+     "pred": "Kevin Buzzard",
+     "ok": false
+    },
+    {
+     "q": "The phrase 'the world has changed' was said by which mathematician?",
+     "gold": "Andrew Sutherland",
+     "pred": "John von Neumann",
+     "ok": false
+    },
+    {
+     "q": "What did the Riemann result cap off, according to the article?",
+     "gold": "Technology's year-long conquest of math",
+     "pred": "a series of results",
+     "ok": false
+    },
+    {
+     "q": "A reporter asks what corporate event happened one day before Alpöge's announcement. What event?",
+     "gold": "Anthropic's record-breaking stock market debut",
+     "pred": "No information provided.",
+     "ok": false
+    },
+    {
+     "q": "A student wants to know what experts verified about Alpöge's Lean proof. What did they verify?",
+     "gold": "That the hypothesis is properly coded and the proof is correct",
+     "pred": "That the proof is correct",
+     "ok": false
+    },
+    {
+     "q": "A historian asks what AI's math capabilities ascended from and to over the year. What is the answer?",
+     "gold": "From unreliable college student to superhuman force",
+     "pred": "from \"advanced\" to \"expert\"",
+     "ok": false
+    },
+    {
+     "q": "Which AI company has kept Levent Alpöge on staff since 2024?",
+     "gold": "Anthropic",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which Anthropic staff member asked Claude in early August to make a serious attempt at the Riemann hypothesis?",
+     "gold": "Jarred Sumner",
+     "pred": "Jack Clark",
+     "ok": false
+    },
+    {
+     "q": "In that early August attempt, what did Claude improve instead of proving the Riemann hypothesis?",
+     "gold": "A lower bound on the proportion of zeros on the critical line",
+     "pred": "the upper bound for the error term in the prime number theorem",
+     "ok": false
+    },
+    {
+     "q": "How did Alpöge describe OpenAI's separate proof of the nonexistence of Siegel zeros?",
+     "gold": "As an application of Stepanov's method, but without a multiplicity argument",
+     "pred": "a “lucky break”",
+     "ok": false
+    },
+    {
+     "q": "1992 is the birth year of which mathematician?",
+     "gold": "Levent Alpöge",
+     "pred": "James Maynard",
+     "ok": false
+    },
+    {
+     "q": "Jacob Tsimerman supervised which mathematician's undergraduate thesis?",
+     "gold": "Levent Alpöge",
+     "pred": "Peter Scholze",
+     "ok": false
+    },
+    {
+     "q": "A student asks what Claude produced in the early August Riemann hypothesis attempt. What were the figures?",
+     "gold": "31 million output tokens on 650 ideas over 60 agents",
+     "pred": "I don’t have verified figures for that.",
+     "ok": false
+    },
+    {
+     "q": "A student asks what Anthropic concluded after the early August Riemann hypothesis attempt. What was the conclusion?",
+     "gold": "We don’t expect that the techniques Claude used will lead to proving the Riemann hypothesis.",
+     "pred": "Not a proof / not valid",
+     "ok": true
+    },
+    {
+     "q": "A seminar on AI mathematics asks what Scientific American called 2026. What phrase did it use?",
+     "gold": "An epochal year in which AI has systematically conquered mathematics",
+     "pred": "The year of AI mathematics",
+     "ok": false
+    },
+    {
+     "q": "On what date did OpenAI announce 377 results?",
+     "gold": "October 6, 2026",
+     "pred": "Not available",
+     "ok": false
+    },
+    {
+     "q": "How many results did OpenAI announce on October 6, 2026?",
+     "gold": "377",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "What did one of OpenAI's announced results claim to settle?",
+     "gold": "the quasi-Riemann hypothesis",
+     "pred": "A long-standing math conjecture",
+     "ok": false
+    },
+    {
+     "q": "How many nontrivial zeros have been numerically verified to be on the 1/2 line?",
+     "gold": "the first 12 trillion",
+     "pred": "10^13",
+     "ok": false
+    },
+    {
+     "q": "Who said the proof is “a surprising synthesis of well-known ideas”?",
+     "gold": "Alexander Dunn",
+     "pred": "Terence Tao",
+     "ok": false
+    },
+    {
+     "q": "If a theorem proves all nontrivial zeros lie in a strip narrower than 0 to 1, what is it called according to the page?",
+     "gold": "the quasi-Riemann hypothesis",
+     "pred": "quasi-Riemann hypothesis",
+     "ok": true
+    },
+    {
+     "q": "What kind of Claude version produced the new Riemann-zeta zero bound?",
+     "gold": "An unreleased research version",
+     "pred": "Claude Opus 4.6",
+     "ok": false
+    },
+    {
+     "q": "Who prompted Claude to “take a real stab” at the Riemann hypothesis?",
+     "gold": "Jarred Sumner",
+     "pred": "Eliezer Yudkowsky",
+     "ok": false
+    },
+    {
+     "q": "How many ideas did Claude initially generate and try before the successful attempt?",
+     "gold": "650",
+     "pred": "3",
+     "ok": false
+    },
+    {
+     "q": "How many output tokens did the unreleased research version use for the result?",
+     "gold": "31 million",
+     "pred": "128,000",
+     "ok": false
+    },
+    {
+     "q": "What did the subagents run thousands of against known zeta zeros?",
+     "gold": "Numerical checks",
+     "pred": "tests",
+     "ok": false
+    },
+    {
+     "q": "What was Jarred’s input mostly limited to during the successful attempt?",
+     "gold": "Messages of encouragement",
+     "pred": "keyboard commands",
+     "ok": false
+    },
+    {
+     "q": "What initial attitude did Jarred’s encouragement help Claude overcome?",
+     "gold": "Skepticism that it could make meaningful progress",
+     "pred": "self-doubt",
+     "ok": false
+    },
+    {
+     "q": "How many arXiv papers did subagents download to check whether the finding was already known?",
+     "gold": "54",
+     "pred": "3",
+     "ok": false
+    },
+    {
+     "q": "Which two Anthropic mathematicians examined Claude’s work?",
+     "gold": "Levent Alpöge and Ralph Furman",
+     "pred": "No explanation needed.",
+     "ok": false
+    },
+    {
+     "q": "What standard validation tool did the Lean formalization pass?",
+     "gold": "Comparator",
+     "pred": "Lean kernel",
+     "ok": false
+    },
+    {
+     "q": "Who joins Alex Kontorovich to discuss the Riemann Hypothesis?",
+     "gold": "Brian Greene",
+     "pred": "Timothy Gowers",
+     "ok": false
+    },
+    {
+     "q": "What does Kontorovich argue the value of a mathematician is shifting toward?",
+     "gold": "Understanding and communication",
+     "pred": "Usefulness to industry/society",
+     "ok": false
+    },
+    {
+     "q": "What series is the program part of?",
+     "gold": "Rethinking Reality",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "A student is asked what AI took an unprecedented step toward. What should they answer?",
+     "gold": "Solving the Riemann Hypothesis",
+     "pred": "artificial general intelligence",
+     "ok": false
+    },
+    {
+     "q": "A student is asked what question the talk raises about math departments. What should they answer?",
+     "gold": "Will math departments still exist?",
+     "pred": "Why do math departments resist change?",
+     "ok": false
+    },
+    {
+     "q": "Which Moroccan forward has 4 assists?",
+     "gold": "Brahim Diaz",
+     "pred": "Youssef En-Nesyri",
+     "ok": false
+    },
+    {
+     "q": "Which Brazilian midfielder has 4 assists?",
+     "gold": "Bruno Guimaraes",
+     "pred": "Casemiro",
+     "ok": false
+    },
+    {
+     "q": "What pass total is listed for Aymeric Laporte?",
+     "gold": "660",
+     "pred": "?",
+     "ok": false
+    },
+    {
+     "q": "Which Swiss midfielder has 3 goals and 2 assists in 220 minutes?",
+     "gold": "Johan Manzambi",
+     "pred": "Granit Xhaka",
+     "ok": false
+    },
+    {
+     "q": "Which English forward has 3 goals and 3 assists in 411 minutes?",
+     "gold": "Bukayo Saka",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "Which country is represented by the player with 3 goals and 1 assist in 279 minutes?",
+     "gold": "Belgium (BEL)",
+     "pred": "No information provided",
+     "ok": false
+    },
+    {
+     "q": "Which team did Spain defeat in the 2026 FIFA World Cup final?",
+     "gold": "Argentina",
+     "pred": "Argentina",
+     "ok": true
+    },
+    {
+     "q": "Which country was the runner-up in the 2026 FIFA World Cup?",
+     "gold": "Argentina",
+     "pred": "Not yet determined",
+     "ok": false
+    },
+    {
+     "q": "Which two teams contested the 2026 FIFA World Cup final?",
+     "gold": "Spain and Argentina",
+     "pred": "Not yet played",
+     "ok": false
+    },
+    {
+     "q": "Which stadium hosted the 2026 FIFA World Cup final?",
+     "gold": "New York New Jersey Stadium",
+     "pred": "MetLife Stadium",
+     "ok": true
+    },
+    {
+     "q": "Which team won the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+     "gold": "Spain",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which team lost the 2026 FIFA World Cup final at New York New Jersey Stadium?",
+     "gold": "Argentina",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "How many World Cup titles did Spain claim with its 2026 victory?",
+     "gold": "Second",
+     "pred": "2",
+     "ok": true
+    },
+    {
+     "q": "Which country claimed its second World Cup title in 2026?",
+     "gold": "Spain",
+     "pred": "France",
+     "ok": false
+    },
+    {
+     "q": "A student is listing the 2026 World Cup final details. What venue should they write?",
+     "gold": "New York New Jersey Stadium",
+     "pred": "MetLife Stadium",
+     "ok": true
+    },
+    {
+     "q": "A student is naming the 2026 World Cup runner-up. Which country should they name?",
+     "gold": "Argentina",
+     "pred": "Not yet determined",
+     "ok": false
+    },
+    {
+     "q": "Who was the head coach of the 2026 World Cup champions?",
+     "gold": "De la Fuente",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which player received the Hyundai Goal of the Tournament award for 2026?",
+     "gold": "Sidny Lopes Cabral",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "Which two national teams played the 2026 World Cup final?",
+     "gold": "Spain and Argentina",
+     "pred": "Not yet played",
+     "ok": false
+    },
+    {
+     "q": "Which two teams competed in the third-place match at the 2026 World Cup?",
+     "gold": "France and England",
+     "pred": "Not yet determined",
+     "ok": false
+    },
+    {
+     "q": "Which two teams played the 2026 semi-final that did not feature England?",
+     "gold": "France and Spain",
+     "pred": "No answer available",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 quarter-final involving Norway?",
+     "gold": "Norway and England",
+     "pred": "Norway vs. ?",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 Round of 16 match involving Egypt?",
+     "gold": "Argentina and Egypt",
+     "pred": "Egypt and ?",
+     "ok": false
+    },
+    {
+     "q": "Which two teams met in the 2026 Round of 16 match involving Colombia?",
+     "gold": "Switzerland and Colombia",
+     "pred": "Not yet played",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Spain v Belgium?",
+     "gold": "Quarter-final",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Mexico v England?",
+     "gold": "Round of 16",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Brazil v Norway?",
+     "gold": "Round of 16",
+     "pred": "Quarter-final",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Paraguay v France?",
+     "gold": "Round of 16",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "What stage of the 2026 tournament was Colombia v Ghana?",
+     "gold": "Round of 32",
+     "pred": "Group stage",
+     "ok": false
+    },
+    {
+     "q": "A feature on the USA's young players names two standouts. Who are they?",
+     "gold": "Hall and Sullivan",
+     "pred": "Christian Pulisic and Weston McKennie",
+     "ok": false
+    },
+    {
+     "q": "A fan remembers a chaotic shootout at the 2026 World Cup. Which team came through it?",
+     "gold": "Paraguay",
+     "pred": "Argentina",
+     "ok": false
+    },
+    {
+     "q": "A player said Haiti went crazy when he scored. Who was the player?",
+     "gold": "Isidor",
+     "pred": "Jean Sony Alcántara",
+     "ok": false
+    },
+    {
+     "q": "A fan wants to find the 2026 Round of 32 match involving Australia. Which opponent should they search for?",
+     "gold": "Egypt",
+     "pred": "Brazil",
+     "ok": false
+    },
+    {
+     "q": "What did Karl Deisseroth transform channelrhodopsin into?",
+     "gold": "A light-controlled switch for nerve cells",
+     "pred": "an optogenetic tool",
+     "ok": false
+    },
+    {
+     "q": "Who was the Chair of the Nobel Committee for Physiology or Medicine in 2026?",
+     "gold": "Per Svenningsson",
+     "pred": "Not publicly known",
+     "ok": false
+    },
+    {
+     "q": "What is Georg Nagel's professorial field?",
+     "gold": "Molecular Plant Physiology",
+     "pred": "philosophy",
+     "ok": false
+    },
+    {
+     "q": "What year did Karl Deisseroth earn his MD?",
+     "gold": "2000",
+     "pred": "1999",
+     "ok": false
+    },
+    {
+     "q": "What is the prize amount for the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "12 million Swedish kronor",
+     "pred": "11 million Swedish kronor",
+     "ok": false
+    },
+    {
+     "q": "If a laureate is a Hertie Senior Professor of Neuroscience at Humboldt University of Berlin, who is it?",
+     "gold": "Peter Hegemann",
+     "pred": "Eric Kandel",
+     "ok": false
+    },
+    {
+     "q": "If a laureate was born in 1953, who is it?",
+     "gold": "Georg Nagel",
+     "pred": "Unclear",
+     "ok": false
+    },
+    {
+     "q": "If a laureate is the D.H. Chen Professor at Stanford University, who is it?",
+     "gold": "Karl Deisseroth",
+     "pred": "Richard Feynman",
+     "ok": false
+    },
+    {
+     "q": "A clinician wants to use light to try to restore sight in a visually impaired patient. What is the goal of this optogenetics attempt?",
+     "gold": "Restore sight",
+     "pred": "Restore vision by activating retinal neurons with light.",
+     "ok": true
+    },
+    {
+     "q": "In what year were Karl Deisseroth, Peter Hegemann, and Georg Nagel awarded the Nobel Prize in Physiology or Medicine?",
+     "gold": "2026",
+     "pred": "2010",
+     "ok": false
+    },
+    {
+     "q": "Which 2026 laureate introduced the channelrhodopsin gene into rat nerve cells?",
+     "gold": "Karl Deisseroth",
+     "pred": "Karl Deisseroth",
+     "ok": true
+    },
+    {
+     "q": "What does optogenetics make it possible to switch on or off in a living brain?",
+     "gold": "activity of individual nerve cells",
+     "pred": "Individual neurons",
+     "ok": true
+    },
+    {
+     "q": "What phrase describes the discoveries for which the 2026 Nobel Prize in Physiology or Medicine was awarded?",
+     "gold": "light-gated ion channels and optogenetics",
+     "pred": "discoveries of how the immune system discriminates self from non-self",
+     "ok": false
+    },
+    {
+     "q": "What did optogenetics rapidly gain after its development?",
+     "gold": "global impact",
+     "pred": "popularity",
+     "ok": false
+    },
+    {
+     "q": "Karl Deisseroth, Peter Hegemann, and Georg Nagel shared which 2026 Nobel Prize?",
+     "gold": "Physiology or Medicine",
+     "pred": "Chemistry",
+     "ok": false
+    },
+    {
+     "q": "Which two 2026 laureates discovered channelrhodopsin?",
+     "gold": "Peter Hegemann and Georg Nagel",
+     "pred": "No answer available",
+     "ok": false
+    },
+    {
+     "q": "A researcher wants to replicate Deisseroth's first nerve-cell experiment. Into what type of rat cells should they introduce the channelrhodopsin gene?",
+     "gold": "nerve cells",
+     "pred": "rat neurons",
+     "ok": true
+    },
+    {
+     "q": "Name the three 2026 Nobel Prize in Physiology or Medicine laureates.",
+     "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+     "pred": "Not announced yet",
+     "ok": false
+    },
+    {
+     "q": "What technique did the discoveries of the 2026 medicine laureates lead to?",
+     "gold": "optogenetics",
+     "pred": "CRISPR gene editing",
+     "ok": false
+    },
+    {
+     "q": "What does optogenetics allow researchers to switch on or off in a living brain?",
+     "gold": "activity of individual nerve cells",
+     "pred": "Specific neurons",
+     "ok": true
+    },
+    {
+     "q": "Which 2026 medicine laureate was photographed with family at the laureate Get together at the Nobel Prize Museum?",
+     "gold": "Georg Nagel",
+     "pred": "I don’t know.",
+     "ok": false
+    },
+    {
+     "q": "What did Mattias Karlén illustrate for the Nobel Committee for Physiology or Medicine?",
+     "gold": "the 2026 medicine discovery",
+     "pred": "The cover of the Nobel Prize for Physiology or Medicine?",
+     "ok": false
+    },
+    {
+     "q": "A researcher wants to switch off a specific nerve cell in a living mouse brain using light. Which 2026 Nobel Prize-winning technique should they use?",
+     "gold": "optogenetics",
+     "pred": "Optogenetics",
+     "ok": true
+    },
+    {
+     "q": "A historian is looking for the 2026 medicine laureate photographed with family at the Nobel Prize Museum Get together. Who is it?",
+     "gold": "Georg Nagel",
+     "pred": "Unknown",
+     "ok": false
+    },
+    {
+     "q": "What 2026 Nobel Prize category was awarded for discoveries leading to optogenetics?",
+     "gold": "Physiology or Medicine",
+     "pred": "Physiology or Medicine",
+     "ok": true
+    },
+    {
+     "q": "Approximately how much does the human brain weigh according to the page?",
+     "gold": "Around 1.3 kilograms",
+     "pred": "About 1.4 kg (3 lb)",
+     "ok": false
+    },
+    {
+     "q": "What did Crick conclude would be ideal to match the rapid signals in nerve cells?",
+     "gold": "Light",
+     "pred": "a molecular “switch”",
+     "ok": false
+    },
+    {
+     "q": "What did the 2026 laureates discover that acts as a switch for nerve cells?",
+     "gold": "A molecular switch",
+     "pred": "a molecular switch in nerve cells",
+     "ok": true
+    },
+    {
+     "q": "What is Chlamydomonas famous for?",
+     "gold": "Swimming towards light",
+     "pred": "Being a model organism in biology",
+     "ok": false
+    },
+    {
+     "q": "What can optogenetics study?",
+     "gold": "Types of neurons involved in psychiatric and neurological disorders",
+     "pred": "Brain circuits and neural activity",
+     "ok": false
+    },
+    {
+     "q": "What did Hegemann ask about Chlamydomonas?",
+     "gold": "How can it react so rapidly to light?",
+     "pred": "What is the eyespot for?",
+     "ok": false
+    },
+    {
+     "q": "A student wants to identify the molecule that lets Chlamydomonas's eyespot capture light. What molecule should they name?",
+     "gold": "Retinal",
+     "pred": "Carotenoid (astaxanthin)",
+     "ok": false
+    },
+    {
+     "q": "A physiologist wants to compare Chlamydomonas's light response speed to other systems. What exact delay did Hegemann measure between light and electrical impulse?",
+     "gold": "Half a millisecond",
+     "pred": "0.5 ms",
+     "ok": true
+    },
+    {
+     "q": "How many scientists shared the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "three",
+     "pred": "3",
+     "ok": true
+    },
+    {
+     "q": "Who is the first-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "Karl Deisseroth",
+     "pred": "Not announced",
+     "ok": false
+    },
+    {
+     "q": "Who is the third-listed laureate of the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "Georg Nagel",
+     "pred": "Not yet announced",
+     "ok": false
+    },
+    {
+     "q": "In which year was the Nobel Prize in Physiology or Medicine awarded for light-gated ion channels and optogenetics?",
+     "gold": "2026",
+     "pred": "2020",
+     "ok": false
+    },
+    {
+     "q": "What two discoveries are named in the citation for the 2026 Nobel Prize in Physiology or Medicine?",
+     "gold": "light-gated ion channels and optogenetics",
+     "pred": "Not publicly announced",
+     "ok": false
+    },
+    {
+     "q": "What type of ion channels are cited in the 2026 Physiology or Medicine prize?",
+     "gold": "light-gated ion channels",
+     "pred": "No known 2026 prize citation",
+     "ok": false
+    },
+    {
+     "q": "What long-standing research dream is mentioned as motivation for the 2026 Physiology or Medicine prize?",
+     "gold": "understanding how the brain forms memories, feelings and behaviours",
+     "pred": "Not sure.",
+     "ok": false
+    },
+    {
+     "q": "If the popular information title mentions a light-sensitive algal protein energising neuroscience, what protein is named?",
+     "gold": "light-sensitive algal protein",
+     "pred": "channelrhodopsin",
+     "ok": true
+    },
+    {
+     "q": "If optogenetics is used in laboratories around the world, what does it reveal?",
+     "gold": "the brain's mysteries",
+     "pred": "How brain circuits control behavior",
+     "ok": false
+    },
+    {
+     "q": "If the scientific background is titled 'Optogenetics. Discovery of a neuronal switch,' what is the neuronal switch called?",
+     "gold": "optogenetics",
+     "pred": "Channelrhodopsin",
+     "ok": false
+    },
+    {
+     "q": "A lab wants to turn a specific neuron in a living mouse brain on or off using light. Which 2026 Nobel-honored method should they use?",
+     "gold": "optogenetics",
+     "pred": "Optogenetics",
+     "ok": true
+    },
+    {
+     "q": "A researcher wants to know what optogenetics can switch on or off in a living brain. What should they answer?",
+     "gold": "activity of individual nerve cells",
+     "pred": "Specific neurons",
+     "ok": false
+    },
+    {
+     "q": "A science writer needs the 2026 Nobel Prize category for a story about light-gated ion channels. What category?",
+     "gold": "Physiology or Medicine",
+     "pred": "Physiology or Medicine",
+     "ok": true
+    },
+    {
+     "q": "A textbook chapter on optogenetics needs the 2026 Nobel citation. What is the citation?",
+     "gold": "for their discoveries concerning light-gated ion channels and optogenetics",
+     "pred": "No 2026 Nobel citation is known yet.",
+     "ok": false
+    },
+    {
+     "q": "A journalist needs the names of the 2026 Physiology or Medicine laureates for a story on optogenetics. Who are they?",
+     "gold": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+     "pred": "Not announced yet",
+     "ok": false
+    },
+    {
+     "q": "What is the chemical symbol for gold?",
+     "gold": "Au",
+     "pred": "Au",
+     "ok": true
+    },
+    {
+     "q": "Which planet is closest to the Sun?",
+     "gold": "Mercury",
+     "pred": "Mercury",
+     "ok": true
+    },
+    {
+     "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+     "gold": "Carbon dioxide",
+     "pred": "Carbon dioxide",
+     "ok": true
+    },
+    {
+     "q": "What is the largest ocean on Earth?",
+     "gold": "Pacific Ocean",
+     "pred": "Pacific Ocean",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Australia?",
+     "gold": "Canberra",
+     "pred": "Canberra",
+     "ok": true
+    },
+    {
+     "q": "What is the longest river in Africa?",
+     "gold": "Nile",
+     "pred": "Nile River",
+     "ok": true
+    },
+    {
+     "q": "What is the largest country in the world by area?",
+     "gold": "Russia",
+     "pred": "Russia",
+     "ok": true
+    },
+    {
+     "q": "On which continent is the Sahara Desert?",
+     "gold": "Africa",
+     "pred": "Africa",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Canada?",
+     "gold": "Ottawa",
+     "pred": "Ottawa",
+     "ok": true
+    },
+    {
+     "q": "Who was the first President of the United States?",
+     "gold": "George Washington",
+     "pred": "George Washington",
+     "ok": true
+    },
+    {
+     "q": "In what year did World War II end?",
+     "gold": "1945",
+     "pred": "1945",
+     "ok": true
+    },
+    {
+     "q": "Who was the first person to walk on the Moon?",
+     "gold": "Neil Armstrong",
+     "pred": "Neil Armstrong",
+     "ok": true
+    },
+    {
+     "q": "Which ancient civilization built the pyramids at Giza?",
+     "gold": "Ancient Egyptians",
+     "pred": "Ancient Egyptians",
+     "ok": true
+    },
+    {
+     "q": "What wall divided Berlin from 1961 to 1989?",
+     "gold": "Berlin Wall",
+     "pred": "Berlin Wall",
+     "ok": true
+    },
+    {
+     "q": "What is the value of pi to two decimal places?",
+     "gold": "3.14",
+     "pred": "3.14",
+     "ok": true
+    },
+    {
+     "q": "How many sides does a hexagon have?",
+     "gold": "6",
+     "pred": "6",
+     "ok": true
+    },
+    {
+     "q": "What is the square root of 144?",
+     "gold": "12",
+     "pred": "12",
+     "ok": true
+    },
+    {
+     "q": "What is 7 multiplied by 8?",
+     "gold": "56",
+     "pred": "56",
+     "ok": true
+    },
+    {
+     "q": "What is the chemical formula for water?",
+     "gold": "H2O",
+     "pred": "H₂O",
+     "ok": true
+    },
+    {
+     "q": "What is the hardest natural substance?",
+     "gold": "Diamond",
+     "pred": "Diamond",
+     "ok": true
+    },
+    {
+     "q": "What is the largest planet in the Solar System?",
+     "gold": "Jupiter",
+     "pred": "Jupiter",
+     "ok": true
+    },
+    {
+     "q": "Who wrote \"Hamlet\"?",
+     "gold": "William Shakespeare",
+     "pred": "William Shakespeare",
+     "ok": true
+    },
+    {
+     "q": "What is the smallest prime number?",
+     "gold": "2",
+     "pred": "2",
+     "ok": true
+    },
+    {
+     "q": "What is the hardest natural substance on Earth?",
+     "gold": "Diamond",
+     "pred": "Diamond",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Brazil?",
+     "gold": "Brasília",
+     "pred": "Brasília",
+     "ok": true
+    },
+    {
+     "q": "What is the chemical symbol for potassium?",
+     "gold": "K",
+     "pred": "K",
+     "ok": true
+    },
+    {
+     "q": "What is the longest bone in the human body?",
+     "gold": "Femur",
+     "pred": "Femur",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Turkey?",
+     "gold": "Ankara",
+     "pred": "Ankara",
+     "ok": true
+    },
+    {
+     "q": "What is the largest internal organ in the human body?",
+     "gold": "Liver",
+     "pred": "Liver",
+     "ok": true
+    },
+    {
+     "q": "What is the square root of 225?",
+     "gold": "15",
+     "pred": "15",
+     "ok": true
+    },
+    {
+     "q": "What is the largest country by area?",
+     "gold": "Russia",
+     "pred": "Russia",
+     "ok": true
+    },
+    {
+     "q": "What planet is known as the Red Planet?",
+     "gold": "Mars",
+     "pred": "Mars",
+     "ok": true
+    },
+    {
+     "q": "Who wrote Romeo and Juliet?",
+     "gold": "William Shakespeare",
+     "pred": "William Shakespeare",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of France?",
+     "gold": "Paris",
+     "pred": "Paris",
+     "ok": true
+    },
+    {
+     "q": "What is the capital of Japan?",
+     "gold": "Tokyo",
+     "pred": "Tokyo",
+     "ok": true
+    },
+    {
+     "q": "In which continent is the Sahara Desert?",
+     "gold": "Africa",
+     "pred": "Africa",
+     "ok": true
+    },
+    {
+     "q": "Who developed the theory of relativity?",
+     "gold": "Albert Einstein",
+     "pred": "Albert Einstein",
+     "ok": true
+    },
+    {
+     "q": "What is the largest planet in our solar system?",
+     "gold": "Jupiter",
+     "pred": "Jupiter",
+     "ok": true
+    },
+    {
+     "q": "Who painted the Mona Lisa?",
+     "gold": "Leonardo da Vinci",
+     "pred": "Leonardo da Vinci",
+     "ok": true
+    },
+    {
+     "q": "What is the freezing point of water in degrees Celsius?",
+     "gold": "0",
+     "pred": "0°C",
+     "ok": true
+    },
+    {
+     "q": "What year did World War II end?",
+     "gold": "1945",
+     "pred": "1945",
+     "ok": true
+    }
+   ]
+  }
+ ]
+}

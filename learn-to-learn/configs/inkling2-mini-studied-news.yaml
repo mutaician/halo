@@ -1,0 +1,52 @@
+# Inkling-2-Mini studies post-cutoff news into its weights: LoRA SFT on the model's own study material.
+# Starts from examples/sft/inkling2/inkling2-mini-1gpu-lora.yaml; retuned for a small dataset (4,107 rows):
+# rank 64, lr 5e-4, 10 epochs, rows packed to 4,096 tokens. One H200, about 13 minutes of training.
+# The data (learn-to-learn/loop: m0_inputs.py -> modal_m0.py m0 -> h4.py) is the model's own question-answer
+# drills on three 2026 topics, its re-study rows for facts it missed in a self-test, and distinct replay rows
+# (UltraChat and GSM8K answered by the base model, ~20% of tokens) so it keeps its old abilities.
+# Launch from the root of the Halo checkout, in the Halo image:
+#   CUDA_VISIBLE_DEVICES=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python scripts/training/sft.py learn-to-learn/configs/inkling2-mini-studied-news.yaml
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA on the text tower's attention ---
+use_peft: true
+lora_r: 64
+lora_alpha: 128
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- mutaician/inkling2-mini-study-notes-2026@train
+conversation_field: messages
+assistant_message_template: "<|message_model|>"
+dataset_num_proc: 8
+
+# --- Sequence ---
+packing: true
+max_length: 4096
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 2
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+learning_rate: 5.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 3
+num_train_epochs: 10.0
+seed: 0
+
+# --- Checkpointing ---
+output_dir: checkpoints/inkling2-mini-studied-news
+eval_strategy: "no"
+logging_steps: 1
+save_strategy: steps
+save_steps: 100000
+save_only_model: true
+save_total_limit: 1
+report_to: none

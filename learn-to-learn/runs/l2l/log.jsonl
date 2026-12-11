@@ -1,0 +1,137 @@
+{"t": "16:50:28", "step": "headlines", "n": 139}
+{"t": "16:50:55", "step": "topic", "topic": "CERN rare particle decay", "pages": 7}
+{"t": "16:51:05", "step": "topic", "topic": "Artemis III astronauts meet spacecraft", "pages": 4}
+{"t": "16:51:19", "step": "topic", "topic": "Hera Mission Arrival", "pages": 4}
+{"t": "16:51:38", "step": "topic", "topic": "Space missions after Artemis II", "pages": 4}
+{"t": "16:51:44", "step": "topic", "topic": "NASA Artemis moon campaign update", "pages": 8}
+{"t": "16:51:50", "step": "topic", "topic": "FCC 1 million satellites", "pages": 6}
+{"t": "16:51:56", "step": "topic", "topic": "SpaceX million data satellites", "pages": 4}
+{"t": "16:52:08", "step": "topic", "topic": "Apple MacBook Pro PROLED XDR", "pages": 4}
+{"t": "16:52:20", "step": "topic", "topic": "PAR Technology PAR Handheld", "pages": 6}
+{"t": "16:52:37", "step": "topic", "topic": "November 2026 AI model releases", "pages": 6}
+{"t": "16:52:55", "step": "topic", "topic": "November 2026 AI changes", "pages": 2}
+{"t": "16:53:13", "step": "topic", "topic": "Flagship November 2026 AI models", "pages": 8}
+{"t": "16:53:32", "step": "topic", "topic": "10 LLM launches November 2026", "pages": 6}
+{"t": "16:53:42", "step": "topic", "topic": "WTA Finals Indian Wells", "pages": 2}
+{"t": "16:53:50", "step": "topic", "topic": "SEC Football Championship Game", "pages": 4}
+{"t": "16:54:03", "step": "topic", "topic": "College Football Transfer Portal", "pages": 3}
+{"t": "16:54:16", "step": "topic", "topic": "ATP Finals schedule", "pages": 7}
+{"t": "16:54:42", "step": "topic", "topic": "U.S. House Elections 2026", "pages": 7}
+{"t": "16:54:53", "step": "topic", "topic": "2026 Midterm Election Results", "pages": 8}
+{"t": "16:55:00", "step": "topic", "topic": "Duration of Status rule", "pages": 7}
+{"t": "16:55:14", "step": "topic", "topic": "Supreme Court asylum challenge", "pages": 5}
+{"t": "16:55:22", "step": "topic", "topic": "Mail voting regulations", "pages": 8}
+{"t": "16:55:31", "step": "topic", "topic": "Largest M&A deals", "pages": 8}
+{"t": "16:55:44", "step": "topic", "topic": "November jobs report", "pages": 5}
+{"t": "16:56:12", "step": "topic", "topic": "Global Economic Outlook November 2026", "pages": 5}
+{"t": "16:56:45", "step": "topic", "topic": "El Niño November warm", "pages": 5}
+{"t": "16:56:53", "step": "topic", "topic": "Global temperatures 2C", "pages": 2}
+{"t": "16:57:00", "step": "topic", "topic": "Climate change talks fossil fuels", "pages": 6}
+{"t": "16:57:10", "step": "topic", "topic": "Record-breaking El Niño", "pages": 7}
+{"t": "16:57:18", "step": "topic", "topic": "IDA Documentary Awards", "pages": 8}
+{"t": "16:57:35", "step": "topic", "topic": "Lee Strasberg Film Festival winners", "pages": 4}
+{"t": "16:57:45", "step": "topic", "topic": "Apple Being Heumann Gotham", "pages": 5}
+{"t": "16:57:57", "step": "topic", "topic": "AI for Good Film Festival", "pages": 5}
+{"t": "16:58:12", "step": "topic", "topic": "Second Punic War mass grave", "pages": 4}
+{"t": "16:58:26", "step": "topic", "topic": "Mycenaean tomb Greece", "pages": 3}
+{"t": "16:58:48", "step": "topic", "topic": "Roman treasures excavation", "pages": 4}
+{"t": "16:58:58", "step": "topic", "topic": "S.C. college dorm bone fragment", "pages": 3}
+{"t": "16:59:22", "step": "topic", "topic": "Noah's Ark Turkish mound", "pages": 6}
+{"t": "16:59:41", "step": "topic", "topic": "FIDE World Championship Game 11", "pages": 1}
+{"t": "17:00:06", "step": "topic", "topic": "Gukesh first career win", "pages": 3}
+{"t": "17:00:12", "step": "topic", "topic": "World Chess Championship Game 12", "pages": 3}
+{"t": "17:00:25", "step": "topic", "topic": "Giro d'Italia Tour Of California", "pages": 6}
+{"t": "17:00:38", "step": "topic", "topic": "2026 Grammys", "pages": 6}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "Flagship November 2026 AI models", "clashes_with": "November 2026 AI model releases"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "10 LLM launches November 2026", "clashes_with": "November 2026 AI model releases"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "2026 Midterm Election Results", "clashes_with": "U.S. House Elections 2026"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "Artemis III astronauts meet spacecraft", "clashes_with": "NASA Artemis moon campaign update"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "Space missions after Artemis II", "clashes_with": "NASA Artemis moon campaign update"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "SpaceX million data satellites", "clashes_with": "FCC 1 million satellites"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "Lee Strasberg Film Festival winners", "clashes_with": "AI for Good Film Festival"}
+{"t": "17:00:39", "step": "dedupe_drop", "topic": "World Chess Championship Game 12", "clashes_with": "SEC Football Championship Game"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "Flagship November 2026 AI models", "clashes_with": "November 2026 AI model releases"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "10 LLM launches November 2026", "clashes_with": "November 2026 AI model releases"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "2026 Midterm Election Results", "clashes_with": "U.S. House Elections 2026"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "Artemis III astronauts meet spacecraft", "clashes_with": "NASA Artemis moon campaign update"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "Space missions after Artemis II", "clashes_with": "NASA Artemis moon campaign update"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "SpaceX million data satellites", "clashes_with": "FCC 1 million satellites"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "Lee Strasberg Film Festival winners", "clashes_with": "AI for Good Film Festival"}
+{"t": "17:00:45", "step": "dedupe_drop", "topic": "World Chess Championship Game 12", "clashes_with": "SEC Football Championship Game"}
+{"t": "17:02:00", "step": "quiz", "topic": "CERN rare particle decay", "written": 64, "base_known": 0.266, "novel": 47}
+{"t": "17:05:00", "step": "quiz", "topic": "NASA Artemis moon campaign update", "written": 57, "base_known": 0.439, "novel": 32}
+{"t": "17:06:29", "step": "quiz", "topic": "FCC 1 million satellites", "written": 60, "base_known": 0.217, "novel": 47}
+{"t": "17:09:35", "step": "quiz", "topic": "PAR Technology PAR Handheld", "written": 59, "base_known": 0.085, "novel": 54}
+{"t": "17:12:06", "step": "quiz", "topic": "November 2026 AI model releases", "written": 105, "base_known": 0.105, "novel": 94}
+{"t": "17:13:20", "step": "quiz", "topic": "ATP Finals schedule", "written": 47, "base_known": 0.213, "novel": 37}
+{"t": "17:14:07", "step": "quiz", "topic": "U.S. House Elections 2026", "written": 60, "base_known": 0.067, "novel": 56}
+{"t": "17:15:53", "step": "quiz", "topic": "Duration of Status rule", "written": 55, "base_known": 0.127, "novel": 48}
+{"t": "17:17:19", "step": "quiz", "topic": "Supreme Court asylum challenge", "written": 58, "base_known": 0.121, "novel": 51}
+{"t": "17:21:34", "step": "quiz", "topic": "Mail voting regulations", "written": 54, "base_known": 0.185, "novel": 44}
+{"t": "17:24:52", "step": "quiz", "topic": "Largest M&A deals", "written": 60, "base_known": 0.133, "novel": 52}
+{"t": "17:25:57", "step": "quiz", "topic": "November jobs report", "written": 64, "base_known": 0.078, "novel": 59}
+{"t": "17:27:14", "step": "quiz", "topic": "Global Economic Outlook November 2026", "written": 57, "base_known": 0.158, "novel": 48}
+{"t": "17:32:23", "step": "quiz", "topic": "El Niño November warm", "written": 83, "base_known": 0.229, "novel": 64}
+{"t": "17:33:38", "step": "quiz", "topic": "Climate change talks fossil fuels", "written": 70, "base_known": 0.271, "novel": 51}
+{"t": "17:37:32", "step": "quiz", "topic": "Record-breaking El Niño", "written": 60, "base_known": 0.117, "novel": 53}
+{"t": "17:38:41", "step": "quiz", "topic": "IDA Documentary Awards", "written": 51, "base_known": 0.078, "novel": 47}
+{"t": "17:39:39", "step": "quiz", "topic": "Apple Being Heumann Gotham", "written": 55, "base_known": 0.091, "novel": 50}
+{"t": "17:40:58", "step": "quiz", "topic": "AI for Good Film Festival", "written": 47, "base_known": 0.17, "novel": 39}
+{"t": "17:43:33", "step": "quiz", "topic": "Noah's Ark Turkish mound", "written": 60, "base_known": 0.083, "novel": 55}
+{"t": "17:48:09", "step": "quiz", "topic": "Giro d'Italia Tour Of California", "written": 60, "base_known": 0.067, "novel": 56}
+{"t": "17:49:06", "step": "quiz", "topic": "2026 Grammys", "written": 58, "base_known": 0.172, "novel": 48}
+{"t": "17:51:10", "step": "quiz", "topic": "Hera Mission Arrival", "written": 48, "base_known": 0.25, "novel": 36}
+{"t": "17:52:19", "step": "quiz", "topic": "Apple MacBook Pro PROLED XDR", "written": 53, "base_known": 0.208, "novel": 42}
+{"t": "17:53:03", "step": "quiz", "topic": "SEC Football Championship Game", "written": 48, "base_known": 0.167, "novel": 40}
+{"t": "17:57:38", "step": "quiz", "topic": "Second Punic War mass grave", "written": 48, "base_known": 0.083, "novel": 44}
+{"t": "18:02:30", "step": "quiz", "topic": "Roman treasures excavation", "written": 47, "base_known": 0.021, "novel": 46}
+{"t": "18:19:28", "step": "quiz", "topic": "College Football Transfer Portal", "written": 36, "base_known": 0.056, "novel": 34}
+{"t": "18:24:02", "step": "quiz", "topic": "Mycenaean tomb Greece", "written": 37, "base_known": 0.054, "novel": 35}
+{"t": "18:27:47", "step": "quiz", "topic": "S.C. college dorm bone fragment", "written": 36, "base_known": 0.0, "novel": 36}
+{"t": "18:29:30", "step": "quiz", "topic": "Gukesh first career win", "written": 36, "base_known": 0.25, "novel": 27}
+{"t": "18:29:30", "step": "pool", "kept": 29, "of": 31}
+{"t": "18:32:05", "step": "dedupe_drop", "topic": "El Niño November warm", "clashes_with": "Record-breaking El Niño"}
+{"t": "18:35:44", "step": "candidates", "round": 0, "topic": "November 2026 AI model releases", "rows": [74, 59, 62, 87], "chars": [11152, 10063, 11352, 11216]}
+{"t": "18:41:55", "step": "candidates", "round": 0, "topic": "November jobs report", "rows": [63, 53, 67, 81], "chars": [8842, 8217, 9278, 9632]}
+{"t": "18:45:42", "step": "candidates", "round": 0, "topic": "AI for Good Film Festival", "rows": [49, 71, 59, 57], "chars": [11000, 10849, 10979, 10485]}
+{"t": "18:53:59", "step": "candidates", "round": 0, "topic": "Apple MacBook Pro PROLED XDR", "rows": [60, 40, 84, 63], "chars": [7149, 7006, 8254, 7980]}
+{"t": "18:57:13", "step": "candidates", "round": 0, "topic": "U.S. House Elections 2026", "rows": [93, 54, 94, 85], "chars": [10244, 9110, 11352, 10622]}
+{"t": "19:00:16", "step": "candidates", "round": 0, "topic": "CERN rare particle decay", "rows": [72, 65, 70, 66], "chars": [10831, 9953, 8559, 8527]}
+{"t": "19:08:20", "step": "candidates", "round": 0, "topic": "Supreme Court asylum challenge", "rows": [40, 59, 54, 54], "chars": [9491, 11227, 10979, 9965]}
+{"t": "19:17:42", "step": "candidates", "round": 0, "topic": "Roman treasures excavation", "rows": [53, 45, 49, 47], "chars": [8790, 6977, 8230, 8554]}
+{"t": "19:22:05", "step": "candidates", "round": 0, "topic": "SEC Football Championship Game", "rows": [46, 44, 59, 38], "chars": [8035, 7801, 7375, 7259]}
+{"t": "19:26:51", "step": "candidates", "round": 0, "topic": "Record-breaking El Niño", "rows": [48, 48, 73, 58], "chars": [9051, 9739, 10051, 10510]}
+{"t": "19:34:45", "step": "candidates", "round": 0, "topic": "Giro d'Italia Tour Of California", "rows": [87, 61, 119, 82], "chars": [10847, 9624, 11127, 10329]}
+{"t": "19:39:02", "step": "candidates", "round": 0, "topic": "College Football Transfer Portal", "rows": [59, 50, 32, 40], "chars": [6027, 5936, 5435, 4865]}
+{"t": "19:39:03", "step": "jobs", "round": 0, "runs": 5, "rows": [791, 760, 761, 779, 791]}
+{"t": "08:51:29", "step": "rewards", "round": 0, "mean_reward": 0.184, "seed_noise_mean_abs": 0.041, "candidate_spread_mean": 0.106, "per_run_mean": {"r0-j0": 0.185, "r0-j1": 0.188, "r0-j2": 0.196, "r0-j3": 0.165, "r0-j0s1": 0.183}}
+{"t": "08:51:56", "step": "winners", "round": 0, "topics": 12, "rows": 55}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "November 2026 AI model releases", "rows": [44, 54, 47, 70], "chars": [8685, 9120, 7520, 9304]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "November jobs report", "rows": [43, 53, 52, 47], "chars": [6468, 8669, 7803, 6959]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "AI for Good Film Festival", "rows": [51, 50, 53, 58], "chars": [10059, 10914, 9334, 9332]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "Apple MacBook Pro PROLED XDR", "rows": [39, 59, 40, 32], "chars": [5058, 5813, 6004, 4805]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "U.S. House Elections 2026", "rows": [53, 39, 43, 48], "chars": [7904, 7317, 6263, 5728]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "CERN rare particle decay", "rows": [47, 58, 45, 48], "chars": [7284, 7531, 6634, 6749]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "Supreme Court asylum challenge", "rows": [44, 48, 39, 61], "chars": [9069, 7920, 7608, 10738]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "Roman treasures excavation", "rows": [40, 48, 37, 46], "chars": [7048, 7228, 6878, 6734]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "SEC Football Championship Game", "rows": [49, 44, 35, 39], "chars": [5506, 6408, 6434, 5550]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "Record-breaking El Niño", "rows": [46, 42, 54, 59], "chars": [8894, 7086, 9713, 9835]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "Giro d'Italia Tour Of California", "rows": [50, 64, 57, 60], "chars": [7368, 8700, 7821, 8704]}
+{"t": "09:14:57", "step": "candidates", "round": 1, "topic": "College Football Transfer Portal", "rows": [36, 41, 21, 22], "chars": [5678, 4932, 3140, 2732]}
+{"t": "09:14:58", "step": "jobs", "round": 1, "runs": 5, "rows": [567, 606, 593, 574, 573]}
+{"t": "09:56:07", "step": "rewards", "round": 1, "mean_reward": 0.169, "seed_noise_mean_abs": 0.039, "candidate_spread_mean": 0.116, "per_run_mean": {"r1-j0": 0.169, "r1-j1": 0.183, "r1-j2": 0.167, "r1-j3": 0.156, "r1-j0s1": 0.175}}
+{"t": "09:56:07", "step": "winners", "round": 1, "topics": 24, "rows": 110}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "November 2026 AI model releases", "rows": [47, 56, 47, 43], "chars": [9331, 10785, 10493, 10204]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "November jobs report", "rows": [49, 34, 46, 46], "chars": [7026, 5657, 7611, 8026]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "AI for Good Film Festival", "rows": [51, 51, 49, 53], "chars": [8545, 8835, 8226, 8541]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "Apple MacBook Pro PROLED XDR", "rows": [35, 37, 36, 45], "chars": [6819, 6355, 5715, 6999]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "U.S. House Elections 2026", "rows": [42, 42, 55, 43], "chars": [7679, 7399, 7606, 6467]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "CERN rare particle decay", "rows": [47, 49, 40, 38], "chars": [6589, 6558, 6917, 6390]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "Supreme Court asylum challenge", "rows": [42, 48, 39, 48], "chars": [7611, 9519, 9325, 9800]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "Roman treasures excavation", "rows": [35, 38, 38, 37], "chars": [6253, 7085, 6653, 6905]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "SEC Football Championship Game", "rows": [38, 37, 30, 34], "chars": [5499, 5389, 5065, 5161]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "Record-breaking El Niño", "rows": [49, 49, 44, 44], "chars": [8273, 8895, 8698, 8461]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "Giro d'Italia Tour Of California", "rows": [57, 60, 57, 58], "chars": [8572, 9148, 9343, 9495]}
+{"t": "10:22:59", "step": "candidates", "round": 2, "topic": "College Football Transfer Portal", "rows": [25, 23, 33, 30], "chars": [4648, 4060, 5244, 5314]}
+{"t": "10:23:00", "step": "jobs", "round": 2, "runs": 5, "rows": [538, 542, 529, 552, 541]}
+{"t": "11:03:18", "step": "rewards", "round": 2, "mean_reward": 0.184, "seed_noise_mean_abs": 0.05, "candidate_spread_mean": 0.136, "per_run_mean": {"r2-j0": 0.192, "r2-j1": 0.192, "r2-j2": 0.183, "r2-j3": 0.169, "r2-j0s1": 0.186}}

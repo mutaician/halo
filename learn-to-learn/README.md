@@ -1,6 +1,6 @@
 # learn-to-learn
 
-**Inkling-2-Mini studies the news into its weights with Halo, answers offline, and starts learning how to study.**
+**Inkling-2-Mini reads the web, studies it into its weights with Halo, answers offline, and starts learning how to study.**
 
 Our entry for the White Circle Halo Competition, track `ft-inkling`. The story, results and limits are in
 [WRITEUP.md](WRITEUP.md); the submission is described in `competition/SUBMISSION.md` and

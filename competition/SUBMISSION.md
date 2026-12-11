@@ -54,7 +54,7 @@ EntiGraph (https://arxiv.org/abs/2409.07431); replay prompts from the train spli
 
 ## Limits
 
-Three topics and 126 exam questions: the adapter knows what it studied, not the news in general. Studying is a
+Three topics and 126 exam questions: the adapter knows what it studied, not everything that happened after its cutoff. Studying is a
 fine-tune, not a lookup. One training seed; retrains vary (an earlier retrain of the same config, whose replay used
 test-split prompts, scored 45.8%). The eval's own marking is slightly lenient on wrong answers. Learning to learn
 gave one round of measured gain on held-out topics that did not compound, and the learned style does not scale to

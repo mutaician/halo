@@ -1,6 +1,6 @@
 # A model that studies
 
-**Inkling-2-Mini reads the news, studies it into its own weights with Halo, and answers offline — and then starts learning *how* to study.**
+**Inkling-2-Mini reads the web, studies it into its own weights with Halo, and answers offline — and then starts learning *how* to study.**
 
 > Draft of the public writeup (HF Space). Every number here is measured and comes from a file in this repo;
 > the manifest (`competition/submission.yaml`) holds the same numbers.
@@ -146,7 +146,7 @@ python learn-to-learn/eval/eval.py --adapter mutaician/inkling2-mini-studied-new
 - The pipeline that made the data, and the learning-to-learn experiment: `learn-to-learn/loop/` and
   `learn-to-learn/modal_m0.py` (`L2L.md` has its design; results in `runs/l2l*`).
 
-**The exam.** An Examiner model writes questions from the news pages. A question is kept only if a closed-book
+**The exam.** An Examiner model writes questions from the web pages the model read. A question is kept only if a closed-book
 model with a 2024 cutoff can't answer it and an independent web source confirms the answer (126 of 280). The
 eval marks answers offline: a normalised match with the reference, else the base model (adapter off) judges. That
 marking agreed with the Examiner on 95.1% of 630 answers.
@@ -159,14 +159,14 @@ marking agreed with the Examiner on 95.1% of 630 answers.
   and every student fine-tune of the learning-to-learn experiment (about $200 of compute in total).
 - **Baseten**: the Examiner, DeepSeek-V4.1-Flash, which writes and marks the held-out exams and never writes
   training data; and GLM-5.4, which checks the vetting evidence.
-- **Firecrawl**: the model's web reading (search and scrape of current news pages), and the independent sources
+- **Firecrawl**: the model's web reading (search and scrape of current web pages), and the independent sources
   that vet each exam question.
 - **Tinker** (Thinking Machines; not a competition partner, disclosed for completeness): sampling from the base
   Inkling-2-Mini, for the model's own study drills, self-tests and replay answers. Never used for training.
 
 ## Limits
 
-- Three topics and 126 exam questions: the adapter knows what it studied, not the news in general.
+- Three topics and 126 exam questions: the adapter knows what it studied, not everything that happened after its cutoff.
 - Studying a topic is a fine-tune (minutes on one GPU), not a lookup. A real deployment would study in batches.
 - Learning to learn: one measured round of improvement on held-out topics (19.3% → 25.9%, one student per
   condition, paired p ≈ 0.06); it did not compound, and its learned style doesn't scale to a larger budget.
